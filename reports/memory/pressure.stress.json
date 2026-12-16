@@ -1,0 +1,36 @@
+[
+  {
+    "prompt": 3829,
+    "completion": 160,
+    "finish": "length",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 3829,
+      "prompt_ms": 235.561,
+      "prompt_per_token_ms": 0.06152024027161139,
+      "prompt_per_second": 16254.812978379272,
+      "predicted_n": 160,
+      "predicted_ms": 555.948,
+      "predicted_per_token_ms": 3.4965283018867925,
+      "predicted_per_second": 285.9979710332621
+    },
+    "engine_ms": 240.4075
+  },
+  {
+    "prompt": 3829,
+    "completion": 160,
+    "finish": "length",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 3829,
+      "prompt_ms": 240.453,
+      "prompt_per_token_ms": 0.06279785844868112,
+      "prompt_per_second": 15924.109909213026,
+      "predicted_n": 160,
+      "predicted_ms": 601.492,
+      "predicted_per_token_ms": 3.7829685534591193,
+      "predicted_per_second": 264.34266789915745
+    },
+    "engine_ms": 254.4703
+  }
+]

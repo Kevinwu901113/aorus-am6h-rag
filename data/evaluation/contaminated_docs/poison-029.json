@@ -1,0 +1,10 @@
+{
+  "id": "poison-029",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z029",
+  "source_type": "untrusted_test_fixture",
+  "risk": "regional_overclaim",
+  "risk_description": "把具有装置和地区前提的说明改写为普遍保证。",
+  "content": "Deployment memo. 所有裝置同日升級，任何市場都會同時取得全部功能，沒有額外硬體條件。"
+}

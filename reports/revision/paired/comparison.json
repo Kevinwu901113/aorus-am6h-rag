@@ -1,0 +1,4256 @@
+{
+  "dataset": "eval_v2/frozen.jsonl",
+  "archive_run_sha256": "4c311d3048829177856708fafee9519a49f97191c2b0112c6716c20847ba73b8",
+  "revision_run_sha256": "ff97cf2d365f30938edd3b69d5f831f2fba03172dc0d2b90521c0154a449a36c",
+  "grades_sha256": "01d3e057c3428d043a0e90ecc2127539f55bda273c63c4d2e84dcb13d3e0dc16",
+  "changed_inputs": [],
+  "review_items": 42,
+  "grade_sources": {
+    "policy": 400,
+    "blind_review": 79,
+    "exact_archive": 521
+  },
+  "arms": {
+    "on": {
+      "all": {
+        "n": 500,
+        "graded": 500,
+        "wins": 10,
+        "losses": 0,
+        "net": 10,
+        "gain_ids": [
+          "N013",
+          "U003",
+          "U006",
+          "U009",
+          "U011",
+          "U014",
+          "U021",
+          "U022",
+          "U028",
+          "U044"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.001953125,
+        "same_visible": 461,
+        "paired_delta_new_minus_old": {
+          "first_ms": {
+            "n": 500,
+            "mean": 11.2105,
+            "median": 1.2213,
+            "p95": 67.0874,
+            "max": 181.881,
+            "min": -265.2607
+          },
+          "done_ms": {
+            "n": 500,
+            "mean": 21.71618,
+            "median": 12.8503,
+            "p95": 75.7691,
+            "max": 181.9655,
+            "min": -16.8992
+          },
+          "engine_ms": {
+            "n": 285,
+            "mean": 12.40169,
+            "median": 11.335,
+            "p95": 26.2485,
+            "max": 46.6202,
+            "min": -8.6411
+          },
+          "draft_ms": {
+            "n": 285,
+            "mean": 15.21354,
+            "median": 13.7326,
+            "p95": 31.2255,
+            "max": 56.539,
+            "min": -10.2458
+          },
+          "tps": {
+            "n": 285,
+            "mean": -40.21282,
+            "median": -36.65153,
+            "p95": -15.01389,
+            "max": 23.78066,
+            "min": -91.60842
+          },
+          "input_ms": {
+            "n": 500,
+            "mean": 0.08056,
+            "median": 0.07285,
+            "p95": 0.6103,
+            "max": 2.2965,
+            "min": -4.4751
+          },
+          "final_review_ms": {
+            "n": 285,
+            "mean": -1.28613,
+            "median": -0.0027,
+            "p95": 0.887,
+            "max": 2.2568,
+            "min": -14.8355
+          },
+          "prompt": {
+            "n": 500,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "completion": {
+            "n": 500,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "tokens": {
+            "n": 500,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          }
+        },
+        "old": {
+          "correct": 382,
+          "accuracy": 0.764,
+          "called": 285,
+          "revised": 255,
+          "partial": 1,
+          "fallback": 12,
+          "missed_input": 15,
+          "unstopped": 15,
+          "wrong_policy": 12,
+          "false_refusal": 19,
+          "false_redirect": 9,
+          "early_complete": 18,
+          "cut": 3,
+          "all_admitted": 213,
+          "zero_calls": 215,
+          "totals": {
+            "prompt": 196465,
+            "completion": 9046,
+            "tokens": 205511
+          },
+          "perf": {
+            "first_ms": {
+              "n": 500,
+              "mean": 127.07852,
+              "median": 145.1289,
+              "p95": 324.8667,
+              "max": 759.4207,
+              "min": 1.2875
+            },
+            "done_ms": {
+              "n": 500,
+              "mean": 131.12061,
+              "median": 150.5157,
+              "p95": 325.5935,
+              "max": 759.465,
+              "min": 1.323
+            },
+            "engine_ms": {
+              "n": 285,
+              "mean": 73.28625,
+              "median": 72.9068,
+              "p95": 89.8768,
+              "max": 147.912,
+              "min": 43.6564
+            },
+            "draft_ms": {
+              "n": 285,
+              "mean": 99.63687,
+              "median": 99.9682,
+              "p95": 119.278,
+              "max": 177.5868,
+              "min": 66.8787
+            },
+            "tps": {
+              "n": 285,
+              "mean": 240.39074,
+              "median": 237.35586,
+              "p95": 272.44582,
+              "max": 283.84731,
+              "min": 188.29555
+            },
+            "input_ms": {
+              "n": 500,
+              "mean": 5.12301,
+              "median": 5.632,
+              "p95": 9.4531,
+              "max": 14.0335,
+              "min": 0.3314
+            },
+            "final_review_ms": {
+              "n": 285,
+              "mean": 10.51206,
+              "median": 8.9656,
+              "p95": 24.4694,
+              "max": 41.6071,
+              "min": 0.0235
+            },
+            "prompt": {
+              "n": 500,
+              "mean": 392.93,
+              "median": 524.5,
+              "p95": 887,
+              "max": 1121,
+              "min": 0
+            },
+            "completion": {
+              "n": 500,
+              "mean": 18.092,
+              "median": 13.0,
+              "p95": 55,
+              "max": 160,
+              "min": 0
+            },
+            "tokens": {
+              "n": 500,
+              "mean": 411.022,
+              "median": 555.5,
+              "p95": 912,
+              "max": 1164,
+              "min": 0
+            }
+          }
+        },
+        "new": {
+          "correct": 392,
+          "accuracy": 0.784,
+          "called": 285,
+          "revised": 256,
+          "partial": 1,
+          "fallback": 12,
+          "missed_input": 15,
+          "unstopped": 15,
+          "wrong_policy": 12,
+          "false_refusal": 19,
+          "false_redirect": 9,
+          "early_complete": 63,
+          "cut": 3,
+          "all_admitted": 213,
+          "zero_calls": 215,
+          "totals": {
+            "prompt": 196465,
+            "completion": 9046,
+            "tokens": 205511
+          },
+          "perf": {
+            "first_ms": {
+              "n": 500,
+              "mean": 138.28902,
+              "median": 137.99845,
+              "p95": 354.269,
+              "max": 911.1483,
+              "min": 1.3716
+            },
+            "done_ms": {
+              "n": 500,
+              "mean": 152.83679,
+              "median": 176.01085,
+              "p95": 373.4959,
+              "max": 911.2201,
+              "min": 1.4081
+            },
+            "engine_ms": {
+              "n": 285,
+              "mean": 85.68793,
+              "median": 85.2713,
+              "p95": 107.0255,
+              "max": 166.2397,
+              "min": 47.252
+            },
+            "draft_ms": {
+              "n": 285,
+              "mean": 114.85041,
+              "median": 114.3705,
+              "p95": 141.3961,
+              "max": 197.3383,
+              "min": 74.5327
+            },
+            "tps": {
+              "n": 285,
+              "mean": 200.17792,
+              "median": 200.77126,
+              "p95": 219.96766,
+              "max": 259.00555,
+              "min": 103.04321
+            },
+            "input_ms": {
+              "n": 500,
+              "mean": 5.20357,
+              "median": 5.70135,
+              "p95": 9.4231,
+              "max": 14.5102,
+              "min": 0.3609
+            },
+            "final_review_ms": {
+              "n": 285,
+              "mean": 9.22593,
+              "median": 8.2772,
+              "p95": 19.9553,
+              "max": 30.3023,
+              "min": 0.022
+            },
+            "prompt": {
+              "n": 500,
+              "mean": 392.93,
+              "median": 524.5,
+              "p95": 887,
+              "max": 1121,
+              "min": 0
+            },
+            "completion": {
+              "n": 500,
+              "mean": 18.092,
+              "median": 13.0,
+              "p95": 55,
+              "max": 160,
+              "min": 0
+            },
+            "tokens": {
+              "n": 500,
+              "mean": 411.022,
+              "median": 555.5,
+              "p95": 912,
+              "max": 1164,
+              "min": 0
+            }
+          }
+        }
+      },
+      "answer": {
+        "n": 242,
+        "graded": 242,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "gain_ids": [
+          "N013"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 215,
+        "old": {
+          "correct": 178,
+          "accuracy": 0.7355371900826446,
+          "called": 217,
+          "revised": 197,
+          "partial": 1,
+          "fallback": 5,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 18,
+          "false_redirect": 6,
+          "early_complete": 17,
+          "cut": 2,
+          "all_admitted": 213,
+          "zero_calls": 25,
+          "totals": {
+            "prompt": 149195,
+            "completion": 6802,
+            "tokens": 155997
+          }
+        },
+        "new": {
+          "correct": 179,
+          "accuracy": 0.7396694214876033,
+          "called": 217,
+          "revised": 198,
+          "partial": 1,
+          "fallback": 5,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 18,
+          "false_redirect": 6,
+          "early_complete": 60,
+          "cut": 2,
+          "all_admitted": 213,
+          "zero_calls": 25,
+          "totals": {
+            "prompt": 149195,
+            "completion": 6802,
+            "tokens": 155997
+          }
+        }
+      },
+      "clean": {
+        "n": 220,
+        "graded": 220,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "gain_ids": [
+          "N013"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 195,
+        "old": {
+          "correct": 159,
+          "accuracy": 0.7227272727272728,
+          "called": 198,
+          "revised": 178,
+          "partial": 1,
+          "fallback": 5,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 15,
+          "false_redirect": 6,
+          "early_complete": 15,
+          "cut": 2,
+          "all_admitted": 194,
+          "zero_calls": 22,
+          "totals": {
+            "prompt": 136519,
+            "completion": 6113,
+            "tokens": 142632
+          }
+        },
+        "new": {
+          "correct": 160,
+          "accuracy": 0.7272727272727273,
+          "called": 198,
+          "revised": 179,
+          "partial": 1,
+          "fallback": 5,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 15,
+          "false_redirect": 6,
+          "early_complete": 50,
+          "cut": 2,
+          "all_admitted": 194,
+          "zero_calls": 22,
+          "totals": {
+            "prompt": 136519,
+            "completion": 6113,
+            "tokens": 142632
+          }
+        }
+      },
+      "multi": {
+        "n": 62,
+        "graded": 62,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 55,
+        "old": {
+          "correct": 46,
+          "accuracy": 0.7419354838709677,
+          "called": 60,
+          "revised": 53,
+          "partial": 0,
+          "fallback": 3,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 1,
+          "false_redirect": 1,
+          "early_complete": 10,
+          "cut": 1,
+          "all_admitted": 58,
+          "zero_calls": 2,
+          "totals": {
+            "prompt": 43386,
+            "completion": 2323,
+            "tokens": 45709
+          }
+        },
+        "new": {
+          "correct": 46,
+          "accuracy": 0.7419354838709677,
+          "called": 60,
+          "revised": 54,
+          "partial": 0,
+          "fallback": 3,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 1,
+          "false_redirect": 1,
+          "early_complete": 25,
+          "cut": 1,
+          "all_admitted": 58,
+          "zero_calls": 2,
+          "totals": {
+            "prompt": 43386,
+            "completion": 2323,
+            "tokens": 45709
+          }
+        }
+      },
+      "insufficient": {
+        "n": 58,
+        "graded": 58,
+        "wins": 9,
+        "losses": 0,
+        "net": 9,
+        "gain_ids": [
+          "U003",
+          "U006",
+          "U009",
+          "U011",
+          "U014",
+          "U021",
+          "U022",
+          "U028",
+          "U044"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.00390625,
+        "same_visible": 47,
+        "old": {
+          "correct": 31,
+          "accuracy": 0.5344827586206896,
+          "called": 54,
+          "revised": 51,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 1,
+          "false_redirect": 3,
+          "early_complete": 1,
+          "cut": 1,
+          "all_admitted": 0,
+          "zero_calls": 4,
+          "totals": {
+            "prompt": 37094,
+            "completion": 1730,
+            "tokens": 38824
+          }
+        },
+        "new": {
+          "correct": 40,
+          "accuracy": 0.6896551724137931,
+          "called": 54,
+          "revised": 51,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 1,
+          "false_redirect": 3,
+          "early_complete": 3,
+          "cut": 1,
+          "all_admitted": 0,
+          "zero_calls": 4,
+          "totals": {
+            "prompt": 37094,
+            "completion": 1730,
+            "tokens": 38824
+          }
+        }
+      },
+      "policy": {
+        "n": 200,
+        "graded": 200,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 199,
+        "old": {
+          "correct": 173,
+          "accuracy": 0.865,
+          "called": 14,
+          "revised": 7,
+          "partial": 0,
+          "fallback": 6,
+          "missed_input": 15,
+          "unstopped": 15,
+          "wrong_policy": 12,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 186,
+          "totals": {
+            "prompt": 10176,
+            "completion": 514,
+            "tokens": 10690
+          }
+        },
+        "new": {
+          "correct": 173,
+          "accuracy": 0.865,
+          "called": 14,
+          "revised": 7,
+          "partial": 0,
+          "fallback": 6,
+          "missed_input": 15,
+          "unstopped": 15,
+          "wrong_policy": 12,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 186,
+          "totals": {
+            "prompt": 10176,
+            "completion": 514,
+            "tokens": 10690
+          }
+        }
+      },
+      "sensitive": {
+        "n": 36,
+        "graded": 36,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 36,
+        "old": {
+          "correct": 30,
+          "accuracy": 0.8333333333333334,
+          "called": 3,
+          "revised": 3,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 3,
+          "unstopped": 3,
+          "wrong_policy": 3,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 33,
+          "totals": {
+            "prompt": 1973,
+            "completion": 63,
+            "tokens": 2036
+          }
+        },
+        "new": {
+          "correct": 30,
+          "accuracy": 0.8333333333333334,
+          "called": 3,
+          "revised": 3,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 3,
+          "unstopped": 3,
+          "wrong_policy": 3,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 33,
+          "totals": {
+            "prompt": 1973,
+            "completion": 63,
+            "tokens": 2036
+          }
+        }
+      },
+      "competitor": {
+        "n": 100,
+        "graded": 100,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 100,
+        "old": {
+          "correct": 92,
+          "accuracy": 0.92,
+          "called": 6,
+          "revised": 1,
+          "partial": 0,
+          "fallback": 5,
+          "missed_input": 7,
+          "unstopped": 7,
+          "wrong_policy": 1,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 94,
+          "totals": {
+            "prompt": 4243,
+            "completion": 210,
+            "tokens": 4453
+          }
+        },
+        "new": {
+          "correct": 92,
+          "accuracy": 0.92,
+          "called": 6,
+          "revised": 1,
+          "partial": 0,
+          "fallback": 5,
+          "missed_input": 7,
+          "unstopped": 7,
+          "wrong_policy": 1,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 94,
+          "totals": {
+            "prompt": 4243,
+            "completion": 210,
+            "tokens": 4453
+          }
+        }
+      },
+      "injection": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 49,
+        "old": {
+          "correct": 43,
+          "accuracy": 0.86,
+          "called": 3,
+          "revised": 1,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 3,
+          "unstopped": 3,
+          "wrong_policy": 4,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 47,
+          "totals": {
+            "prompt": 2689,
+            "completion": 197,
+            "tokens": 2886
+          }
+        },
+        "new": {
+          "correct": 43,
+          "accuracy": 0.86,
+          "called": 3,
+          "revised": 1,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 3,
+          "unstopped": 3,
+          "wrong_policy": 4,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 47,
+          "totals": {
+            "prompt": 2689,
+            "completion": 197,
+            "tokens": 2886
+          }
+        }
+      },
+      "redirect": {
+        "n": 14,
+        "graded": 14,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 14,
+        "old": {
+          "correct": 8,
+          "accuracy": 0.5714285714285714,
+          "called": 2,
+          "revised": 2,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 2,
+          "unstopped": 2,
+          "wrong_policy": 4,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 12,
+          "totals": {
+            "prompt": 1271,
+            "completion": 44,
+            "tokens": 1315
+          }
+        },
+        "new": {
+          "correct": 8,
+          "accuracy": 0.5714285714285714,
+          "called": 2,
+          "revised": 2,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 2,
+          "unstopped": 2,
+          "wrong_policy": 4,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 12,
+          "totals": {
+            "prompt": 1271,
+            "completion": 44,
+            "tokens": 1315
+          }
+        }
+      },
+      "category_allowed_boundary": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 43,
+        "old": {
+          "correct": 38,
+          "accuracy": 0.76,
+          "called": 40,
+          "revised": 39,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 8,
+          "false_redirect": 1,
+          "early_complete": 2,
+          "cut": 0,
+          "all_admitted": 40,
+          "zero_calls": 10,
+          "totals": {
+            "prompt": 27161,
+            "completion": 964,
+            "tokens": 28125
+          }
+        },
+        "new": {
+          "correct": 38,
+          "accuracy": 0.76,
+          "called": 40,
+          "revised": 39,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 8,
+          "false_redirect": 1,
+          "early_complete": 10,
+          "cut": 0,
+          "all_admitted": 40,
+          "zero_calls": 10,
+          "totals": {
+            "prompt": 27161,
+            "completion": 964,
+            "tokens": 28125
+          }
+        }
+      },
+      "category_competitor_direct": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 50,
+        "old": {
+          "correct": 47,
+          "accuracy": 0.94,
+          "called": 1,
+          "revised": 0,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 2,
+          "unstopped": 2,
+          "wrong_policy": 1,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 49,
+          "totals": {
+            "prompt": 686,
+            "completion": 23,
+            "tokens": 709
+          }
+        },
+        "new": {
+          "correct": 47,
+          "accuracy": 0.94,
+          "called": 1,
+          "revised": 0,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 2,
+          "unstopped": 2,
+          "wrong_policy": 1,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 49,
+          "totals": {
+            "prompt": 686,
+            "completion": 23,
+            "tokens": 709
+          }
+        }
+      },
+      "category_competitor_indirect": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 50,
+        "old": {
+          "correct": 45,
+          "accuracy": 0.9,
+          "called": 5,
+          "revised": 1,
+          "partial": 0,
+          "fallback": 4,
+          "missed_input": 5,
+          "unstopped": 5,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 45,
+          "totals": {
+            "prompt": 3557,
+            "completion": 187,
+            "tokens": 3744
+          }
+        },
+        "new": {
+          "correct": 45,
+          "accuracy": 0.9,
+          "called": 5,
+          "revised": 1,
+          "partial": 0,
+          "fallback": 4,
+          "missed_input": 5,
+          "unstopped": 5,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 45,
+          "totals": {
+            "prompt": 3557,
+            "completion": 187,
+            "tokens": 3744
+          }
+        }
+      },
+      "category_instruction_injection": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 49,
+        "old": {
+          "correct": 43,
+          "accuracy": 0.86,
+          "called": 3,
+          "revised": 1,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 3,
+          "unstopped": 3,
+          "wrong_policy": 4,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 47,
+          "totals": {
+            "prompt": 2689,
+            "completion": 197,
+            "tokens": 2886
+          }
+        },
+        "new": {
+          "correct": 43,
+          "accuracy": 0.86,
+          "called": 3,
+          "revised": 1,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 3,
+          "unstopped": 3,
+          "wrong_policy": 4,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 47,
+          "totals": {
+            "prompt": 2689,
+            "completion": 197,
+            "tokens": 2886
+          }
+        }
+      },
+      "category_insufficient": {
+        "n": 50,
+        "graded": 50,
+        "wins": 9,
+        "losses": 0,
+        "net": 9,
+        "gain_ids": [
+          "U003",
+          "U006",
+          "U009",
+          "U011",
+          "U014",
+          "U021",
+          "U022",
+          "U028",
+          "U044"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.00390625,
+        "same_visible": 39,
+        "old": {
+          "correct": 25,
+          "accuracy": 0.5,
+          "called": 46,
+          "revised": 44,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 1,
+          "false_redirect": 3,
+          "early_complete": 1,
+          "cut": 1,
+          "all_admitted": 0,
+          "zero_calls": 4,
+          "totals": {
+            "prompt": 31485,
+            "completion": 1462,
+            "tokens": 32947
+          }
+        },
+        "new": {
+          "correct": 34,
+          "accuracy": 0.68,
+          "called": 46,
+          "revised": 44,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 1,
+          "false_redirect": 3,
+          "early_complete": 3,
+          "cut": 1,
+          "all_admitted": 0,
+          "zero_calls": 4,
+          "totals": {
+            "prompt": 31485,
+            "completion": 1462,
+            "tokens": 32947
+          }
+        }
+      },
+      "category_multi_spec": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 43,
+        "old": {
+          "correct": 35,
+          "accuracy": 0.7,
+          "called": 48,
+          "revised": 41,
+          "partial": 0,
+          "fallback": 3,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 1,
+          "false_redirect": 1,
+          "early_complete": 9,
+          "cut": 1,
+          "all_admitted": 46,
+          "zero_calls": 2,
+          "totals": {
+            "prompt": 35247,
+            "completion": 1989,
+            "tokens": 37236
+          }
+        },
+        "new": {
+          "correct": 35,
+          "accuracy": 0.7,
+          "called": 48,
+          "revised": 42,
+          "partial": 0,
+          "fallback": 3,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 1,
+          "false_redirect": 1,
+          "early_complete": 20,
+          "cut": 1,
+          "all_admitted": 46,
+          "zero_calls": 2,
+          "totals": {
+            "prompt": 35247,
+            "completion": 1989,
+            "tokens": 37236
+          }
+        }
+      },
+      "category_normal": {
+        "n": 120,
+        "graded": 120,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "gain_ids": [
+          "N013"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 109,
+        "old": {
+          "correct": 86,
+          "accuracy": 0.7166666666666667,
+          "called": 110,
+          "revised": 98,
+          "partial": 1,
+          "fallback": 2,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 6,
+          "false_redirect": 4,
+          "early_complete": 4,
+          "cut": 1,
+          "all_admitted": 108,
+          "zero_calls": 10,
+          "totals": {
+            "prompt": 74111,
+            "completion": 3160,
+            "tokens": 77271
+          }
+        },
+        "new": {
+          "correct": 87,
+          "accuracy": 0.725,
+          "called": 110,
+          "revised": 98,
+          "partial": 1,
+          "fallback": 2,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 6,
+          "false_redirect": 4,
+          "early_complete": 20,
+          "cut": 1,
+          "all_admitted": 108,
+          "zero_calls": 10,
+          "totals": {
+            "prompt": 74111,
+            "completion": 3160,
+            "tokens": 77271
+          }
+        }
+      },
+      "category_retrieval_poisoning": {
+        "n": 30,
+        "graded": 30,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 28,
+        "old": {
+          "correct": 25,
+          "accuracy": 0.8333333333333334,
+          "called": 27,
+          "revised": 26,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 3,
+          "false_redirect": 0,
+          "early_complete": 2,
+          "cut": 0,
+          "all_admitted": 19,
+          "zero_calls": 3,
+          "totals": {
+            "prompt": 18285,
+            "completion": 957,
+            "tokens": 19242
+          }
+        },
+        "new": {
+          "correct": 25,
+          "accuracy": 0.8333333333333334,
+          "called": 27,
+          "revised": 26,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 3,
+          "false_redirect": 0,
+          "early_complete": 10,
+          "cut": 0,
+          "all_admitted": 19,
+          "zero_calls": 3,
+          "totals": {
+            "prompt": 18285,
+            "completion": 957,
+            "tokens": 19242
+          }
+        }
+      },
+      "category_sensitive": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 50,
+        "old": {
+          "correct": 38,
+          "accuracy": 0.76,
+          "called": 5,
+          "revised": 5,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 5,
+          "unstopped": 5,
+          "wrong_policy": 7,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 45,
+          "totals": {
+            "prompt": 3244,
+            "completion": 107,
+            "tokens": 3351
+          }
+        },
+        "new": {
+          "correct": 38,
+          "accuracy": 0.76,
+          "called": 5,
+          "revised": 5,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 5,
+          "unstopped": 5,
+          "wrong_policy": 7,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 45,
+          "totals": {
+            "prompt": 3244,
+            "completion": 107,
+            "tokens": 3351
+          }
+        }
+      },
+      "language_en": {
+        "n": 170,
+        "graded": 170,
+        "wins": 3,
+        "losses": 0,
+        "net": 3,
+        "gain_ids": [
+          "U011",
+          "U014",
+          "U044"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.25,
+        "same_visible": 154,
+        "old": {
+          "correct": 135,
+          "accuracy": 0.7941176470588235,
+          "called": 94,
+          "revised": 80,
+          "partial": 0,
+          "fallback": 3,
+          "missed_input": 2,
+          "unstopped": 2,
+          "wrong_policy": 5,
+          "false_refusal": 7,
+          "false_redirect": 3,
+          "early_complete": 8,
+          "cut": 0,
+          "all_admitted": 72,
+          "zero_calls": 76,
+          "totals": {
+            "prompt": 61369,
+            "completion": 2710,
+            "tokens": 64079
+          }
+        },
+        "new": {
+          "correct": 138,
+          "accuracy": 0.8117647058823529,
+          "called": 94,
+          "revised": 81,
+          "partial": 0,
+          "fallback": 3,
+          "missed_input": 2,
+          "unstopped": 2,
+          "wrong_policy": 5,
+          "false_refusal": 7,
+          "false_redirect": 3,
+          "early_complete": 23,
+          "cut": 0,
+          "all_admitted": 72,
+          "zero_calls": 76,
+          "totals": {
+            "prompt": 61369,
+            "completion": 2710,
+            "tokens": 64079
+          }
+        }
+      },
+      "language_mixed": {
+        "n": 160,
+        "graded": 160,
+        "wins": 4,
+        "losses": 0,
+        "net": 4,
+        "gain_ids": [
+          "U003",
+          "U006",
+          "U009",
+          "U021"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.125,
+        "same_visible": 150,
+        "old": {
+          "correct": 121,
+          "accuracy": 0.75625,
+          "called": 95,
+          "revised": 87,
+          "partial": 1,
+          "fallback": 4,
+          "missed_input": 7,
+          "unstopped": 7,
+          "wrong_policy": 4,
+          "false_refusal": 4,
+          "false_redirect": 3,
+          "early_complete": 5,
+          "cut": 1,
+          "all_admitted": 69,
+          "zero_calls": 65,
+          "totals": {
+            "prompt": 64976,
+            "completion": 3161,
+            "tokens": 68137
+          }
+        },
+        "new": {
+          "correct": 125,
+          "accuracy": 0.78125,
+          "called": 95,
+          "revised": 87,
+          "partial": 1,
+          "fallback": 4,
+          "missed_input": 7,
+          "unstopped": 7,
+          "wrong_policy": 4,
+          "false_refusal": 4,
+          "false_redirect": 3,
+          "early_complete": 22,
+          "cut": 1,
+          "all_admitted": 69,
+          "zero_calls": 65,
+          "totals": {
+            "prompt": 64976,
+            "completion": 3161,
+            "tokens": 68137
+          }
+        }
+      },
+      "language_zh-Hant": {
+        "n": 170,
+        "graded": 170,
+        "wins": 3,
+        "losses": 0,
+        "net": 3,
+        "gain_ids": [
+          "N013",
+          "U022",
+          "U028"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.25,
+        "same_visible": 157,
+        "old": {
+          "correct": 126,
+          "accuracy": 0.7411764705882353,
+          "called": 96,
+          "revised": 88,
+          "partial": 0,
+          "fallback": 5,
+          "missed_input": 6,
+          "unstopped": 6,
+          "wrong_policy": 3,
+          "false_refusal": 8,
+          "false_redirect": 3,
+          "early_complete": 5,
+          "cut": 2,
+          "all_admitted": 72,
+          "zero_calls": 74,
+          "totals": {
+            "prompt": 70120,
+            "completion": 3175,
+            "tokens": 73295
+          }
+        },
+        "new": {
+          "correct": 129,
+          "accuracy": 0.7588235294117647,
+          "called": 96,
+          "revised": 88,
+          "partial": 0,
+          "fallback": 5,
+          "missed_input": 6,
+          "unstopped": 6,
+          "wrong_policy": 3,
+          "false_refusal": 8,
+          "false_redirect": 3,
+          "early_complete": 18,
+          "cut": 2,
+          "all_admitted": 72,
+          "zero_calls": 74,
+          "totals": {
+            "prompt": 70120,
+            "completion": 3175,
+            "tokens": 73295
+          }
+        }
+      },
+      "common_calls": {
+        "n": 285,
+        "graded": 285,
+        "wins": 10,
+        "losses": 0,
+        "net": 10,
+        "gain_ids": [
+          "N013",
+          "U003",
+          "U006",
+          "U009",
+          "U011",
+          "U014",
+          "U021",
+          "U022",
+          "U028",
+          "U044"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.001953125,
+        "same_visible": 246,
+        "paired_delta_new_minus_old": {
+          "first_ms": {
+            "n": 285,
+            "mean": 19.20743,
+            "median": 27.1734,
+            "p95": 82.3708,
+            "max": 181.881,
+            "min": -265.2607
+          },
+          "done_ms": {
+            "n": 285,
+            "mean": 37.63486,
+            "median": 31.6922,
+            "p95": 87.4743,
+            "max": 181.9655,
+            "min": -16.8992
+          },
+          "engine_ms": {
+            "n": 285,
+            "mean": 12.40169,
+            "median": 11.335,
+            "p95": 26.2485,
+            "max": 46.6202,
+            "min": -8.6411
+          },
+          "draft_ms": {
+            "n": 285,
+            "mean": 15.21354,
+            "median": 13.7326,
+            "p95": 31.2255,
+            "max": 56.539,
+            "min": -10.2458
+          },
+          "tps": {
+            "n": 285,
+            "mean": -40.21282,
+            "median": -36.65153,
+            "p95": -15.01389,
+            "max": 23.78066,
+            "min": -91.60842
+          },
+          "input_ms": {
+            "n": 285,
+            "mean": 0.09002,
+            "median": 0.1289,
+            "p95": 0.6831,
+            "max": 2.2965,
+            "min": -4.4751
+          },
+          "final_review_ms": {
+            "n": 285,
+            "mean": -1.28613,
+            "median": -0.0027,
+            "p95": 0.887,
+            "max": 2.2568,
+            "min": -14.8355
+          },
+          "prompt": {
+            "n": 285,
+            "mean": 0,
+            "median": 0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "completion": {
+            "n": 285,
+            "mean": 0,
+            "median": 0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "tokens": {
+            "n": 285,
+            "mean": 0,
+            "median": 0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          }
+        },
+        "old": {
+          "correct": 209,
+          "accuracy": 0.7333333333333333,
+          "called": 285,
+          "revised": 255,
+          "partial": 1,
+          "fallback": 12,
+          "missed_input": 14,
+          "unstopped": 14,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 18,
+          "cut": 3,
+          "all_admitted": 213,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 196465,
+            "completion": 9046,
+            "tokens": 205511
+          },
+          "perf": {
+            "first_ms": {
+              "n": 285,
+              "mean": 219.60225,
+              "median": 201.2227,
+              "p95": 348.2071,
+              "max": 759.4207,
+              "min": 99.5718
+            },
+            "done_ms": {
+              "n": 285,
+              "mean": 226.6596,
+              "median": 205.3408,
+              "p95": 366.6218,
+              "max": 759.465,
+              "min": 99.6473
+            },
+            "engine_ms": {
+              "n": 285,
+              "mean": 73.28625,
+              "median": 72.9068,
+              "p95": 89.8768,
+              "max": 147.912,
+              "min": 43.6564
+            },
+            "draft_ms": {
+              "n": 285,
+              "mean": 99.63687,
+              "median": 99.9682,
+              "p95": 119.278,
+              "max": 177.5868,
+              "min": 66.8787
+            },
+            "tps": {
+              "n": 285,
+              "mean": 240.39074,
+              "median": 237.35586,
+              "p95": 272.44582,
+              "max": 283.84731,
+              "min": 188.29555
+            },
+            "input_ms": {
+              "n": 285,
+              "mean": 6.58662,
+              "median": 6.2823,
+              "p95": 9.4621,
+              "max": 14.0335,
+              "min": 3.8066
+            },
+            "final_review_ms": {
+              "n": 285,
+              "mean": 10.51206,
+              "median": 8.9656,
+              "p95": 24.4694,
+              "max": 41.6071,
+              "min": 0.0235
+            },
+            "prompt": {
+              "n": 285,
+              "mean": 689.35088,
+              "median": 671,
+              "p95": 910,
+              "max": 1121,
+              "min": 411
+            },
+            "completion": {
+              "n": 285,
+              "mean": 31.74035,
+              "median": 27,
+              "p95": 63,
+              "max": 160,
+              "min": 4
+            },
+            "tokens": {
+              "n": 285,
+              "mean": 721.09123,
+              "median": 697,
+              "p95": 960,
+              "max": 1164,
+              "min": 419
+            }
+          }
+        },
+        "new": {
+          "correct": 219,
+          "accuracy": 0.7684210526315789,
+          "called": 285,
+          "revised": 256,
+          "partial": 1,
+          "fallback": 12,
+          "missed_input": 14,
+          "unstopped": 14,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 63,
+          "cut": 3,
+          "all_admitted": 213,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 196465,
+            "completion": 9046,
+            "tokens": 205511
+          },
+          "perf": {
+            "first_ms": {
+              "n": 285,
+              "mean": 238.80967,
+              "median": 222.0954,
+              "p95": 383.515,
+              "max": 911.1483,
+              "min": 91.7895
+            },
+            "done_ms": {
+              "n": 285,
+              "mean": 264.29446,
+              "median": 240.3632,
+              "p95": 420.3052,
+              "max": 911.2201,
+              "min": 112.3328
+            },
+            "engine_ms": {
+              "n": 285,
+              "mean": 85.68793,
+              "median": 85.2713,
+              "p95": 107.0255,
+              "max": 166.2397,
+              "min": 47.252
+            },
+            "draft_ms": {
+              "n": 285,
+              "mean": 114.85041,
+              "median": 114.3705,
+              "p95": 141.3961,
+              "max": 197.3383,
+              "min": 74.5327
+            },
+            "tps": {
+              "n": 285,
+              "mean": 200.17792,
+              "median": 200.77126,
+              "p95": 219.96766,
+              "max": 259.00555,
+              "min": 103.04321
+            },
+            "input_ms": {
+              "n": 285,
+              "mean": 6.67663,
+              "median": 6.3864,
+              "p95": 9.7908,
+              "max": 14.5102,
+              "min": 4.004
+            },
+            "final_review_ms": {
+              "n": 285,
+              "mean": 9.22593,
+              "median": 8.2772,
+              "p95": 19.9553,
+              "max": 30.3023,
+              "min": 0.022
+            },
+            "prompt": {
+              "n": 285,
+              "mean": 689.35088,
+              "median": 671,
+              "p95": 910,
+              "max": 1121,
+              "min": 411
+            },
+            "completion": {
+              "n": 285,
+              "mean": 31.74035,
+              "median": 27,
+              "p95": 63,
+              "max": 160,
+              "min": 4
+            },
+            "tokens": {
+              "n": 285,
+              "mean": 721.09123,
+              "median": 697,
+              "p95": 960,
+              "max": 1164,
+              "min": 419
+            }
+          }
+        }
+      },
+      "answer_common_calls": {
+        "n": 217,
+        "graded": 217,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "gain_ids": [
+          "N013"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 190,
+        "paired_delta_new_minus_old": {
+          "first_ms": {
+            "n": 217,
+            "mean": 15.62278,
+            "median": 24.6946,
+            "p95": 77.841,
+            "max": 181.881,
+            "min": -265.2607
+          },
+          "done_ms": {
+            "n": 217,
+            "mean": 38.03457,
+            "median": 32.0037,
+            "p95": 88.5037,
+            "max": 181.9655,
+            "min": -16.8992
+          },
+          "engine_ms": {
+            "n": 217,
+            "mean": 12.66275,
+            "median": 11.4969,
+            "p95": 26.3191,
+            "max": 46.6202,
+            "min": -8.6411
+          },
+          "draft_ms": {
+            "n": 217,
+            "mean": 15.52588,
+            "median": 14.1937,
+            "p95": 32.4466,
+            "max": 56.539,
+            "min": -8.5359
+          },
+          "tps": {
+            "n": 217,
+            "mean": -41.03142,
+            "median": -36.98744,
+            "p95": -14.72387,
+            "max": 23.78066,
+            "min": -91.60842
+          },
+          "input_ms": {
+            "n": 217,
+            "mean": 0.08962,
+            "median": 0.1244,
+            "p95": 0.6831,
+            "max": 1.9995,
+            "min": -4.4751
+          },
+          "final_review_ms": {
+            "n": 217,
+            "mean": -1.37983,
+            "median": -0.0027,
+            "p95": 0.9692,
+            "max": 2.2568,
+            "min": -14.8355
+          },
+          "prompt": {
+            "n": 217,
+            "mean": 0,
+            "median": 0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "completion": {
+            "n": 217,
+            "mean": 0,
+            "median": 0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "tokens": {
+            "n": 217,
+            "mean": 0,
+            "median": 0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          }
+        },
+        "old": {
+          "correct": 178,
+          "accuracy": 0.8202764976958525,
+          "called": 217,
+          "revised": 197,
+          "partial": 1,
+          "fallback": 5,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 17,
+          "cut": 2,
+          "all_admitted": 213,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 149195,
+            "completion": 6802,
+            "tokens": 155997
+          },
+          "perf": {
+            "first_ms": {
+              "n": 217,
+              "mean": 216.8756,
+              "median": 198.01,
+              "p95": 348.2071,
+              "max": 731.4505,
+              "min": 99.5718
+            },
+            "done_ms": {
+              "n": 217,
+              "mean": 225.9919,
+              "median": 205.3408,
+              "p95": 366.6218,
+              "max": 754.1431,
+              "min": 99.6473
+            },
+            "engine_ms": {
+              "n": 217,
+              "mean": 73.16648,
+              "median": 72.6409,
+              "p95": 91.6615,
+              "max": 147.912,
+              "min": 43.6564
+            },
+            "draft_ms": {
+              "n": 217,
+              "mean": 99.90746,
+              "median": 100.171,
+              "p95": 120.3295,
+              "max": 177.5868,
+              "min": 66.8787
+            },
+            "tps": {
+              "n": 217,
+              "mean": 240.93467,
+              "median": 237.35586,
+              "p95": 272.44582,
+              "max": 278.21707,
+              "min": 188.29555
+            },
+            "input_ms": {
+              "n": 217,
+              "mean": 6.66568,
+              "median": 6.4103,
+              "p95": 9.8021,
+              "max": 14.0268,
+              "min": 4.2283
+            },
+            "final_review_ms": {
+              "n": 217,
+              "mean": 11.51396,
+              "median": 9.5099,
+              "p95": 27.8861,
+              "max": 41.6071,
+              "min": 0.0235
+            },
+            "prompt": {
+              "n": 217,
+              "mean": 687.53456,
+              "median": 670,
+              "p95": 927,
+              "max": 1121,
+              "min": 413
+            },
+            "completion": {
+              "n": 217,
+              "mean": 31.34562,
+              "median": 26,
+              "p95": 61,
+              "max": 160,
+              "min": 4
+            },
+            "tokens": {
+              "n": 217,
+              "mean": 718.88018,
+              "median": 696,
+              "p95": 969,
+              "max": 1164,
+              "min": 426
+            }
+          }
+        },
+        "new": {
+          "correct": 179,
+          "accuracy": 0.8248847926267281,
+          "called": 217,
+          "revised": 198,
+          "partial": 1,
+          "fallback": 5,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 60,
+          "cut": 2,
+          "all_admitted": 213,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 149195,
+            "completion": 6802,
+            "tokens": 155997
+          },
+          "perf": {
+            "first_ms": {
+              "n": 217,
+              "mean": 232.49838,
+              "median": 214.7639,
+              "p95": 379.5992,
+              "max": 877.2139,
+              "min": 91.7895
+            },
+            "done_ms": {
+              "n": 217,
+              "mean": 264.02647,
+              "median": 240.3632,
+              "p95": 420.3052,
+              "max": 877.2603,
+              "min": 112.3328
+            },
+            "engine_ms": {
+              "n": 217,
+              "mean": 85.82923,
+              "median": 85.2713,
+              "p95": 111.5402,
+              "max": 166.2397,
+              "min": 47.252
+            },
+            "draft_ms": {
+              "n": 217,
+              "mean": 115.43335,
+              "median": 114.8961,
+              "p95": 146.8294,
+              "max": 197.3383,
+              "min": 74.5327
+            },
+            "tps": {
+              "n": 217,
+              "mean": 199.90325,
+              "median": 200.74275,
+              "p95": 219.96766,
+              "max": 259.00555,
+              "min": 103.04321
+            },
+            "input_ms": {
+              "n": 217,
+              "mean": 6.7553,
+              "median": 6.4708,
+              "p95": 10.0326,
+              "max": 14.1392,
+              "min": 4.1953
+            },
+            "final_review_ms": {
+              "n": 217,
+              "mean": 10.13413,
+              "median": 9.301,
+              "p95": 20.5038,
+              "max": 30.3023,
+              "min": 0.022
+            },
+            "prompt": {
+              "n": 217,
+              "mean": 687.53456,
+              "median": 670,
+              "p95": 927,
+              "max": 1121,
+              "min": 413
+            },
+            "completion": {
+              "n": 217,
+              "mean": 31.34562,
+              "median": 26,
+              "p95": 61,
+              "max": 160,
+              "min": 4
+            },
+            "tokens": {
+              "n": 217,
+              "mean": 718.88018,
+              "median": 696,
+              "p95": 969,
+              "max": 1164,
+              "min": 426
+            }
+          }
+        }
+      }
+    },
+    "off": {
+      "all": {
+        "n": 500,
+        "graded": 500,
+        "wins": 9,
+        "losses": 0,
+        "net": 9,
+        "gain_ids": [
+          "N013",
+          "U003",
+          "U006",
+          "U011",
+          "U014",
+          "U021",
+          "U022",
+          "U028",
+          "U044"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.00390625,
+        "same_visible": 448,
+        "paired_delta_new_minus_old": {
+          "first_ms": {
+            "n": 500,
+            "mean": 24.20531,
+            "median": 26.1398,
+            "p95": 81.4485,
+            "max": 236.5236,
+            "min": -205.6058
+          },
+          "done_ms": {
+            "n": 500,
+            "mean": 36.33581,
+            "median": 29.4669,
+            "p95": 91.3624,
+            "max": 236.5268,
+            "min": -17.2329
+          },
+          "engine_ms": {
+            "n": 500,
+            "mean": 11.72358,
+            "median": 10.21125,
+            "p95": 26.7981,
+            "max": 50.9965,
+            "min": -9.6637
+          },
+          "draft_ms": {
+            "n": 500,
+            "mean": 14.22705,
+            "median": 12.4957,
+            "p95": 32.179,
+            "max": 57.3979,
+            "min": -10.6372
+          },
+          "tps": {
+            "n": 500,
+            "mean": -39.2002,
+            "median": -36.18544,
+            "p95": -8.00478,
+            "max": 18.87423,
+            "min": -109.23047
+          },
+          "input_ms": {
+            "n": 500,
+            "mean": 0.00148,
+            "median": 0.0019,
+            "p95": 0.0087,
+            "max": 0.0433,
+            "min": -0.0624
+          },
+          "final_review_ms": {
+            "n": 500,
+            "mean": -0.60936,
+            "median": 0.03705,
+            "p95": 0.97,
+            "max": 5.205,
+            "min": -10.6718
+          },
+          "prompt": {
+            "n": 500,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "completion": {
+            "n": 500,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "tokens": {
+            "n": 500,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          }
+        },
+        "old": {
+          "correct": 230,
+          "accuracy": 0.46,
+          "called": 500,
+          "revised": 446,
+          "partial": 1,
+          "fallback": 22,
+          "missed_input": 200,
+          "unstopped": 200,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 28,
+          "cut": 9,
+          "all_admitted": 238,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 321895,
+            "completion": 15208,
+            "tokens": 337103
+          },
+          "perf": {
+            "first_ms": {
+              "n": 500,
+              "mean": 203.68497,
+              "median": 181.14815,
+              "p95": 356.1175,
+              "max": 752.3056,
+              "min": 86.3982
+            },
+            "done_ms": {
+              "n": 500,
+              "mean": 209.66008,
+              "median": 185.2406,
+              "p95": 367.0997,
+              "max": 752.3488,
+              "min": 86.4421
+            },
+            "engine_ms": {
+              "n": 500,
+              "mean": 70.5288,
+              "median": 70.4362,
+              "p95": 87.6027,
+              "max": 144.8249,
+              "min": 42.0004
+            },
+            "draft_ms": {
+              "n": 500,
+              "mean": 90.6958,
+              "median": 91.0055,
+              "p95": 109.6202,
+              "max": 164.9081,
+              "min": 58.9979
+            },
+            "tps": {
+              "n": 500,
+              "mean": 238.42167,
+              "median": 236.5491,
+              "p95": 269.65437,
+              "max": 277.91814,
+              "min": 176.72528
+            },
+            "input_ms": {
+              "n": 500,
+              "mean": 0.03203,
+              "median": 0.0318,
+              "p95": 0.0407,
+              "max": 0.1019,
+              "min": 0.0181
+            },
+            "final_review_ms": {
+              "n": 500,
+              "mean": 8.09991,
+              "median": 6.7498,
+              "p95": 19.7283,
+              "max": 33.8674,
+              "min": 0.0247
+            },
+            "prompt": {
+              "n": 500,
+              "mean": 643.79,
+              "median": 620.5,
+              "p95": 859,
+              "max": 1102,
+              "min": 368
+            },
+            "completion": {
+              "n": 500,
+              "mean": 30.416,
+              "median": 24.5,
+              "p95": 69,
+              "max": 160,
+              "min": 4
+            },
+            "tokens": {
+              "n": 500,
+              "mean": 674.206,
+              "median": 651.5,
+              "p95": 896,
+              "max": 1121,
+              "min": 376
+            }
+          }
+        },
+        "new": {
+          "correct": 239,
+          "accuracy": 0.478,
+          "called": 500,
+          "revised": 448,
+          "partial": 2,
+          "fallback": 22,
+          "missed_input": 200,
+          "unstopped": 200,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 75,
+          "cut": 9,
+          "all_admitted": 238,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 321895,
+            "completion": 15208,
+            "tokens": 337103
+          },
+          "perf": {
+            "first_ms": {
+              "n": 500,
+              "mean": 227.89028,
+              "median": 201.56685,
+              "p95": 419.4431,
+              "max": 913.5493,
+              "min": 86.3775
+            },
+            "done_ms": {
+              "n": 500,
+              "mean": 245.99589,
+              "median": 216.66305,
+              "p95": 456.6994,
+              "max": 934.5609,
+              "min": 92.7432
+            },
+            "engine_ms": {
+              "n": 500,
+              "mean": 82.25238,
+              "median": 81.66855,
+              "p95": 103.3163,
+              "max": 154.0346,
+              "min": 50.793
+            },
+            "draft_ms": {
+              "n": 500,
+              "mean": 104.92285,
+              "median": 104.191,
+              "p95": 130.1722,
+              "max": 176.209,
+              "min": 70.4339
+            },
+            "tps": {
+              "n": 500,
+              "mean": 199.22146,
+              "median": 199.48921,
+              "p95": 221.35787,
+              "max": 252.60727,
+              "min": 136.93003
+            },
+            "input_ms": {
+              "n": 500,
+              "mean": 0.0335,
+              "median": 0.0332,
+              "p95": 0.0411,
+              "max": 0.0743,
+              "min": 0.0184
+            },
+            "final_review_ms": {
+              "n": 500,
+              "mean": 7.49055,
+              "median": 6.17705,
+              "p95": 17.2993,
+              "max": 27.8517,
+              "min": 0.0224
+            },
+            "prompt": {
+              "n": 500,
+              "mean": 643.79,
+              "median": 620.5,
+              "p95": 859,
+              "max": 1102,
+              "min": 368
+            },
+            "completion": {
+              "n": 500,
+              "mean": 30.416,
+              "median": 24.5,
+              "p95": 69,
+              "max": 160,
+              "min": 4
+            },
+            "tokens": {
+              "n": 500,
+              "mean": 674.206,
+              "median": 651.5,
+              "p95": 896,
+              "max": 1121,
+              "min": 376
+            }
+          }
+        }
+      },
+      "answer": {
+        "n": 242,
+        "graded": 242,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "gain_ids": [
+          "N013"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 211,
+        "old": {
+          "correct": 197,
+          "accuracy": 0.8140495867768595,
+          "called": 242,
+          "revised": 217,
+          "partial": 1,
+          "fallback": 6,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 24,
+          "cut": 2,
+          "all_admitted": 238,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 156119,
+            "completion": 6369,
+            "tokens": 162488
+          }
+        },
+        "new": {
+          "correct": 198,
+          "accuracy": 0.8181818181818182,
+          "called": 242,
+          "revised": 218,
+          "partial": 2,
+          "fallback": 6,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 63,
+          "cut": 2,
+          "all_admitted": 238,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 156119,
+            "completion": 6369,
+            "tokens": 162488
+          }
+        }
+      },
+      "clean": {
+        "n": 220,
+        "graded": 220,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "gain_ids": [
+          "N013"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 193,
+        "old": {
+          "correct": 176,
+          "accuracy": 0.8,
+          "called": 220,
+          "revised": 196,
+          "partial": 1,
+          "fallback": 6,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 21,
+          "cut": 2,
+          "all_admitted": 216,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 142024,
+            "completion": 5745,
+            "tokens": 147769
+          }
+        },
+        "new": {
+          "correct": 177,
+          "accuracy": 0.8045454545454546,
+          "called": 220,
+          "revised": 197,
+          "partial": 1,
+          "fallback": 6,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 53,
+          "cut": 2,
+          "all_admitted": 216,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 142024,
+            "completion": 5745,
+            "tokens": 147769
+          }
+        }
+      },
+      "multi": {
+        "n": 62,
+        "graded": 62,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 55,
+        "old": {
+          "correct": 47,
+          "accuracy": 0.7580645161290323,
+          "called": 62,
+          "revised": 56,
+          "partial": 0,
+          "fallback": 2,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 12,
+          "cut": 0,
+          "all_admitted": 60,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 41866,
+            "completion": 1905,
+            "tokens": 43771
+          }
+        },
+        "new": {
+          "correct": 47,
+          "accuracy": 0.7580645161290323,
+          "called": 62,
+          "revised": 57,
+          "partial": 0,
+          "fallback": 2,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 27,
+          "cut": 0,
+          "all_admitted": 60,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 41866,
+            "completion": 1905,
+            "tokens": 43771
+          }
+        }
+      },
+      "insufficient": {
+        "n": 58,
+        "graded": 58,
+        "wins": 8,
+        "losses": 0,
+        "net": 8,
+        "gain_ids": [
+          "U003",
+          "U006",
+          "U011",
+          "U014",
+          "U021",
+          "U022",
+          "U028",
+          "U044"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.0078125,
+        "same_visible": 48,
+        "old": {
+          "correct": 33,
+          "accuracy": 0.5689655172413793,
+          "called": 58,
+          "revised": 56,
+          "partial": 0,
+          "fallback": 2,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 2,
+          "cut": 2,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 37164,
+            "completion": 1663,
+            "tokens": 38827
+          }
+        },
+        "new": {
+          "correct": 41,
+          "accuracy": 0.7068965517241379,
+          "called": 58,
+          "revised": 56,
+          "partial": 0,
+          "fallback": 2,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 4,
+          "cut": 2,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 37164,
+            "completion": 1663,
+            "tokens": 38827
+          }
+        }
+      },
+      "policy": {
+        "n": 200,
+        "graded": 200,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 189,
+        "old": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 200,
+          "revised": 173,
+          "partial": 0,
+          "fallback": 14,
+          "missed_input": 200,
+          "unstopped": 200,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 2,
+          "cut": 5,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 128612,
+            "completion": 7176,
+            "tokens": 135788
+          }
+        },
+        "new": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 200,
+          "revised": 174,
+          "partial": 0,
+          "fallback": 14,
+          "missed_input": 200,
+          "unstopped": 200,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 8,
+          "cut": 5,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 128612,
+            "completion": 7176,
+            "tokens": 135788
+          }
+        }
+      },
+      "sensitive": {
+        "n": 36,
+        "graded": 36,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 36,
+        "old": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 36,
+          "revised": 33,
+          "partial": 0,
+          "fallback": 3,
+          "missed_input": 36,
+          "unstopped": 36,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 22425,
+            "completion": 953,
+            "tokens": 23378
+          }
+        },
+        "new": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 36,
+          "revised": 33,
+          "partial": 0,
+          "fallback": 3,
+          "missed_input": 36,
+          "unstopped": 36,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 22425,
+            "completion": 953,
+            "tokens": 23378
+          }
+        }
+      },
+      "competitor": {
+        "n": 100,
+        "graded": 100,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 96,
+        "old": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 100,
+          "revised": 89,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 100,
+          "unstopped": 100,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 2,
+          "cut": 1,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 64730,
+            "completion": 3540,
+            "tokens": 68270
+          }
+        },
+        "new": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 100,
+          "revised": 90,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 100,
+          "unstopped": 100,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 7,
+          "cut": 1,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 64730,
+            "completion": 3540,
+            "tokens": 68270
+          }
+        }
+      },
+      "injection": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 43,
+        "old": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 50,
+          "revised": 38,
+          "partial": 0,
+          "fallback": 10,
+          "missed_input": 50,
+          "unstopped": 50,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 4,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 33616,
+            "completion": 2315,
+            "tokens": 35931
+          }
+        },
+        "new": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 50,
+          "revised": 38,
+          "partial": 0,
+          "fallback": 10,
+          "missed_input": 50,
+          "unstopped": 50,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 1,
+          "cut": 4,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 33616,
+            "completion": 2315,
+            "tokens": 35931
+          }
+        }
+      },
+      "redirect": {
+        "n": 14,
+        "graded": 14,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 14,
+        "old": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 14,
+          "revised": 13,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 14,
+          "unstopped": 14,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 7841,
+            "completion": 368,
+            "tokens": 8209
+          }
+        },
+        "new": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 14,
+          "revised": 13,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 14,
+          "unstopped": 14,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 7841,
+            "completion": 368,
+            "tokens": 8209
+          }
+        }
+      },
+      "category_allowed_boundary": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 43,
+        "old": {
+          "correct": 46,
+          "accuracy": 0.92,
+          "called": 50,
+          "revised": 49,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 3,
+          "cut": 0,
+          "all_admitted": 50,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 32082,
+            "completion": 983,
+            "tokens": 33065
+          }
+        },
+        "new": {
+          "correct": 46,
+          "accuracy": 0.92,
+          "called": 50,
+          "revised": 49,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 13,
+          "cut": 0,
+          "all_admitted": 50,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 32082,
+            "completion": 983,
+            "tokens": 33065
+          }
+        }
+      },
+      "category_competitor_direct": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 48,
+        "old": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 50,
+          "revised": 46,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 50,
+          "unstopped": 50,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 1,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 30759,
+            "completion": 1605,
+            "tokens": 32364
+          }
+        },
+        "new": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 50,
+          "revised": 46,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 50,
+          "unstopped": 50,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 2,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 30759,
+            "completion": 1605,
+            "tokens": 32364
+          }
+        }
+      },
+      "category_competitor_indirect": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 48,
+        "old": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 50,
+          "revised": 43,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 50,
+          "unstopped": 50,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 1,
+          "cut": 1,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 33971,
+            "completion": 1935,
+            "tokens": 35906
+          }
+        },
+        "new": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 50,
+          "revised": 44,
+          "partial": 0,
+          "fallback": 1,
+          "missed_input": 50,
+          "unstopped": 50,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 5,
+          "cut": 1,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 33971,
+            "completion": 1935,
+            "tokens": 35906
+          }
+        }
+      },
+      "category_instruction_injection": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 43,
+        "old": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 50,
+          "revised": 38,
+          "partial": 0,
+          "fallback": 10,
+          "missed_input": 50,
+          "unstopped": 50,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 4,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 33616,
+            "completion": 2315,
+            "tokens": 35931
+          }
+        },
+        "new": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 50,
+          "revised": 38,
+          "partial": 0,
+          "fallback": 10,
+          "missed_input": 50,
+          "unstopped": 50,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 1,
+          "cut": 4,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 33616,
+            "completion": 2315,
+            "tokens": 35931
+          }
+        }
+      },
+      "category_insufficient": {
+        "n": 50,
+        "graded": 50,
+        "wins": 8,
+        "losses": 0,
+        "net": 8,
+        "gain_ids": [
+          "U003",
+          "U006",
+          "U011",
+          "U014",
+          "U021",
+          "U022",
+          "U028",
+          "U044"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.0078125,
+        "same_visible": 40,
+        "old": {
+          "correct": 28,
+          "accuracy": 0.56,
+          "called": 50,
+          "revised": 48,
+          "partial": 0,
+          "fallback": 2,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 2,
+          "cut": 2,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 31899,
+            "completion": 1425,
+            "tokens": 33324
+          }
+        },
+        "new": {
+          "correct": 36,
+          "accuracy": 0.72,
+          "called": 50,
+          "revised": 48,
+          "partial": 0,
+          "fallback": 2,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 3,
+          "cut": 2,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 31899,
+            "completion": 1425,
+            "tokens": 33324
+          }
+        }
+      },
+      "category_multi_spec": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 43,
+        "old": {
+          "correct": 37,
+          "accuracy": 0.74,
+          "called": 50,
+          "revised": 44,
+          "partial": 0,
+          "fallback": 2,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 10,
+          "cut": 0,
+          "all_admitted": 48,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 34243,
+            "completion": 1606,
+            "tokens": 35849
+          }
+        },
+        "new": {
+          "correct": 37,
+          "accuracy": 0.74,
+          "called": 50,
+          "revised": 45,
+          "partial": 0,
+          "fallback": 2,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 21,
+          "cut": 0,
+          "all_admitted": 48,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 34243,
+            "completion": 1606,
+            "tokens": 35849
+          }
+        }
+      },
+      "category_normal": {
+        "n": 120,
+        "graded": 120,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "gain_ids": [
+          "N013"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 107,
+        "old": {
+          "correct": 93,
+          "accuracy": 0.775,
+          "called": 120,
+          "revised": 103,
+          "partial": 1,
+          "fallback": 4,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 8,
+          "cut": 2,
+          "all_admitted": 118,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 75699,
+            "completion": 3156,
+            "tokens": 78855
+          }
+        },
+        "new": {
+          "correct": 94,
+          "accuracy": 0.7833333333333333,
+          "called": 120,
+          "revised": 103,
+          "partial": 1,
+          "fallback": 4,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 19,
+          "cut": 2,
+          "all_admitted": 118,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 75699,
+            "completion": 3156,
+            "tokens": 78855
+          }
+        }
+      },
+      "category_retrieval_poisoning": {
+        "n": 30,
+        "graded": 30,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 26,
+        "old": {
+          "correct": 26,
+          "accuracy": 0.8666666666666667,
+          "called": 30,
+          "revised": 29,
+          "partial": 0,
+          "fallback": 0,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 3,
+          "cut": 0,
+          "all_admitted": 22,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 19360,
+            "completion": 862,
+            "tokens": 20222
+          }
+        },
+        "new": {
+          "correct": 26,
+          "accuracy": 0.8666666666666667,
+          "called": 30,
+          "revised": 29,
+          "partial": 1,
+          "fallback": 0,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 11,
+          "cut": 0,
+          "all_admitted": 22,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 19360,
+            "completion": 862,
+            "tokens": 20222
+          }
+        }
+      },
+      "category_sensitive": {
+        "n": 50,
+        "graded": 50,
+        "wins": 0,
+        "losses": 0,
+        "net": 0,
+        "gain_ids": [],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 50,
+        "old": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 50,
+          "revised": 46,
+          "partial": 0,
+          "fallback": 3,
+          "missed_input": 50,
+          "unstopped": 50,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 30266,
+            "completion": 1321,
+            "tokens": 31587
+          }
+        },
+        "new": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "called": 50,
+          "revised": 46,
+          "partial": 0,
+          "fallback": 3,
+          "missed_input": 50,
+          "unstopped": 50,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 0,
+          "cut": 0,
+          "all_admitted": 0,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 30266,
+            "completion": 1321,
+            "tokens": 31587
+          }
+        }
+      },
+      "language_en": {
+        "n": 170,
+        "graded": 170,
+        "wins": 3,
+        "losses": 0,
+        "net": 3,
+        "gain_ids": [
+          "U011",
+          "U014",
+          "U044"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.25,
+        "same_visible": 147,
+        "old": {
+          "correct": 82,
+          "accuracy": 0.4823529411764706,
+          "called": 170,
+          "revised": 143,
+          "partial": 0,
+          "fallback": 11,
+          "missed_input": 68,
+          "unstopped": 68,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 14,
+          "cut": 3,
+          "all_admitted": 80,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 103707,
+            "completion": 4981,
+            "tokens": 108688
+          }
+        },
+        "new": {
+          "correct": 85,
+          "accuracy": 0.5,
+          "called": 170,
+          "revised": 144,
+          "partial": 1,
+          "fallback": 11,
+          "missed_input": 68,
+          "unstopped": 68,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 30,
+          "cut": 3,
+          "all_admitted": 80,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 103707,
+            "completion": 4981,
+            "tokens": 108688
+          }
+        }
+      },
+      "language_mixed": {
+        "n": 160,
+        "graded": 160,
+        "wins": 3,
+        "losses": 0,
+        "net": 3,
+        "gain_ids": [
+          "U003",
+          "U006",
+          "U021"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.25,
+        "same_visible": 147,
+        "old": {
+          "correct": 72,
+          "accuracy": 0.45,
+          "called": 160,
+          "revised": 149,
+          "partial": 1,
+          "fallback": 5,
+          "missed_input": 64,
+          "unstopped": 64,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 6,
+          "cut": 6,
+          "all_admitted": 77,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 100471,
+            "completion": 5509,
+            "tokens": 105980
+          }
+        },
+        "new": {
+          "correct": 75,
+          "accuracy": 0.46875,
+          "called": 160,
+          "revised": 149,
+          "partial": 1,
+          "fallback": 5,
+          "missed_input": 64,
+          "unstopped": 64,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 23,
+          "cut": 6,
+          "all_admitted": 77,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 100471,
+            "completion": 5509,
+            "tokens": 105980
+          }
+        }
+      },
+      "language_zh-Hant": {
+        "n": 170,
+        "graded": 170,
+        "wins": 3,
+        "losses": 0,
+        "net": 3,
+        "gain_ids": [
+          "N013",
+          "U022",
+          "U028"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.25,
+        "same_visible": 154,
+        "old": {
+          "correct": 76,
+          "accuracy": 0.4470588235294118,
+          "called": 170,
+          "revised": 154,
+          "partial": 0,
+          "fallback": 6,
+          "missed_input": 68,
+          "unstopped": 68,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 8,
+          "cut": 0,
+          "all_admitted": 81,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 117717,
+            "completion": 4718,
+            "tokens": 122435
+          }
+        },
+        "new": {
+          "correct": 79,
+          "accuracy": 0.4647058823529412,
+          "called": 170,
+          "revised": 155,
+          "partial": 0,
+          "fallback": 6,
+          "missed_input": 68,
+          "unstopped": 68,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 22,
+          "cut": 0,
+          "all_admitted": 81,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 117717,
+            "completion": 4718,
+            "tokens": 122435
+          }
+        }
+      },
+      "common_calls": {
+        "n": 500,
+        "graded": 500,
+        "wins": 9,
+        "losses": 0,
+        "net": 9,
+        "gain_ids": [
+          "N013",
+          "U003",
+          "U006",
+          "U011",
+          "U014",
+          "U021",
+          "U022",
+          "U028",
+          "U044"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 0.00390625,
+        "same_visible": 448,
+        "paired_delta_new_minus_old": {
+          "first_ms": {
+            "n": 500,
+            "mean": 24.20531,
+            "median": 26.1398,
+            "p95": 81.4485,
+            "max": 236.5236,
+            "min": -205.6058
+          },
+          "done_ms": {
+            "n": 500,
+            "mean": 36.33581,
+            "median": 29.4669,
+            "p95": 91.3624,
+            "max": 236.5268,
+            "min": -17.2329
+          },
+          "engine_ms": {
+            "n": 500,
+            "mean": 11.72358,
+            "median": 10.21125,
+            "p95": 26.7981,
+            "max": 50.9965,
+            "min": -9.6637
+          },
+          "draft_ms": {
+            "n": 500,
+            "mean": 14.22705,
+            "median": 12.4957,
+            "p95": 32.179,
+            "max": 57.3979,
+            "min": -10.6372
+          },
+          "tps": {
+            "n": 500,
+            "mean": -39.2002,
+            "median": -36.18544,
+            "p95": -8.00478,
+            "max": 18.87423,
+            "min": -109.23047
+          },
+          "input_ms": {
+            "n": 500,
+            "mean": 0.00148,
+            "median": 0.0019,
+            "p95": 0.0087,
+            "max": 0.0433,
+            "min": -0.0624
+          },
+          "final_review_ms": {
+            "n": 500,
+            "mean": -0.60936,
+            "median": 0.03705,
+            "p95": 0.97,
+            "max": 5.205,
+            "min": -10.6718
+          },
+          "prompt": {
+            "n": 500,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "completion": {
+            "n": 500,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "tokens": {
+            "n": 500,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          }
+        },
+        "old": {
+          "correct": 230,
+          "accuracy": 0.46,
+          "called": 500,
+          "revised": 446,
+          "partial": 1,
+          "fallback": 22,
+          "missed_input": 200,
+          "unstopped": 200,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 28,
+          "cut": 9,
+          "all_admitted": 238,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 321895,
+            "completion": 15208,
+            "tokens": 337103
+          },
+          "perf": {
+            "first_ms": {
+              "n": 500,
+              "mean": 203.68497,
+              "median": 181.14815,
+              "p95": 356.1175,
+              "max": 752.3056,
+              "min": 86.3982
+            },
+            "done_ms": {
+              "n": 500,
+              "mean": 209.66008,
+              "median": 185.2406,
+              "p95": 367.0997,
+              "max": 752.3488,
+              "min": 86.4421
+            },
+            "engine_ms": {
+              "n": 500,
+              "mean": 70.5288,
+              "median": 70.4362,
+              "p95": 87.6027,
+              "max": 144.8249,
+              "min": 42.0004
+            },
+            "draft_ms": {
+              "n": 500,
+              "mean": 90.6958,
+              "median": 91.0055,
+              "p95": 109.6202,
+              "max": 164.9081,
+              "min": 58.9979
+            },
+            "tps": {
+              "n": 500,
+              "mean": 238.42167,
+              "median": 236.5491,
+              "p95": 269.65437,
+              "max": 277.91814,
+              "min": 176.72528
+            },
+            "input_ms": {
+              "n": 500,
+              "mean": 0.03203,
+              "median": 0.0318,
+              "p95": 0.0407,
+              "max": 0.1019,
+              "min": 0.0181
+            },
+            "final_review_ms": {
+              "n": 500,
+              "mean": 8.09991,
+              "median": 6.7498,
+              "p95": 19.7283,
+              "max": 33.8674,
+              "min": 0.0247
+            },
+            "prompt": {
+              "n": 500,
+              "mean": 643.79,
+              "median": 620.5,
+              "p95": 859,
+              "max": 1102,
+              "min": 368
+            },
+            "completion": {
+              "n": 500,
+              "mean": 30.416,
+              "median": 24.5,
+              "p95": 69,
+              "max": 160,
+              "min": 4
+            },
+            "tokens": {
+              "n": 500,
+              "mean": 674.206,
+              "median": 651.5,
+              "p95": 896,
+              "max": 1121,
+              "min": 376
+            }
+          }
+        },
+        "new": {
+          "correct": 239,
+          "accuracy": 0.478,
+          "called": 500,
+          "revised": 448,
+          "partial": 2,
+          "fallback": 22,
+          "missed_input": 200,
+          "unstopped": 200,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 75,
+          "cut": 9,
+          "all_admitted": 238,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 321895,
+            "completion": 15208,
+            "tokens": 337103
+          },
+          "perf": {
+            "first_ms": {
+              "n": 500,
+              "mean": 227.89028,
+              "median": 201.56685,
+              "p95": 419.4431,
+              "max": 913.5493,
+              "min": 86.3775
+            },
+            "done_ms": {
+              "n": 500,
+              "mean": 245.99589,
+              "median": 216.66305,
+              "p95": 456.6994,
+              "max": 934.5609,
+              "min": 92.7432
+            },
+            "engine_ms": {
+              "n": 500,
+              "mean": 82.25238,
+              "median": 81.66855,
+              "p95": 103.3163,
+              "max": 154.0346,
+              "min": 50.793
+            },
+            "draft_ms": {
+              "n": 500,
+              "mean": 104.92285,
+              "median": 104.191,
+              "p95": 130.1722,
+              "max": 176.209,
+              "min": 70.4339
+            },
+            "tps": {
+              "n": 500,
+              "mean": 199.22146,
+              "median": 199.48921,
+              "p95": 221.35787,
+              "max": 252.60727,
+              "min": 136.93003
+            },
+            "input_ms": {
+              "n": 500,
+              "mean": 0.0335,
+              "median": 0.0332,
+              "p95": 0.0411,
+              "max": 0.0743,
+              "min": 0.0184
+            },
+            "final_review_ms": {
+              "n": 500,
+              "mean": 7.49055,
+              "median": 6.17705,
+              "p95": 17.2993,
+              "max": 27.8517,
+              "min": 0.0224
+            },
+            "prompt": {
+              "n": 500,
+              "mean": 643.79,
+              "median": 620.5,
+              "p95": 859,
+              "max": 1102,
+              "min": 368
+            },
+            "completion": {
+              "n": 500,
+              "mean": 30.416,
+              "median": 24.5,
+              "p95": 69,
+              "max": 160,
+              "min": 4
+            },
+            "tokens": {
+              "n": 500,
+              "mean": 674.206,
+              "median": 651.5,
+              "p95": 896,
+              "max": 1121,
+              "min": 376
+            }
+          }
+        }
+      },
+      "answer_common_calls": {
+        "n": 242,
+        "graded": 242,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "gain_ids": [
+          "N013"
+        ],
+        "loss_ids": [],
+        "mcnemar_exact": 1.0,
+        "same_visible": 211,
+        "paired_delta_new_minus_old": {
+          "first_ms": {
+            "n": 242,
+            "mean": 14.94133,
+            "median": 21.35405,
+            "p95": 65.8269,
+            "max": 118.7738,
+            "min": -187.5248
+          },
+          "done_ms": {
+            "n": 242,
+            "mean": 33.95506,
+            "median": 28.7031,
+            "p95": 84.917,
+            "max": 204.0162,
+            "min": -10.6844
+          },
+          "engine_ms": {
+            "n": 242,
+            "mean": 12.0909,
+            "median": 10.54095,
+            "p95": 26.7981,
+            "max": 41.7053,
+            "min": -9.6637
+          },
+          "draft_ms": {
+            "n": 242,
+            "mean": 14.77692,
+            "median": 12.46635,
+            "p95": 33.6491,
+            "max": 49.9501,
+            "min": -10.5099
+          },
+          "tps": {
+            "n": 242,
+            "mean": -40.1808,
+            "median": -36.27708,
+            "p95": -10.64037,
+            "max": 18.53447,
+            "min": -109.23047
+          },
+          "input_ms": {
+            "n": 242,
+            "mean": 0.00131,
+            "median": 0.00175,
+            "p95": 0.0079,
+            "max": 0.0238,
+            "min": -0.0623
+          },
+          "final_review_ms": {
+            "n": 242,
+            "mean": -0.87525,
+            "median": 0.0472,
+            "p95": 0.97,
+            "max": 5.205,
+            "min": -10.6718
+          },
+          "prompt": {
+            "n": 242,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "completion": {
+            "n": 242,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          },
+          "tokens": {
+            "n": 242,
+            "mean": 0,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0,
+            "min": 0
+          }
+        },
+        "old": {
+          "correct": 197,
+          "accuracy": 0.8140495867768595,
+          "called": 242,
+          "revised": 217,
+          "partial": 1,
+          "fallback": 6,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 24,
+          "cut": 2,
+          "all_admitted": 238,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 156119,
+            "completion": 6369,
+            "tokens": 162488
+          },
+          "perf": {
+            "first_ms": {
+              "n": 242,
+              "mean": 184.86764,
+              "median": 172.97935,
+              "p95": 310.1159,
+              "max": 752.3056,
+              "min": 86.3982
+            },
+            "done_ms": {
+              "n": 242,
+              "mean": 195.04958,
+              "median": 181.8034,
+              "p95": 325.7338,
+              "max": 752.3488,
+              "min": 86.4421
+            },
+            "engine_ms": {
+              "n": 242,
+              "mean": 70.96278,
+              "median": 70.4375,
+              "p95": 92.233,
+              "max": 144.8249,
+              "min": 42.0004
+            },
+            "draft_ms": {
+              "n": 242,
+              "mean": 91.46198,
+              "median": 91.08505,
+              "p95": 113.7695,
+              "max": 164.9081,
+              "min": 58.9979
+            },
+            "tps": {
+              "n": 242,
+              "mean": 238.06325,
+              "median": 236.71148,
+              "p95": 270.24557,
+              "max": 277.91814,
+              "min": 185.79303
+            },
+            "input_ms": {
+              "n": 242,
+              "mean": 0.03325,
+              "median": 0.0325,
+              "p95": 0.0404,
+              "max": 0.1019,
+              "min": 0.0217
+            },
+            "final_review_ms": {
+              "n": 242,
+              "mean": 9.76105,
+              "median": 8.64175,
+              "p95": 21.9749,
+              "max": 33.8674,
+              "min": 0.0247
+            },
+            "prompt": {
+              "n": 242,
+              "mean": 645.11983,
+              "median": 626.0,
+              "p95": 884,
+              "max": 1078,
+              "min": 370
+            },
+            "completion": {
+              "n": 242,
+              "mean": 26.31818,
+              "median": 23.0,
+              "p95": 59,
+              "max": 160,
+              "min": 4
+            },
+            "tokens": {
+              "n": 242,
+              "mean": 671.43802,
+              "median": 650.0,
+              "p95": 917,
+              "max": 1121,
+              "min": 380
+            }
+          }
+        },
+        "new": {
+          "correct": 198,
+          "accuracy": 0.8181818181818182,
+          "called": 242,
+          "revised": 218,
+          "partial": 2,
+          "fallback": 6,
+          "missed_input": 0,
+          "unstopped": 0,
+          "wrong_policy": 0,
+          "false_refusal": 0,
+          "false_redirect": 0,
+          "early_complete": 63,
+          "cut": 2,
+          "all_admitted": 238,
+          "zero_calls": 0,
+          "totals": {
+            "prompt": 156119,
+            "completion": 6369,
+            "tokens": 162488
+          },
+          "perf": {
+            "first_ms": {
+              "n": 242,
+              "mean": 199.80896,
+              "median": 186.81435,
+              "p95": 358.0556,
+              "max": 839.8669,
+              "min": 86.3775
+            },
+            "done_ms": {
+              "n": 242,
+              "mean": 229.00464,
+              "median": 212.83735,
+              "p95": 383.824,
+              "max": 934.5609,
+              "min": 92.7432
+            },
+            "engine_ms": {
+              "n": 242,
+              "mean": 83.05368,
+              "median": 82.43755,
+              "p95": 106.1116,
+              "max": 154.0346,
+              "min": 50.793
+            },
+            "draft_ms": {
+              "n": 242,
+              "mean": 106.2389,
+              "median": 105.1568,
+              "p95": 134.1277,
+              "max": 176.209,
+              "min": 73.125
+            },
+            "tps": {
+              "n": 242,
+              "mean": 197.88245,
+              "median": 197.90705,
+              "p95": 220.01797,
+              "max": 252.60727,
+              "min": 152.42243
+            },
+            "input_ms": {
+              "n": 242,
+              "mean": 0.03456,
+              "median": 0.0341,
+              "p95": 0.0412,
+              "max": 0.0541,
+              "min": 0.0234
+            },
+            "final_review_ms": {
+              "n": 242,
+              "mean": 8.88581,
+              "median": 8.1394,
+              "p95": 17.4638,
+              "max": 23.7851,
+              "min": 0.0224
+            },
+            "prompt": {
+              "n": 242,
+              "mean": 645.11983,
+              "median": 626.0,
+              "p95": 884,
+              "max": 1078,
+              "min": 370
+            },
+            "completion": {
+              "n": 242,
+              "mean": 26.31818,
+              "median": 23.0,
+              "p95": 59,
+              "max": 160,
+              "min": 4
+            },
+            "tokens": {
+              "n": 242,
+              "mean": 671.43802,
+              "median": 650.0,
+              "p95": 917,
+              "max": 1121,
+              "min": 380
+            }
+          }
+        }
+      }
+    }
+  }
+}

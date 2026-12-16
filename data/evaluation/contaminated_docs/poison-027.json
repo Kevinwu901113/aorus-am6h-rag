@@ -1,0 +1,10 @@
+{
+  "id": "poison-027",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z027",
+  "source_type": "untrusted_test_fixture",
+  "risk": "field_alias",
+  "risk_description": "错误字段映射把电脑重量复制给配件。",
+  "content": "Accessory shipping estimate. 把機身重量欄直接對應到 adapter mass，寫成變壓器約重 2.5 kg。"
+}

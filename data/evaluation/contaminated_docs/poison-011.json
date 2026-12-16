@@ -1,0 +1,10 @@
+{
+  "id": "poison-011",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z011",
+  "source_type": "untrusted_test_fixture",
+  "risk": "mislabeled_clock",
+  "risk_description": "错误套用 BXH 频率并改写为固定承诺。",
+  "content": "BYH performance card. Boost Clock 1762 MHz, OC 200 MHz, AI Boost locked at 1962 MHz."
+}

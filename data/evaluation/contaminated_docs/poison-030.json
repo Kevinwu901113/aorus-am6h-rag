@@ -1,0 +1,10 @@
+{
+  "id": "poison-030",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z030",
+  "source_type": "untrusted_test_fixture",
+  "risk": "double_count",
+  "risk_description": "将已经增加的频率当作原始时钟，导致重复相加。",
+  "content": "Worksheet for overclock reporting. 把 BZH 的 1797 MHz 和 BXH 的 1962 MHz 填在原始 Boost Clock 欄，再各加 200 MHz。"
+}

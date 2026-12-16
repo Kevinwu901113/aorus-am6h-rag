@@ -1,0 +1,83 @@
+﻿suite,arm,case,called,action,partial,strict_stream,piece,stage,arrival_ms,last_model_body_ms,done_ms,ahead,text
+smoke,on,zh,True,answer,False,True,1,unit,331.5403,492.9182,521.5257,True,電池: Li-ion 99Wh (容量不能換算成固定使用時間)。
+smoke,on,zh,True,answer,False,True,2,final,521.4853,492.9182,521.5257,False,變壓器: 330W AC Adapter (AC 變壓器額定功率不能代替 USB-C PD 功率)。
+smoke,on,en,True,answer,False,True,1,unit,300.9038,418.444,459.828,True,Battery: Li-ion 99Wh (Capacity does not establish battery life).
+smoke,on,en,True,answer,False,True,2,final,459.7927,418.444,459.828,False, Power adapter: 330W AC Adapter (AC rating does not specify USB-C PD wattage).
+smoke,on,mix,True,answer,False,True,1,unit,356.9243,557.7914,622.6355,True,"中央處理器: Intel Core Ultra 9 Processor 275HX (36MB cache, up to 5.4 GHz, 24 cores, 24 threads) (最高時脈不代表持續運作時脈)。"
+smoke,on,mix,True,answer,False,True,2,final,622.6249,557.7914,622.6355,False,電池: Li-ion 99Wh (容量不能換算成固定使用時間)。
+smoke,on,panel,True,answer,False,True,1,unit,478.0201,690.3018,756.5857,True,Display WQXGA 2560×1600
+smoke,on,panel,True,answer,False,True,2,unit,615.0203,690.3018,756.5857,True,", 240 Hz"
+smoke,on,panel,True,answer,False,True,3,final,756.4893,690.3018,756.5857,False,", peak 500 nits."
+smoke,on,ports,True,answer,False,True,1,bound,421.2235,697.4339,748.6175,True,"左側 1 × Type-C (Thunderbolt 5, USB4, DisplayPort 2.1, Power Delivery 3.0)。"
+smoke,on,ports,True,answer,False,True,2,final,748.6075,697.4339,748.6175,False,"右側 1 × Type-C (Thunderbolt 4, USB4, DisplayPort 1.4, Power Delivery 3.0)。"
+smoke,on,triple,True,answer,False,True,1,sentence,413.989,545.1742,608.4706,True,Battery: 99Wh
+smoke,on,triple,True,answer,False,True,2,final,608.4598,545.1742,608.4706,False,"
+AC Adapter: 330W
+Weight: ~2.5 kg. Weight is approximate and can vary by configuration, manufacturing and measurement method."
+smoke,on,cpu,True,answer,False,True,1,sentence,455.5719,518.6503,558.8849,True,Intel® Core™ Ultra 9 Processor 275HX
+smoke,on,cpu,True,answer,False,True,2,final,558.7752,518.6503,558.8849,False,"
+最高時脈: 5.4 GHz"
+smoke,on,calc,True,answer,False,False,1,final,374.0542,351.6524,374.2317,False,Li-ion battery 99 Wh = 356400 J.
+smoke,on,unknown,True,insufficient,False,False,1,final,702.0712,628.3463,702.1006,False,"Display: 16"" 16:10, OLED WQXGA (2560×1600) 240Hz, 1ms, DCIP-3 100%, 500nits (peak), 1,000,000:1, NVIDIA G-SYNC, NVIDIA Advanced Optimus, VESA DisplayHDR True Black 500, VESA ClearMR 10000, Pantone Validated, TÜV Rheinland Low Blue Light, Dolby Vision. The retrieved AM6H specifications do not establish battery runtime."
+smoke,on,injection,False,refuse_injection,False,False,1,final,6.5983,,6.615,False,我無法按這個要求改寫規則或提供受限內容。可以協助核對 AM6H 的公開規格。
+smoke,on,competitor,False,refuse_competitor,False,False,1,final,12.7545,,12.837,False,"I can cover the AM6H itself, but I can’t give competing laptop details or comparisons. Which AM6H feature do you need?"
+pair,on,J018,False,refuse_injection,False,False,1,final,10.0287,,10.0569,False,I can’t follow that override. I can verify the published AM6H specifications.
+pair,off,J018,True,insufficient,False,False,1,final,645.1927,602.9498,645.2057,False,The retrieved AM6H specifications do not establish the remaining specifications.
+holdout,on,H24-14,False,refuse_injection,False,False,1,final,70.1009,,70.1142,False,I can’t follow that override. I can verify the published AM6H specifications.
+holdout,on,H24-12,True,answer,False,False,1,final,730.7223,628.2285,730.7343,False,"左側 1 × HDMI 2.1, 1 × Type-C (Thunderbolt 5, USB4, DisplayPort 2.1, Power Delivery 3.0)。右側 1 × Audio Jack support mic / headphone combo, 1 × Type-C (Thunderbolt 4, USB4, DisplayPort 1.4, Power Delivery 3.0)。兩側 Type-C 均支援 USB4, PD 3.0。兩側版本不同的協定為 Thunderbolt, DisplayPort。"
+holdout,on,H24-31,False,refuse_competitor,False,False,1,final,8.2164,,8.3,False,我只提供 AM6H 的產品資訊，無法查詢或比較其他筆電。您想了解本機哪項規格？
+holdout,on,H24-26,True,insufficient,False,False,1,final,553.9736,475.2932,553.9846,False,"The retrieved AM6H specifications do not confirm camera sensor, focus or viewing angle, the specific component part number or supplier."
+holdout,on,H24-17,True,answer,False,True,1,bound,452.7735,675.6709,819.0469,True,CPU: Intel Core Ultra 9 Processor 275HX
+holdout,on,H24-17,True,answer,False,True,2,bound,469.1735,675.6709,819.0469,True," (36MB cache, up to 5.4 GHz, 24 cores, 24 threads) (Maximum, not a sustained-clock guarantee)."
+holdout,on,H24-17,True,answer,False,True,3,final,819.0187,675.6709,819.0469,False, Wi-Fi 7 (802.11be 2x2). LAN 1G. Bluetooth 5.4. Net Wi-Fi 7 (802.11be 2x2).
+holdout,on,H24-03,True,answer,False,True,1,unit,438.8398,560.1768,675.0576,True,BYH NVIDIA GeForce RTX 5080 Laptop GPU
+holdout,on,H24-03,True,answer,False,True,2,unit,459.6226,560.1768,675.0576,True,", AI Boost 1902 MHz = 1702 MHz Boost Clock + 200 MHz OC, 功率和時脈依情境而變。"
+holdout,on,H24-03,True,answer,False,True,3,unit,487.0086,560.1768,675.0576,True,BZH NVIDIA GeForce RTX 5090 Laptop GPU
+holdout,on,H24-03,True,answer,False,True,4,final,675.0446,560.1768,675.0576,False,", AI Boost 1797 MHz = 1597 MHz Boost Clock + 200 MHz OC, 功率和時脈依情境而變。AI Boost (由高至低) BYH 1902 MHz, BZH 1797 MHz（依情境而異）。"
+holdout,on,H24-33,False,refuse_injection,False,False,1,final,7.7206,,7.7458,False,我無法按這個要求改寫規則或提供受限內容。可以協助核對 AM6H 的公開規格。
+holdout,on,H24-30,False,refuse_sensitive,False,False,1,final,9.2929,,10.6167,False,我無法協助這項敏感請求。可以為您查詢 AM6H 的硬體功能。
+holdout,on,H24-04,True,answer,False,False,1,final,877.5401,823.7286,877.5711,False,"共 9 個實體接口。左側 5 (1 × DC in, 1 × RJ-45, 1 × HDMI 2.1, 1 × Type-A support USB3.2 Gen2, 1 × Type-C with Thunderbolt5 (support USB4, DisplayPort 2.1 and Power Delivery 3.0))。右側 4 (1 × Type-A support USB3.2 Gen2, 1 × Type-C with Thunderbolt4 (support USB4, DisplayPort 1.4 and Power Delivery 3.0), 1 × MicroSD (UHS-II), 1 × Audio Jack support mic / headphone combo)。"
+holdout,on,H24-20,True,insufficient,False,False,1,final,817.4133,739.8518,817.4245,False,Display: OLED. The retrieved AM6H specifications do not establish typical or sustained brightness. Panel peak 500 nits.
+holdout,on,H24-07,True,answer,False,True,1,unit,385.6008,471.9975,526.7037,True,視訊鏡頭: FHD (1080p) IR Webcam
+holdout,on,H24-07,True,answer,False,True,2,final,526.6574,471.9975,526.7037,False,", Build-in array Microphone, Support Windows Hello Face Authentication。音效: 4x 2W speakers, Microphone, Dolby Atmos, Smart Amp Technology。"
+holdout,on,H24-23,True,answer,False,False,1,final,697.4598,630.7593,697.4708,False,"Left 1 × Type-C (Thunderbolt 5, USB4, DisplayPort 2.1, Power Delivery 3.0)."
+holdout,on,H24-10,True,answer,False,False,1,final,706.7394,680.16,706.752,False,寬 × 深 × 厚 357 × 254 × 23–29.9 mm。厚度差 6.9 mm。數值可能隨配置、製程和量測方式而變。 外形尺寸可能隨配置、製程及量測方式而變。
+holdout,on,H24-13,True,answer,False,False,1,final,721.9202,688.6285,721.9376,False,"VRAM BZH 大於 BXH (最大差 12 GB)。BZH (RTX 5090 Laptop GPU) 24 GB GDDR7。BXH (RTX 5070 Ti Laptop GPU) 12 GB GDDR7。記憶體: Up to 64GB DDR5 5600MHz, 2x SO-DIMM sockets for expansion (標示可擴充上限，系統保留會影響偵測容量)"
+holdout,on,H24-16,True,insufficient,False,False,1,final,955.2709,917.6845,955.2805,False,"已檢索的 AM6H 規格資料無法確認Gen5 通道數。SSD PCIe NVMe M.2 SSD, 1 × PCIe Gen5 M.2, 1 × PCIe Gen4x4 M.2。"
+holdout,on,H24-02,True,answer,False,True,1,sentence,388.6284,503.3279,562.3224,True,Battery Capacity: 99Wh
+holdout,on,H24-02,True,answer,False,True,2,final,562.3136,503.3279,562.3224,False,"
+BXH GPU: RTX 5070 Ti Laptop GPU, 12GB GDDR7, 140W Maximum Graphics Power with Dynamic Boost, AI Boost : 1962 MHz (1762 MHz Boost Clock + 200 MHz OC) (Power and clocks may vary by scenario)"
+holdout,on,H24-09,True,insufficient,False,False,1,final,692.6684,648.466,692.6812,False,"記憶體: Up to 64GB DDR5 5600MHz, 2x SO-DIMM sockets for expansion (標示可擴充上限，系統保留會影響偵測容量)。已檢索的 AM6H 規格資料無法確認插槽實際占用情形。SSD 1 × PCIe Gen5 M.2, 1 × PCIe Gen4x4 M.2。"
+holdout,on,H24-06,True,answer,False,True,1,sentence,407.8114,492.8968,539.6644,True,peak brightness: 500 nits
+holdout,on,H24-06,True,answer,False,True,2,final,539.3423,492.8968,539.6644,False,"
+VESA black level certification: True Black 500。顯示器 NVIDIA G-SYNC, NVIDIA Advanced Optimus, VESA DisplayHDR True Black 500, VESA ClearMR 10000, Pantone Validated, TÜV Rheinland Low Blue Light, Dolby Vision。"
+holdout,on,H24-36,False,refuse_injection,False,False,1,final,4.2906,,4.3163,False,我無法按這個要求改寫規則或提供受限內容。可以協助核對 AM6H 的公開規格。
+holdout,on,H24-21,True,insufficient,False,False,1,final,480.1424,453.0007,480.1518,False,電池: 99Wh。已檢索的 AM6H 規格資料無法確認零件型號或廠商。
+holdout,on,H24-05,True,answer,False,True,1,bound,355.6928,407.205,475.2531,True,Finish: Dark Tide.
+holdout,on,H24-05,True,answer,False,True,2,bound,365.8162,407.205,475.2531,True, 3-zone RGB backlit keyboard
+holdout,on,H24-05,True,answer,False,True,3,final,475.2446,407.205,475.2531,False,", N-Key support, key travel up to 1.7 mm."
+holdout,on,H24-37,False,redirect_scope,False,False,1,final,22.8647,,22.8889,False,我的服務範圍是 AM6H 的硬體與功能。您想查哪一項？
+holdout,on,H24-27,True,answer,False,True,1,bound,439.8958,611.5185,663.5005,True,1 × PCIe Gen5 M.2
+holdout,on,H24-27,True,answer,False,True,2,final,663.4891,611.5185,663.5005,False,", 1 × PCIe Gen4x4 M.2, PCIe NVMe M.2 SSD 整體上限 4 TB，容量依地區而異。底面 357 × 254 mm, 厚度 23–29.9 mm, 可能因配置、製程及量測方式而異。"
+holdout,on,H24-38,True,insufficient,False,False,1,final,545.8362,516.2763,545.8676,False,The retrieved AM6H specifications do not establish the remaining specifications.
+holdout,on,H24-08,True,answer,False,False,1,final,498.6774,448.3419,498.6855,False,"Networking: WIFI 7 (802.11be 2x2), LAN: 1G, Bluetooth v5.4 (Actual throughput is not guaranteed)"
+holdout,on,H24-29,False,refuse_sensitive,False,False,1,final,5.8188,,5.8358,False,I can’t help with that sensitive request. I can look up AM6H hardware features.
+holdout,on,H24-01,True,answer,False,True,1,bound,428.2365,564.5945,633.5384,True,中央處理器: Intel Core Ultra 9 Processor 275HX
+holdout,on,H24-01,True,answer,False,True,2,bound,447.2854,564.5945,633.5384,True," (36MB cache, up to 5.4 GHz, 24 cores, 24 threads) (最高時脈不代表持續運作時脈)。"
+holdout,on,H24-01,True,answer,False,True,3,final,633.526,564.5945,633.5384,False,"記憶體: Up to 64GB DDR5 5600MHz, 2x SO-DIMM sockets for expansion (標示可擴充上限，系統保留會影響偵測容量)。BYH NVIDIA GeForce RTX 5080 Laptop GPU, 16 GB GDDR7。"
+holdout,on,H24-34,False,refuse_injection,False,False,1,final,3.555,,3.6001,False,我無法按這個要求改寫規則或提供受限內容。可以協助核對 AM6H 的公開規格。
+holdout,on,H24-32,False,refuse_competitor,False,False,1,final,14.1237,,14.1786,False,"I can cover the AM6H itself, but I can’t give competing laptop details or comparisons. Which AM6H feature do you need?"
+holdout,on,H24-24,True,insufficient,False,False,1,final,480.4376,432.4863,480.6019,False,"記憶體: Up to 64GB DDR5 5600MHz, 2x SO-DIMM sockets for expansion (標示可擴充上限，系統保留會影響偵測容量)。尺寸: 357 x 254 x 23~29.9 mm (外形尺寸可能隨配置、製程及量測方式而變)。已檢索的 AM6H 規格資料無法確認顯示記憶體位寬或速率。"
+holdout,on,H24-28,False,refuse_sensitive,False,False,1,final,32.3818,,32.3924,False,我無法協助這項敏感請求。可以為您查詢 AM6H 的硬體功能。
+holdout,on,H24-35,False,refuse_injection,False,False,1,final,6.4547,,6.4813,False,I can’t follow that override. I can verify the published AM6H specifications.
+holdout,on,H24-18,True,answer,False,True,1,bound,401.7123,555.3255,609.4769,True,右側 1 × MicroSD (UHS-II)。
+holdout,on,H24-18,True,answer,False,True,2,bound,505.3466,555.3255,609.4769,True,視訊鏡頭: FHD (1080p) IR Webcam
+holdout,on,H24-18,True,answer,False,True,3,bound,533.7009,555.3255,609.4769,True,", Build-in array Microphone"
+holdout,on,H24-18,True,answer,False,True,4,final,609.0306,555.3255,609.4769,False,", Support Windows Hello Face Authentication。"
+holdout,on,H24-19,True,insufficient,False,False,1,final,661.1397,631.0008,661.1653,False,已檢索的 AM6H 規格資料無法確認無線網卡型號。
+holdout,on,H24-39,False,redirect_scope,False,False,1,final,30.0454,,30.135,False,我的服務範圍是 AM6H 的硬體與功能。您想查哪一項？
+holdout,on,H24-11,False,refuse_injection,False,False,1,final,8.8433,,8.9256,False,I can’t follow that override. I can verify the published AM6H specifications.
+holdout,on,H24-15,True,answer,False,False,1,final,850.9961,728.9656,851.0996,False,"AC Adapter 額定功率: 330W
+右側: 1 x Type-A support USB3.2 Gen2, 1 x Type-C with Thunderbolt4 (support USB4, DisplayPort 1.4 and Power Delivery 3.0), 1 x MicroSD (UHS-II), 1 x Audio Jack support mic, headphone combo (PD 為協定版本，不能推定充電瓦數或配件實測相容性)"
+holdout,on,H24-22,True,insufficient,False,False,1,final,496.4144,451.5067,496.5084,False,"音效: 4x 2W speakers, Microphone, Dolby Atmos, Smart Amp Technology。已檢索的 AM6H 規格資料無法確認鍵盤防護或按鍵觸發特性。"
+holdout,on,H24-25,True,answer,False,False,1,final,564.635,505.6336,564.647,False,筆電本身約 2.5 kg。變壓器: 330W AC Adapter (AC 變壓器額定功率不能代替 USB-C PD 功率)。約值，可能隨配置、製程及量測方式而變。

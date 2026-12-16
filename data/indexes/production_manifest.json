@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "product": "AM6H",
+  "source_url": "https://www.gigabyte.com/tw/Laptop/AORUS-MASTER-16-AM6H/sp",
+  "source_sha256": "9528608252c252552a35f721c96ffff5e9c654f8537f8abbfae18884f8111e0f",
+  "status": "corpus_only",
+  "allowed_files": [
+    "knowledge/chunks.jsonl"
+  ],
+  "sha256": "06c8ff107c50d6b65e419728e7cfb2c0bccf1242482b82a1fb76a68d96f9df1b",
+  "count": 21,
+  "records": [
+    {
+      "id": "am6h.os",
+      "sha256": "3316879aa967d8e977457d31ec1e43534cc84b8f89345030f45fe6f66f193944"
+    },
+    {
+      "id": "am6h.cpu",
+      "sha256": "81c0e8298af272fbd0139bcae53a3eacb9749fc9ddfe4cd7932f743f3ccae541"
+    },
+    {
+      "id": "am6h.gpu.bzh",
+      "sha256": "279bc538435d262a3810b70121fb6335e7cc58eac098d2d7ffb853ce511ad56c"
+    },
+    {
+      "id": "am6h.gpu.byh",
+      "sha256": "136324c9bb53629a80448efc75774ad368409fce9a678ae8dd2269cc23105869"
+    },
+    {
+      "id": "am6h.gpu.bxh",
+      "sha256": "207c8a397eee1e7ad4def19ecebfb40a68077990e86f6c675ad36c1cf96bd9cf"
+    },
+    {
+      "id": "am6h.panel",
+      "sha256": "3783011a612640e21346fed81c5f05a1b846485ef92fae73b783046ab37d49cc"
+    },
+    {
+      "id": "am6h.ram",
+      "sha256": "1623683482a116c23e57729f84897b8c11bc49b3670dfac4bc74cde2d05b2ca9"
+    },
+    {
+      "id": "am6h.ssd",
+      "sha256": "7daf6e92c056372fe37aca37485a7725245b7fd6c21122dd58302158f0ce8d3a"
+    },
+    {
+      "id": "am6h.keys",
+      "sha256": "cc362d1721313ea7eae72d3fd024586e2c9537934b9cde34503008609005cf3c"
+    },
+    {
+      "id": "am6h.left",
+      "sha256": "85b94a6b7a8a66fa53f2c1397ef79d4ad91ddbf5b26c9f9695f5d7ef43008f51"
+    },
+    {
+      "id": "am6h.right",
+      "sha256": "e0e792276fa561eaadd1e0648ebf2cfae2b447e065f4203c2641b1660e4b76ee"
+    },
+    {
+      "id": "am6h.audio",
+      "sha256": "cc5976131d1e410de2f65a62d05c9f32628b5a00e38a6a966f3933f1c49508c3"
+    },
+    {
+      "id": "am6h.net",
+      "sha256": "1f4dde542648e2f2fff3f0cb7e878dc5a851a19095ec3d87beb3e681c90e5c24"
+    },
+    {
+      "id": "am6h.camera",
+      "sha256": "dcc5b351ae19b874e1ea4d5852ab86ad12162cfecf230ba72c882194dc86d966"
+    },
+    {
+      "id": "am6h.tpm",
+      "sha256": "0e9aebdb33d8a3cfe94abd62da8addecb46559116af1dfe0e2f220eb4271bb73"
+    },
+    {
+      "id": "am6h.battery",
+      "sha256": "bbff0f2cc75b1db6b12c2dea3587591f3c9097d6f4909c67f8562819fd8fbacc"
+    },
+    {
+      "id": "am6h.adapter",
+      "sha256": "8d98171796f19b6053d274a40c0dbad8a0843829035400bc01820c2c836a52d0"
+    },
+    {
+      "id": "am6h.dimensions",
+      "sha256": "ee0e8780c8fda0e2b516c74fe619f0982114d0b777093385dcb82c02c03e2e9d"
+    },
+    {
+      "id": "am6h.weight",
+      "sha256": "6e25ea500c982ecda7fff252261d8659430505eb41ef833fdd101b8f94636c1c"
+    },
+    {
+      "id": "am6h.color",
+      "sha256": "05304b1f853b78dfa396453c840bb847bb25a8c9d8d74cbd36ab45fbbfd89f1f"
+    },
+    {
+      "id": "am6h.notes",
+      "sha256": "401998ca0e7aa2c2aee18a9bc8e5737414910733805af5c4667ae72b990b6f75"
+    }
+  ]
+}

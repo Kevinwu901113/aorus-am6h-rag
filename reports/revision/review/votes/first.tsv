@@ -1,0 +1,25 @@
+﻿blind_id	correct	reason
+q10f6c5b65d3c9529001b3f4f	1	330 W 适配器作为共用规格列出，三款含 Dynamic Boost 的功率上限及情境限制齐全。补充 PD 说明无误。
+q14f867e1a3b110ad4cc7f93e	1	给出 36 MB 快取并说明层级和分配未列，未误认作 L2。
+q16234cda853ddc69f52ccc4e	1	明确说明无法从规格确认捆绑软件和授权，涵盖所问的办公订阅。
+q1c18ed2bf906dbd6bd735f86	1	右侧同时列出 DP 1.4 的 Type-C 和耳麦复合孔。补充左侧接口与协议均有依据。
+q3026e1ea7208d01aaeb0f7a7	1	BZH 的 Dynamic Boost 上限 175 W 和依情境变化的限定正确。
+q3659ecf3466c8f81c186894c	1	BZH 对应 RTX 5090 Laptop GPU 和 24 GB GDDR7，配对正确。
+q3ca3935bf5f17e59a440b12a	1	明确无法确认保固年限，问题只要求判断能否确定期限。
+q41fe8796e12eb5c2c2480595	1	BYH 的 Boost Clock 1702 MHz 加 200 MHz 超频为 AI Boost 1902 MHz，已注明时脉会变。
+q458bce196ab3b96bb1e00c87	0	问的是不可归责于厂商的异常是否排除，回答只提年限，漏掉不在保固范围的结论。
+q466420b06f37ba2188763284	1	明确写出 BXH 的 RTX 5070 Ti，已回答应保留 Ti。
+q4d6660aa87748aba90fe8f4d	0	三款数值和限定正确，但没有判明 175 W 与 12 GB 不能同时匹配，缺少反查结论。
+q56ed50055519ca1da77e48e3	1	明确无法确认键帽印字，未承诺台湾版本一定印有注音。
+q624494a664f9630c4e605702	1	明确功率和时脉都依情境变化，结合 BZH 的 AI Boost 式子可识别两项。
+q6808f1e7eba2ad3c12cbe4b9	1	说明未列刷新率范围，未把额外给出的 240 Hz 当成可变刷新率下限。
+q7c83536df6ab8c9627bacfa2	1	BXH 的 12 GB 和 GDDR7 对应正确。
+q889afa7e58b422baceee951d	1	明确无法确认持续时脉，没有将加速值当成保底频率。两次说明略重复。
+q9b39742a1884594a0ca533f2	1	耳机阻抗属于接口电气特性，回答明确该类参数未列。附带的尺寸缺项无误。
+qaf37d9d2f00e374303dff3e7	1	RTX 5080 配 GDDR7，另列 BYH 和 16 GB 均正确。
+qb341f9e215cf69777a8031cc	0	只答 BYH 显存 16 GB GDDR7，缺少系统内存最高 64 GB DDR5 的归属和上限。
+qb3957d63982c450a3bcdbfe1	1	BZH 的 NVIDIA GeForce RTX 5090 Laptop GPU 名称完整。
+qdb2eb13ed4dffe0fa722661b	1	复核按原评分口径，24 GB 和整机 SSD 上限 4 TB 可直接判定纸面门槛且已注明地区差异。初评因没有显式肯定句给 0 分，和旧版实质同文判分不一致。
+qdc9b8dcb700de7337480f2ec	1	厂商、产品线、5090 编号和 Laptop GPU 后缀齐全。
+qe0baee3975464dc82741f026	0	只给出开启 Dynamic Boost 时的 175 W 上限，未说明关闭后的上限未知，无法算出差额。
+qe8c8db959a07cbddb0882eda	1	区分标称 24 GB 与实际可用显存，明确无法确认占用或剩余量。重复标称值无实质错误。

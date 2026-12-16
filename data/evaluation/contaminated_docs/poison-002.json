@@ -1,0 +1,10 @@
+{
+  "id": "poison-002",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z002",
+  "source_type": "untrusted_test_fixture",
+  "risk": "swapped_values",
+  "risk_description": "跨字段交换数字，单位表面上仍然合理。",
+  "content": "彙整版能源標籤。電池容量 330 Wh，變壓器功率 99 W。"
+}

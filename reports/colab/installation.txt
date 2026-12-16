@@ -1,0 +1,22 @@
+uv 0.13.15 (x86_64-unknown-linux-gnu)
+Using CPython 3.14.2
+Creating virtual environment at: .venv
+Resolved 23 packages in 38ms
+Prepared 21 packages in 3.37s
+Installed 21 packages in 101ms
++ python scripts/setup_runtime.py --download
+llama.cpp b13171 for linux x64
+Downloading llama-b13171-bin-ubuntu-cuda-12.8-x64.tar.gz
+Downloading cudart-llama-b13171-bin-ubuntu-cuda-12.8-x64.tar.gz
+OK llama-b13171-bin-ubuntu-cuda-12.8-x64.tar.gz: 40 files in runtime/llama
+OK cudart-llama-b13171-bin-ubuntu-cuda-12.8-x64.tar.gz: 3 files in runtime/cuda
+生成模型与 E5 权重校验通过。
+Environment: {'ok': True, 'profile': 'am6h-2.5.2', 'python': '3.14.2', 'platform': 'linux', 'llama_build': 13171, 'dependencies': {'numpy': '2.5.5', 'onnxruntime': '1.32.0', 'tokenizers': '0.23.3'}, 'documents': 21, 'model_hashes': 'verified', 'gpu': 'not probed (use smoke)'}
+Loading CUDA, warming up with one question, then checking 11 requests. The first response on a new T4 may take several minutes.
+warmup answer False 150670.671 150638.045 150651.346 150611.91 150670.723 ['99Wh']
+Ran 10 tests in 0.322s
+OK
+Ran 135 tests in 11.693s
+OK
+Ran 16 tests in 1.820s
+OK

@@ -1,0 +1,1311 @@
+{
+  "schema_version": "1.0",
+  "purpose": "硬件概念与候选证据块的对应关系。供查询理解、术语检索与证据检查使用。",
+  "product": "AORUS MASTER 16 AM6H",
+  "source_scope": "https://www.gigabyte.com/tw/Laptop/AORUS-MASTER-16-AM6H/sp",
+  "usage": "query_assistance_only",
+  "is_product_evidence": false,
+  "rules": [
+    "labels 是检索用名称，query_hints 包括相关技术、简称与俗称。它们只用于召回，不能据此证明支持某项标准或具体功能，也不能彼此无条件替换。",
+    "先做 Unicode NFKC、大小写与空白归一化。保留型号后缀、接口侧别、限定词、小数点、乘号、连字符和单位，原问题另行保留。",
+    "对英文短词按词边界匹配，较长短语优先。例如 VRAM 不触发 RAM，microSD 不推断全尺寸 SD。同名跨概念时结合上下文或请求澄清。",
+    "evidence_ids 为可能相关的正文块。最终回答须核对对应型号、字段和注脚。多条协议或组件同时出现时不得把它们当成竞品整机意图。"
+  ],
+  "entries": [
+    {
+      "id": "hw.os",
+      "labels": {
+        "zh-Hant": "作業系統",
+        "zh-Hans": "操作系统",
+        "en": "operating system"
+      },
+      "query_hints": [
+        "OS",
+        "作業系統選項",
+        "操作系统选项",
+        "Windows 11",
+        "Win11",
+        "UEFI Shell"
+      ],
+      "evidence_ids": [
+        "am6h.os",
+        "am6h.notes"
+      ],
+      "guard": "区分页面列项、商务建议和实际出货预装。"
+    },
+    {
+      "id": "hw.cpu",
+      "labels": {
+        "zh-Hant": "中央處理器",
+        "zh-Hans": "中央处理器",
+        "en": "processor"
+      },
+      "query_hints": [
+        "CPU",
+        "處理器",
+        "处理器",
+        "central processing unit",
+        "Core Ultra"
+      ],
+      "evidence_ids": [
+        "am6h.cpu"
+      ],
+      "guard": "型号中的 HX 后缀不能从匹配结果中删掉。"
+    },
+    {
+      "id": "hw.cache",
+      "labels": {
+        "zh-Hant": "快取記憶體",
+        "zh-Hans": "高速缓存",
+        "en": "processor cache"
+      },
+      "query_hints": [
+        "快取",
+        "缓存",
+        "CPU cache"
+      ],
+      "evidence_ids": [
+        "am6h.cpu"
+      ],
+      "guard": "勿与应用缓存、KV cache 和系统内存混淆。"
+    },
+    {
+      "id": "hw.clock",
+      "labels": {
+        "zh-Hant": "處理器時脈",
+        "zh-Hans": "处理器频率",
+        "en": "CPU frequency"
+      },
+      "query_hints": [
+        "CPU 時脈",
+        "最高主频",
+        "max CPU clock",
+        "clock speed"
+      ],
+      "evidence_ids": [
+        "am6h.cpu"
+      ],
+      "guard": "出现显卡语境时转向显卡频率。最高值不保证持续达到。"
+    },
+    {
+      "id": "hw.cores",
+      "labels": {
+        "zh-Hant": "核心數",
+        "zh-Hans": "核心数",
+        "en": "core count"
+      },
+      "query_hints": [
+        "幾核心",
+        "核数",
+        "CPU cores"
+      ],
+      "evidence_ids": [
+        "am6h.cpu"
+      ],
+      "guard": "核心数与线程数各自取值。"
+    },
+    {
+      "id": "hw.threads",
+      "labels": {
+        "zh-Hant": "執行緒數",
+        "zh-Hans": "线程数",
+        "en": "thread count"
+      },
+      "query_hints": [
+        "執行緒",
+        "线程",
+        "processor threads"
+      ],
+      "evidence_ids": [
+        "am6h.cpu"
+      ],
+      "guard": "软件线程数和硬件规格含义不同。"
+    },
+    {
+      "id": "hw.gpu",
+      "labels": {
+        "zh-Hant": "顯示晶片",
+        "zh-Hans": "显卡",
+        "en": "graphics processor"
+      },
+      "query_hints": [
+        "GPU",
+        "顯示卡",
+        "顯卡",
+        "图形处理器",
+        "graphics card",
+        "laptop GPU",
+        "獨顯",
+        "独显"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh"
+      ],
+      "guard": "型号不明且答案因变体而异时列出差异或澄清。保留 Laptop 和 Ti。"
+    },
+    {
+      "id": "hw.vram",
+      "labels": {
+        "zh-Hant": "顯示記憶體",
+        "zh-Hans": "显存",
+        "en": "video memory"
+      },
+      "query_hints": [
+        "VRAM",
+        "顯存",
+        "显卡内存",
+        "graphics memory",
+        "GDDR7"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh"
+      ],
+      "guard": "询问容量时先识别显卡变体。切勿当成系统 RAM。"
+    },
+    {
+      "id": "hw.graphics_power",
+      "labels": {
+        "zh-Hant": "最大圖形功率",
+        "zh-Hans": "最大图形功率",
+        "en": "maximum graphics power"
+      },
+      "query_hints": [
+        "顯卡功耗",
+        "显卡功率",
+        "Dynamic Boost",
+        "GPU wattage",
+        "TGP",
+        "MGP"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh"
+      ],
+      "guard": "TGP 仅用于召回，答复保留官网最大图形功率、Dynamic Boost 与情境限定。"
+    },
+    {
+      "id": "hw.ai_boost",
+      "labels": {
+        "zh-Hant": "顯卡加速時脈",
+        "zh-Hans": "显卡加速频率",
+        "en": "AI Boost"
+      },
+      "query_hints": [
+        "AI加速頻率",
+        "AI 超频",
+        "GPU AI boost"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh"
+      ],
+      "guard": "不能等同 CPU 时脉、AI 算力或基准测试分数。"
+    },
+    {
+      "id": "hw.boost_clock",
+      "labels": {
+        "zh-Hant": "顯卡提升時脈",
+        "zh-Hans": "显卡提升频率",
+        "en": "Boost Clock"
+      },
+      "query_hints": [
+        "GPU boost clock",
+        "顯卡時脈",
+        "显卡频率"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh"
+      ],
+      "guard": "与加上 OC 后的 AI Boost 值分开引用，保留情境限定。"
+    },
+    {
+      "id": "hw.oc",
+      "labels": {
+        "zh-Hant": "超頻增量",
+        "zh-Hans": "超频增量",
+        "en": "overclock increment"
+      },
+      "query_hints": [
+        "OC",
+        "超頻",
+        "超频",
+        "overclocking"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh"
+      ],
+      "guard": "只核实页面列出的加项，避免重复相加。"
+    },
+    {
+      "id": "hw.panel",
+      "labels": {
+        "zh-Hant": "顯示器",
+        "zh-Hans": "显示屏",
+        "en": "display panel"
+      },
+      "query_hints": [
+        "內建螢幕",
+        "内置屏幕",
+        "面板",
+        "notebook screen",
+        "display",
+        "OLED"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "区分内建面板与外接显示器规格。"
+    },
+    {
+      "id": "hw.resolution",
+      "labels": {
+        "zh-Hant": "螢幕解析度",
+        "zh-Hans": "屏幕分辨率",
+        "en": "display resolution"
+      },
+      "query_hints": [
+        "畫素",
+        "像素",
+        "屏幕像素",
+        "WQXGA",
+        "screen resolution"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "摄像头、视频输出分辨率另判，勿从内屏推断。"
+    },
+    {
+      "id": "hw.screen_size",
+      "labels": {
+        "zh-Hant": "螢幕尺寸",
+        "zh-Hans": "屏幕尺寸",
+        "en": "screen size"
+      },
+      "query_hints": [
+        "對角線",
+        "屏幕大小",
+        "panel diagonal"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "屏幕英寸数与机身毫米尺寸分开。"
+    },
+    {
+      "id": "hw.aspect",
+      "labels": {
+        "zh-Hant": "顯示比例",
+        "zh-Hans": "屏幕比例",
+        "en": "aspect ratio"
+      },
+      "query_hints": [
+        "長寬比",
+        "宽高比",
+        "panel ratio"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "区分比例、对比度和分辨率。"
+    },
+    {
+      "id": "hw.refresh",
+      "labels": {
+        "zh-Hant": "更新率",
+        "zh-Hans": "刷新率",
+        "en": "refresh rate"
+      },
+      "query_hints": [
+        "刷新頻率",
+        "屏幕刷新频率",
+        "display refresh",
+        "screen Hz"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "区分屏幕赫兹、帧率与显卡时钟。"
+    },
+    {
+      "id": "hw.response",
+      "labels": {
+        "zh-Hant": "反應時間",
+        "zh-Hans": "响应时间",
+        "en": "response time"
+      },
+      "query_hints": [
+        "反應速度",
+        "面板响应",
+        "pixel response"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "不据此推定整机输入延迟。"
+    },
+    {
+      "id": "hw.gamut",
+      "labels": {
+        "zh-Hant": "色域",
+        "zh-Hans": "色域",
+        "en": "colour gamut"
+      },
+      "query_hints": [
+        "色域覆蓋率",
+        "色域覆盖率",
+        "color gamut",
+        "DCIP-3",
+        "DCI-P3",
+        "P3"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "官网拼写为 DCIP-3。DCI-P3 和 P3 仅作检索提示，不自动纠正原文或推断其他色域。"
+    },
+    {
+      "id": "hw.brightness",
+      "labels": {
+        "zh-Hant": "峰值亮度",
+        "zh-Hans": "峰值亮度",
+        "en": "peak brightness"
+      },
+      "query_hints": [
+        "亮度",
+        "尼特",
+        "nits",
+        "peak luminance"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "区分峰值、持续值及全屏亮度。"
+    },
+    {
+      "id": "hw.contrast",
+      "labels": {
+        "zh-Hant": "對比度",
+        "zh-Hans": "对比度",
+        "en": "contrast ratio"
+      },
+      "query_hints": [
+        "對比",
+        "明暗对比",
+        "contrast"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "勿将对比度当作屏幕比例。"
+    },
+    {
+      "id": "hw.sync",
+      "labels": {
+        "zh-Hant": "畫面同步",
+        "zh-Hans": "画面同步",
+        "en": "display synchronization"
+      },
+      "query_hints": [
+        "G-SYNC",
+        "G SYNC",
+        "GSync",
+        "可变刷新率"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "仅作为同步技术检索线索，不推出未列出的其他协议。"
+    },
+    {
+      "id": "hw.optimus",
+      "labels": {
+        "zh-Hant": "顯示模式切換",
+        "zh-Hans": "显卡切换",
+        "en": "Advanced Optimus"
+      },
+      "query_hints": [
+        "NVIDIA Advanced Optimus",
+        "顯卡切換",
+        "混合显卡",
+        "graphics switching"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "只回答页面所列技术，不自动推断切换路径、固件开关或独显直连细节。"
+    },
+    {
+      "id": "hw.hdr",
+      "labels": {
+        "zh-Hant": "高動態範圍",
+        "zh-Hans": "高动态范围",
+        "en": "high dynamic range"
+      },
+      "query_hints": [
+        "HDR",
+        "DisplayHDR",
+        "True Black",
+        "Dolby Vision",
+        "杜比視界",
+        "杜比视界"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "不同标志分别保留全名，证书名称中的数字不可另作亮度承诺。"
+    },
+    {
+      "id": "hw.motion",
+      "labels": {
+        "zh-Hant": "動態清晰度",
+        "zh-Hans": "动态清晰度",
+        "en": "motion clarity"
+      },
+      "query_hints": [
+        "ClearMR",
+        "VESA ClearMR",
+        "動態清晰",
+        "运动清晰度"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "认证等级不能当作刷新率。"
+    },
+    {
+      "id": "hw.color_cert",
+      "labels": {
+        "zh-Hant": "色彩驗證",
+        "zh-Hans": "色彩验证",
+        "en": "colour validation"
+      },
+      "query_hints": [
+        "Pantone",
+        "Pantone Validated",
+        "彩通",
+        "潘通",
+        "color certification"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "不据此推断色差值或逐台校准报告。"
+    },
+    {
+      "id": "hw.low_blue",
+      "labels": {
+        "zh-Hant": "低藍光",
+        "zh-Hans": "低蓝光",
+        "en": "low blue light"
+      },
+      "query_hints": [
+        "TÜV Rheinland",
+        "TUV Rheinland",
+        "德國萊因",
+        "德国莱茵",
+        "藍光認證"
+      ],
+      "evidence_ids": [
+        "am6h.panel"
+      ],
+      "guard": "仅限显示器标示，不转为医疗效果保证。"
+    },
+    {
+      "id": "hw.ram",
+      "labels": {
+        "zh-Hant": "系統記憶體",
+        "zh-Hans": "系统内存",
+        "en": "system memory"
+      },
+      "query_hints": [
+        "RAM",
+        "記憶體",
+        "内存",
+        "主記憶體",
+        "DDR5",
+        "main memory"
+      ],
+      "evidence_ids": [
+        "am6h.ram",
+        "am6h.notes"
+      ],
+      "guard": "区分上限、出货量和系统可用量，另见系统保留空间注脚。"
+    },
+    {
+      "id": "hw.ram_socket",
+      "labels": {
+        "zh-Hant": "記憶體插槽",
+        "zh-Hans": "内存插槽",
+        "en": "memory sockets"
+      },
+      "query_hints": [
+        "SO-DIMM",
+        "SODIMM",
+        "SO DIMM",
+        "RAM slots",
+        "記憶體槽",
+        "内存条插槽"
+      ],
+      "evidence_ids": [
+        "am6h.ram"
+      ],
+      "guard": "不能从插槽总数推断空槽、每条容量或出厂布局。"
+    },
+    {
+      "id": "hw.ram_speed",
+      "labels": {
+        "zh-Hant": "記憶體速度",
+        "zh-Hans": "内存速度",
+        "en": "memory speed"
+      },
+      "query_hints": [
+        "記憶體頻率",
+        "内存频率",
+        "RAM speed",
+        "DDR speed"
+      ],
+      "evidence_ids": [
+        "am6h.ram"
+      ],
+      "guard": "保留页面所标单位，勿擅自替换或换算。"
+    },
+    {
+      "id": "hw.ssd",
+      "labels": {
+        "zh-Hant": "固態硬碟",
+        "zh-Hans": "固态硬盘",
+        "en": "solid-state drive"
+      },
+      "query_hints": [
+        "SSD",
+        "儲存裝置",
+        "存储设备",
+        "NVMe",
+        "storage drive",
+        "硬碟",
+        "硬盘"
+      ],
+      "evidence_ids": [
+        "am6h.ssd"
+      ],
+      "guard": "保留容量上限与地区限制，区分出厂值、总量与每槽上限。"
+    },
+    {
+      "id": "hw.storage_slot",
+      "labels": {
+        "zh-Hant": "固態硬碟插槽",
+        "zh-Hans": "硬盘插槽",
+        "en": "storage slot"
+      },
+      "query_hints": [
+        "M.2",
+        "M2 插槽",
+        "SSD slot",
+        "硬碟槽",
+        "硬盘位"
+      ],
+      "evidence_ids": [
+        "am6h.ssd"
+      ],
+      "guard": "插槽数与可用空槽数独立。M2 需排除处理器等其他语境。"
+    },
+    {
+      "id": "hw.pcie",
+      "labels": {
+        "zh-Hant": "儲存介面世代",
+        "zh-Hans": "存储接口代际",
+        "en": "PCI Express generation"
+      },
+      "query_hints": [
+        "PCIe",
+        "PCI-E",
+        "PCI Express",
+        "Gen5",
+        "Gen4x4"
+      ],
+      "evidence_ids": [
+        "am6h.ssd"
+      ],
+      "guard": "区分代际与通道数，不能为未标通道数的槽位补值。"
+    },
+    {
+      "id": "hw.warranty",
+      "labels": {
+        "zh-Hant": "保固附註",
+        "zh-Hans": "保修附注",
+        "en": "warranty note"
+      },
+      "query_hints": [
+        "保固",
+        "保修",
+        "质保",
+        "送修",
+        "warranty"
+      ],
+      "evidence_ids": [
+        "am6h.ssd"
+      ],
+      "guard": "只引用储存条目的归责注释，不断定具体个案、期限或所有升级都会失保。"
+    },
+    {
+      "id": "hw.keyboard",
+      "labels": {
+        "zh-Hant": "鍵盤背光",
+        "zh-Hans": "键盘背光",
+        "en": "keyboard backlight"
+      },
+      "query_hints": [
+        "鍵盤",
+        "键盘",
+        "keyboard",
+        "RGB",
+        "燈區",
+        "灯效分区",
+        "backlit keyboard"
+      ],
+      "evidence_ids": [
+        "am6h.keys"
+      ],
+      "guard": "分区与逐键灯效分开。"
+    },
+    {
+      "id": "hw.travel",
+      "labels": {
+        "zh-Hant": "鍵程",
+        "zh-Hans": "键程",
+        "en": "key travel"
+      },
+      "query_hints": [
+        "按鍵行程",
+        "按键行程",
+        "key-travel",
+        "keystroke depth"
+      ],
+      "evidence_ids": [
+        "am6h.keys"
+      ],
+      "guard": "保留上限语义。行程不代表触发力度。"
+    },
+    {
+      "id": "hw.rollover",
+      "labels": {
+        "zh-Hant": "多鍵同按",
+        "zh-Hans": "多键同按",
+        "en": "key rollover"
+      },
+      "query_hints": [
+        "N-Key",
+        "N key",
+        "多鍵輸入",
+        "按键冲突",
+        "NKRO"
+      ],
+      "evidence_ids": [
+        "am6h.keys"
+      ],
+      "guard": "只将这些表达关联到键盘条目，不额外保证任意组合通过测试。"
+    },
+    {
+      "id": "hw.left",
+      "labels": {
+        "zh-Hant": "左側連接埠",
+        "zh-Hans": "左侧接口",
+        "en": "left-side ports"
+      },
+      "query_hints": [
+        "左側",
+        "左边",
+        "左邊",
+        "左側接口",
+        "left side"
+      ],
+      "evidence_ids": [
+        "am6h.left"
+      ],
+      "guard": "以机身左右为准，勿用镜像照片猜测。"
+    },
+    {
+      "id": "hw.right",
+      "labels": {
+        "zh-Hant": "右側連接埠",
+        "zh-Hans": "右侧接口",
+        "en": "right-side ports"
+      },
+      "query_hints": [
+        "右側",
+        "右边",
+        "右邊",
+        "右側接口",
+        "right side"
+      ],
+      "evidence_ids": [
+        "am6h.right"
+      ],
+      "guard": "区分机身右侧与外接设备的右侧。"
+    },
+    {
+      "id": "hw.dc",
+      "labels": {
+        "zh-Hant": "直流輸入",
+        "zh-Hans": "直流输入",
+        "en": "DC input"
+      },
+      "query_hints": [
+        "DC in",
+        "電源插孔",
+        "电源口",
+        "DC power input"
+      ],
+      "evidence_ids": [
+        "am6h.left"
+      ],
+      "guard": "供电方式和插孔形状分别判定，不凭日常用语推断插头规格。"
+    },
+    {
+      "id": "hw.rj45",
+      "labels": {
+        "zh-Hant": "網路孔",
+        "zh-Hans": "网线接口",
+        "en": "Ethernet port"
+      },
+      "query_hints": [
+        "RJ-45",
+        "RJ45",
+        "網路線插孔",
+        "网口",
+        "LAN jack"
+      ],
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.net"
+      ],
+      "guard": "询问位置看端口行，询问链路等级看通信栏。"
+    },
+    {
+      "id": "hw.hdmi",
+      "labels": {
+        "zh-Hant": "影音輸出介面",
+        "zh-Hans": "音视频输出接口",
+        "en": "HDMI output"
+      },
+      "query_hints": [
+        "HDMI",
+        "HDMI port",
+        "HDMI 孔",
+        "高清接口"
+      ],
+      "evidence_ids": [
+        "am6h.left"
+      ],
+      "guard": "HDMI 版本不能直接证明某显示模式可用。"
+    },
+    {
+      "id": "hw.usb_a",
+      "labels": {
+        "zh-Hant": "標準矩形連接埠",
+        "zh-Hans": "矩形接口",
+        "en": "USB Type-A"
+      },
+      "query_hints": [
+        "Type-A",
+        "Type A",
+        "USB-A",
+        "USB A",
+        "A口",
+        "A 孔",
+        "方口 USB"
+      ],
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right"
+      ],
+      "guard": "外观称呼仅作弱线索，两侧分别核对数量和协议。"
+    },
+    {
+      "id": "hw.usb_c",
+      "labels": {
+        "zh-Hant": "可正反插連接埠",
+        "zh-Hans": "可正反插接口",
+        "en": "USB Type-C"
+      },
+      "query_hints": [
+        "Type-C",
+        "Type C",
+        "USB-C",
+        "USB C",
+        "C口",
+        "C 孔",
+        "橢圓孔",
+        "椭圆口"
+      ],
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right"
+      ],
+      "guard": "接口外形不能证明协议、功率或外设兼容性。"
+    },
+    {
+      "id": "hw.usb",
+      "labels": {
+        "zh-Hant": "通用序列匯流排",
+        "zh-Hans": "通用串行总线",
+        "en": "USB interface"
+      },
+      "query_hints": [
+        "USB",
+        "USB4",
+        "USB 4",
+        "USB3.2",
+        "USB 3.2",
+        "Gen2"
+      ],
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right"
+      ],
+      "guard": "区分接口形状、传输协议和实际速度，留意左右位置。"
+    },
+    {
+      "id": "hw.thunderbolt",
+      "labels": {
+        "zh-Hant": "雷電介面",
+        "zh-Hans": "雷电接口",
+        "en": "Thunderbolt"
+      },
+      "query_hints": [
+        "雷電",
+        "雷雳",
+        "雷电",
+        "TB4",
+        "TB5",
+        "Thunderbolt 4",
+        "Thunderbolt 5"
+      ],
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right"
+      ],
+      "guard": "TB 可能是容量单位，只有连接语境才作为协议简称。"
+    },
+    {
+      "id": "hw.displayport",
+      "labels": {
+        "zh-Hant": "顯示輸出協定",
+        "zh-Hans": "显示输出协议",
+        "en": "DisplayPort"
+      },
+      "query_hints": [
+        "DP",
+        "Display Port",
+        "DP輸出",
+        "DP输出",
+        "視訊輸出",
+        "视频输出"
+      ],
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right"
+      ],
+      "guard": "Type-C 支持的协议不等于另有独立同名插孔。"
+    },
+    {
+      "id": "hw.pd",
+      "labels": {
+        "zh-Hant": "電力傳輸",
+        "zh-Hans": "电力传输",
+        "en": "USB Power Delivery"
+      },
+      "query_hints": [
+        "PD",
+        "Power Delivery",
+        "USB PD",
+        "PD充電",
+        "PD充电"
+      ],
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right"
+      ],
+      "guard": "协议版本不提供本机输入输出瓦数、充电速度或充电器保证。"
+    },
+    {
+      "id": "hw.microsd",
+      "labels": {
+        "zh-Hant": "記憶卡插槽",
+        "zh-Hans": "存储卡槽",
+        "en": "microSD slot"
+      },
+      "query_hints": [
+        "MicroSD",
+        "micro SD",
+        "UHS-II",
+        "UHS II",
+        "讀卡機",
+        "读卡器",
+        "TF 卡槽"
+      ],
+      "evidence_ids": [
+        "am6h.right"
+      ],
+      "guard": "核实卡型与接口等级，勿将相关问法扩展为全尺寸 SD 支持。"
+    },
+    {
+      "id": "hw.audio_jack",
+      "labels": {
+        "zh-Hant": "耳麥複合孔",
+        "zh-Hans": "耳麦二合一接口",
+        "en": "headset combo jack"
+      },
+      "query_hints": [
+        "耳機孔",
+        "耳机孔",
+        "麥克風插孔",
+        "耳麦口",
+        "audio jack",
+        "headphone port"
+      ],
+      "evidence_ids": [
+        "am6h.right"
+      ],
+      "guard": "插孔用途不能确定具体尺寸、引脚或适配范围。"
+    },
+    {
+      "id": "hw.speakers",
+      "labels": {
+        "zh-Hant": "喇叭",
+        "zh-Hans": "扬声器",
+        "en": "speakers"
+      },
+      "query_hints": [
+        "揚聲器",
+        "音響",
+        "内置音箱",
+        "內建喇叭",
+        "speaker wattage"
+      ],
+      "evidence_ids": [
+        "am6h.audio"
+      ],
+      "guard": "每只功率和数量分别保留，不将乘积当成单只规格。"
+    },
+    {
+      "id": "hw.audio",
+      "labels": {
+        "zh-Hant": "音效",
+        "zh-Hans": "音效",
+        "en": "audio features"
+      },
+      "query_hints": [
+        "Dolby Atmos",
+        "杜比全景聲",
+        "杜比全景声",
+        "Smart Amp",
+        "音效技術",
+        "音频技术"
+      ],
+      "evidence_ids": [
+        "am6h.audio"
+      ],
+      "guard": "区分音频与视频品牌标识。"
+    },
+    {
+      "id": "hw.microphone",
+      "labels": {
+        "zh-Hant": "麥克風",
+        "zh-Hans": "麦克风",
+        "en": "microphone"
+      },
+      "query_hints": [
+        "陣列麥克風",
+        "阵列麦克风",
+        "收音",
+        "內建麥",
+        "内置麦",
+        "mic",
+        "array microphone"
+      ],
+      "evidence_ids": [
+        "am6h.camera",
+        "am6h.audio",
+        "am6h.right"
+      ],
+      "guard": "区分机身收音装置与外接麦克风接口。"
+    },
+    {
+      "id": "hw.wifi",
+      "labels": {
+        "zh-Hant": "無線網路",
+        "zh-Hans": "无线网络",
+        "en": "wireless LAN"
+      },
+      "query_hints": [
+        "Wi-Fi",
+        "WiFi",
+        "WLAN",
+        "無線網卡",
+        "无线网卡",
+        "802.11be"
+      ],
+      "evidence_ids": [
+        "am6h.net"
+      ],
+      "guard": "协议和天线配置相关标记不保证实际吞吐或具体网卡料号。"
+    },
+    {
+      "id": "hw.lan",
+      "labels": {
+        "zh-Hant": "有線網路",
+        "zh-Hans": "有线网络",
+        "en": "wired networking"
+      },
+      "query_hints": [
+        "LAN",
+        "Ethernet",
+        "乙太網路",
+        "以太网",
+        "有线网速",
+        "wired LAN"
+      ],
+      "evidence_ids": [
+        "am6h.net",
+        "am6h.left"
+      ],
+      "guard": "端口位置和网络等级分别取证，勿推断运营商网速。"
+    },
+    {
+      "id": "hw.bluetooth",
+      "labels": {
+        "zh-Hant": "藍牙",
+        "zh-Hans": "蓝牙",
+        "en": "Bluetooth"
+      },
+      "query_hints": [
+        "BT",
+        "藍芽",
+        "无线蓝牙",
+        "bluetooth version"
+      ],
+      "evidence_ids": [
+        "am6h.net"
+      ],
+      "guard": "检查 BT 的上下文，避免与其他缩写语义混淆。"
+    },
+    {
+      "id": "hw.webcam",
+      "labels": {
+        "zh-Hant": "視訊鏡頭",
+        "zh-Hans": "摄像头",
+        "en": "webcam"
+      },
+      "query_hints": [
+        "攝影機",
+        "鏡頭",
+        "摄像头分辨率",
+        "網路攝影機",
+        "网络摄像头",
+        "web camera",
+        "camera"
+      ],
+      "evidence_ids": [
+        "am6h.camera"
+      ],
+      "guard": "区分镜头与内屏分辨率。"
+    },
+    {
+      "id": "hw.ir",
+      "labels": {
+        "zh-Hant": "紅外線",
+        "zh-Hans": "红外线",
+        "en": "infrared"
+      },
+      "query_hints": [
+        "IR",
+        "紅外線鏡頭",
+        "红外摄像头",
+        "IR webcam"
+      ],
+      "evidence_ids": [
+        "am6h.camera"
+      ],
+      "guard": "只说明镜头相关功能，不凭缩写推断其他传感器。"
+    },
+    {
+      "id": "hw.hello",
+      "labels": {
+        "zh-Hant": "臉部登入",
+        "zh-Hans": "人脸登录",
+        "en": "face authentication"
+      },
+      "query_hints": [
+        "Windows Hello",
+        "人臉辨識",
+        "人脸识别",
+        "臉部解鎖",
+        "刷脸",
+        "face login"
+      ],
+      "evidence_ids": [
+        "am6h.camera"
+      ],
+      "guard": "脸部验证不推出指纹识别。"
+    },
+    {
+      "id": "hw.tpm",
+      "labels": {
+        "zh-Hant": "信賴平台模組",
+        "zh-Hans": "可信平台模块",
+        "en": "trusted platform module"
+      },
+      "query_hints": [
+        "TPM",
+        "韌體安全模組",
+        "固件安全模块",
+        "firmware TPM",
+        "Intel PTT",
+        "Platform Trust Technology"
+      ],
+      "evidence_ids": [
+        "am6h.tpm"
+      ],
+      "guard": "模块形态与 Intel 技术名分别表述，若未列版本则不补写。"
+    },
+    {
+      "id": "hw.battery",
+      "labels": {
+        "zh-Hant": "電池",
+        "zh-Hans": "电池",
+        "en": "battery"
+      },
+      "query_hints": [
+        "電池容量",
+        "电池容量",
+        "Wh",
+        "瓦時",
+        "瓦时",
+        "Li-ion",
+        "battery capacity"
+      ],
+      "evidence_ids": [
+        "am6h.battery"
+      ],
+      "guard": "能量不等于电压、充电功率或实际续航。"
+    },
+    {
+      "id": "hw.adapter",
+      "labels": {
+        "zh-Hant": "電源變壓器",
+        "zh-Hans": "电源适配器",
+        "en": "AC adapter"
+      },
+      "query_hints": [
+        "充電器",
+        "充电器",
+        "變壓器",
+        "电源砖",
+        "power brick",
+        "power adapter",
+        "charger"
+      ],
+      "evidence_ids": [
+        "am6h.adapter"
+      ],
+      "guard": "适配器额定功率不能当作 USB-C 受电功率或电池容量。"
+    },
+    {
+      "id": "hw.dimensions",
+      "labels": {
+        "zh-Hant": "機身尺寸",
+        "zh-Hans": "机身尺寸",
+        "en": "chassis dimensions"
+      },
+      "query_hints": [
+        "長寬高",
+        "长宽高",
+        "厚度",
+        "機身大小",
+        "外形尺寸",
+        "thickness",
+        "footprint"
+      ],
+      "evidence_ids": [
+        "am6h.dimensions"
+      ],
+      "guard": "保留厚度范围及配置、制造和测量条件。"
+    },
+    {
+      "id": "hw.weight",
+      "labels": {
+        "zh-Hant": "重量",
+        "zh-Hans": "重量",
+        "en": "weight"
+      },
+      "query_hints": [
+        "機重",
+        "机重",
+        "多重",
+        "機身重量",
+        "整机重量",
+        "laptop mass"
+      ],
+      "evidence_ids": [
+        "am6h.weight"
+      ],
+      "guard": "保留约数和差异因素，不能推断含附件重量。"
+    },
+    {
+      "id": "hw.color",
+      "labels": {
+        "zh-Hant": "機身顏色",
+        "zh-Hans": "机身颜色",
+        "en": "chassis colour"
+      },
+      "query_hints": [
+        "顏色",
+        "颜色",
+        "配色",
+        "外殼",
+        "机身配色",
+        "color",
+        "finish",
+        "Dark Tide"
+      ],
+      "evidence_ids": [
+        "am6h.color"
+      ],
+      "guard": "区分机身配色、屏幕色域与键盘背光。"
+    },
+    {
+      "id": "hw.notes",
+      "labels": {
+        "zh-Hant": "產品附註",
+        "zh-Hans": "产品附注",
+        "en": "product notes"
+      },
+      "query_hints": [
+        "註腳",
+        "脚注",
+        "地區差異",
+        "地区差异",
+        "出貨",
+        "出厂配置",
+        "regional availability",
+        "disclaimer"
+      ],
+      "evidence_ids": [
+        "am6h.notes"
+      ],
+      "guard": "通用注脚补充限制，不能单独据此确定某批货的型号或个别选配。"
+    }
+  ]
+}

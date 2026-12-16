@@ -1,0 +1,33 @@
+AM6H data verification | 2026-12-14 | Asia/Taipei
+Offline checks only. No model or index.
+uv 0.11.23 (3cdf50e09 2026-06-19 x86_64-pc-windows-msvc)
+Python 3.14.2
+
+uv run --offline --locked --no-cache python -B scripts/build_data.py
+Verified production chunks 21 development 20 benchmark 28
+Curated evaluation, moderation and dictionary files are never overwritten.
+
+uv run --offline --locked --no-cache python -B scripts/validate_data.py
+PASS data only | 58 source rows | 21 chunks | 500 candidates | 30 excluded fixtures | 20 dev | 28 benchmark
+159750 pairs, 10 reviewed, no normalized duplicate
+
+uv run --offline --locked --no-cache python -B scripts/test_data.py
+test_empty_question_and_label_changes (__main__.DataBoundary.test_empty_question_and_label_changes) ... ok
+test_false_answer_or_extra_number (__main__.DataBoundary.test_false_answer_or_extra_number) ... ok
+test_gpu_mixup (__main__.DataBoundary.test_gpu_mixup) ... ok
+test_left_right_and_missing_pd (__main__.DataBoundary.test_left_right_and_missing_pd) ... ok
+test_legacy_leak_with_full_width_and_punctuation (__main__.DataBoundary.test_legacy_leak_with_full_width_and_punctuation) ... ok
+test_manifest_cannot_whitelist_evaluation (__main__.DataBoundary.test_manifest_cannot_whitelist_evaluation) ... ok
+test_mismatched_benchmark_pair (__main__.DataBoundary.test_mismatched_benchmark_pair) ... ok
+test_missing_or_fake_evidence (__main__.DataBoundary.test_missing_or_fake_evidence) ... ok
+test_only_verified_production_chunks (__main__.DataBoundary.test_only_verified_production_chunks) ... ok
+test_source_fingerprint_catches_change_even_on_mobile_and_desktop (__main__.DataBoundary.test_source_fingerprint_catches_change_even_on_mobile_and_desktop) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.188s
+
+OK
+
+uv run --offline --locked --no-cache python -B scripts/validate_data.py
+PASS data only | 58 source rows | 21 chunks | 500 candidates | 30 excluded fixtures | 20 dev | 28 benchmark
+159750 pairs, 10 reviewed, no normalized duplicate

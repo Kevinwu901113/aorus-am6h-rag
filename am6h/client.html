@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AM6H · 規格助手</title>
+<style nonce="__NONCE__">
+*{box-sizing:border-box}
+body{margin:0;color:#182029;background:#f3f5f6;font:16px/1.6 system-ui,"Microsoft JhengHei",sans-serif}
+main,header{width:min(850px,92vw);margin:auto}
+header,.line,.foot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:78px;border-bottom:1px solid #cbd1d7;font-weight:700;letter-spacing:.06em}
+.logo{display:inline-block;width:22px;height:15px;transform:skew(-27deg);border-left:7px solid #ef571a;border-right:12px solid #ef571a;margin:0 14px 0 4px}
+small,.status,.foot{font-size:13px;color:#4d5968;letter-spacing:.02em}
+.status:before{content:'';display:inline-block;height:8px;width:8px;margin-right:7px;background:#008260;border-radius:100%}
+.intro{position:relative;isolation:isolate;margin:52px 0 32px}
+h1{font-size:clamp(32px,5vw,46px);letter-spacing:-.05em;line-height:1.2;margin:8px 0 12px}
+p{margin:0;color:#485563}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.14em;color:#a1350c}
+svg{width:26%;position:absolute;right:12px;top:0;z-index:-1}
+form,section{background:white;border:1px solid #cbd1d7;border-radius:12px;padding:22px}
+form:focus-within{border-color:#7e8b98;box-shadow:0 4px 16px #1d27330a}
+textarea,button{color:inherit;font:inherit}
+textarea{display:block;width:100%;resize:vertical;min-height:86px;outline:none;border:none;padding:1px;line-height:1.6;font-size:18px}
+button{cursor:pointer;border-radius:7px;border:1px solid #cbd1d7;background:white;padding:7px 12px}
+button:hover{border-color:#182029}
+button:disabled{opacity:.5;cursor:default}
+#submit{font-size:15px;font-weight:600;background:#202933;color:white;border:0;padding:10px 22px;min-width:118px}
+#submit:hover{background:#384553}
+#submit[data-running]{background:#a1350c}
+.modes{display:inline-flex;gap:2px;background:#f2f4f6;border-radius:8px;padding:3px}
+.modes button{font-size:13px;border:1px solid transparent;padding:4px 12px;color:#505b67;background:none}
+.modes button[aria-pressed=true]{background:white;border-color:#d6dbe1;color:#172332;font-weight:600;box-shadow:0 1px 3px #1c28340b}
+.modes button:hover{color:#a1350c}
+.compose{justify-content:flex-start;flex-wrap:wrap;gap:10px}
+.compose #submit{margin-left:auto}
+nav{display:flex;gap:10px;margin:16px 0 25px;flex-wrap:wrap}
+nav button{font-size:14px;background:none}
+section{position:relative;border-top:3px solid #ed5a23}
+h2{margin:0;font-size:16px}
+#out{font-size:18px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.85;margin:14px 0 4px}
+#out:empty{margin:0}
+#out[data-typing]::after{content:"";display:inline-block;width:2px;height:1em;margin-left:2px;vertical-align:-.11em;background:#df501a}
+#state{font-weight:500;font-size:14px;color:#545d65}
+#state[data-alert]{color:#a1350c}
+.foot{border-top:1px solid #ebedef;margin-top:16px;padding-top:12px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+details{margin-top:12px;font-size:14px}
+summary{width:fit-content;cursor:pointer;color:#445567}
+summary:focus-visible{outline:2px solid #b54319}
+#segments{list-style:none;padding:0;margin:10px 0 0}
+#segments li{display:grid;grid-template-columns:6.4em 1fr;gap:12px;padding:7px 0}
+#segments li+li{border-top:1px solid #ebedef}
+#segments span{white-space:pre-wrap;overflow-wrap:anywhere}
+#segments small{font-variant-numeric:tabular-nums;color:#974421}
+footer{font-size:13px;color:#596470;margin:22px 0 36px}
+@media(max-width:690px){svg{display:none}header{height:60px}.intro{margin:30px 0 22px}form,section{padding:16px}nav{gap:6px}nav button{padding:6px 9px}.hint{display:none}.foot{gap:4px}}
+@media(max-width:420px){.compose small{display:none}.modes button{padding:4px 9px}.compose #submit{min-width:0;padding:9px 14px}}
+</style>
+<header><span><i class="logo"></i>AM6H</span><span class="status">本機模式</span></header>
+<main>
+<div class="intro">
+<div class="kicker">AORUS MASTER 16</div>
+<h1>AM6H 規格助手</h1>
+<p>查詢硬體、版本差異與連接埠。每次提問獨立處理。</p>
+<svg viewBox="0 0 230 138" fill="none" stroke-linejoin="round" aria-hidden="true">
+<g stroke="#53616c" stroke-width="1.6"><path d="M18 16 167 3 187 91 39 104Z" fill="#e4e9ec"/><path d="M24 21 163 9 181 86 43 98Z" fill="#f7f8fa"/><path d="M39 104 187 91 226 112 79 128Z" fill="#e4e9ec"/><path d="M39 104V109L79 133 226 117V112M79 128V133"/><path d="M65 105 182 95 201 105 85 116Z"/><path d="m119 116 29-3 10 5-29 3z"/></g>
+<g stroke="#e85a24" stroke-width="2"><path d="m88 75 23-44m-14 43 23-44m-14 43 23-44"/></g>
+</svg></div>
+<form id="form">
+<textarea id="q" maxlength="400" rows="3" placeholder="例如，左右兩側的 Thunderbolt 和 DisplayPort 版本各是什麼？" aria-label="問題" required></textarea>
+<div class="line compose">
+<div class="modes" role="group" aria-label="回覆顯示方式">
+<button type="button" id="typed" aria-pressed="true" title="逐字顯示已查核的內容">逐字</button>
+<button type="button" id="instant" aria-pressed="false" title="收到已查核的段落後立即顯示">即時</button>
+</div>
+<small><span id="count">0 / 400</span><span class="hint">　Enter 送出 · Shift + Enter 換行</span></small>
+<button id="submit">送出問題 ↗</button></div>
+</form>
+<nav aria-label="範例問題">
+<button data-q="AM6H 的電池容量是多少？隨附的 AC 變壓器是幾瓦？">電池與電源</button>
+<button data-q="請分別列出 AM6H 左側和右側的 Thunderbolt 版本及 DisplayPort 版本，每側一句。">左右連接埠</button>
+<button data-q="AM6H 的 CPU 型號與最高時脈是多少？電池容量多少 Wh？">處理器與電池</button>
+<button data-q="How many hours does the battery last streaming video at 50% brightness?">Battery life</button>
+</nav>
+<section id="response" hidden>
+<div class="line"><h2>回覆</h2><span id="state" role="status"></span></div>
+<div id="out" aria-live="polite" aria-atomic="false"></div>
+<div class="foot"><span id="timing"></span><span id="ref"></span></div>
+<details hidden id="timings"><summary>查看每段接收時間</summary>
+<ol aria-label="從送出問題起計時" id="segments"></ol>
+</details>
+</section>
+<footer>資料來源為技嘉台灣 AM6H 公開規格頁。實際出貨配置可能因地區而異。</footer>
+</main>
+<script nonce="__NONCE__">
+const $ = id => document.getElementById(id);
+const q = $('q'), form = $('form'), submit = $('submit'), output = $('out');
+let controller, display;
+const segmenter = typeof Intl.Segmenter === 'function'
+  ? new Intl.Segmenter('zh-Hant', {granularity:'grapheme'}) : null;
+const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+let typed = !motion.matches && Boolean(segmenter);
+function selectMode(value) {
+  typed = value && Boolean(segmenter);
+  $('typed').setAttribute('aria-pressed', String(typed));
+  $('instant').setAttribute('aria-pressed', String(!typed));
+  if (!typed) display?.flush();
+}
+$('typed').disabled = !segmenter;
+$('typed').onclick = () => selectMode(true);
+$('instant').onclick = () => selectMode(false);
+selectMode(typed);
+motion.addEventListener('change', e => { if (e.matches) selectMode(false); });
+document.addEventListener('visibilitychange', () => { if (document.hidden) display?.flush(); });
+
+// The reader never waits for rendering. Only approved SSE text enters this queue.
+function present(start, update) {
+  const buffer = document.createTextNode('');
+  output.append(buffer);
+  const queue = [];
+  let cursor = 0, tick = 0, due = 0, resolve;
+  let first = null, last = null;
+  function append(text) {
+    buffer.appendData(text);
+    last = Math.round(performance.now() - start);
+    if (first === null) { first = last; update(); }
+  }
+  function idle() {
+    queue.length = cursor = tick = 0;
+    output.removeAttribute('data-typing');
+    if (resolve) { resolve(); resolve = undefined; }
+  }
+  function flush() {
+    if (tick) clearTimeout(tick);
+    if (cursor < queue.length) append(queue.slice(cursor).join(''));
+    idle();
+  }
+  function step() {
+    const now = performance.now();
+    // Keep time independently of the GPU's refresh rate. Catch up only
+    // if a busy tab could not paint between two scheduled characters.
+    while (cursor < queue.length && now >= due) {
+      append(queue[cursor++]);
+      due += 26;
+    }
+    if (cursor === queue.length) return idle();
+    output.setAttribute('data-typing','');
+    tick = setTimeout(step, Math.max(1, Math.ceil(due - performance.now())));
+  }
+  return {
+    push(text) {
+      if (!typed || document.hidden) { flush(); append(text); return; }
+      for (const part of segmenter.segment(text)) queue.push(part.segment);
+      if (!tick) { due = Math.max(due, performance.now()); step(); }
+    },
+    get first() { return first; },
+    get last() { return last; },
+    get pending() { return cursor < queue.length; },
+    finish() { if (this.pending) return new Promise(r => { resolve = r; }); },
+    flush
+  };
+}
+q.oninput = () => $('count').textContent = q.value.length + ' / 400';
+q.onkeydown = e => {
+  if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {
+    e.preventDefault();
+    if (!controller) form.requestSubmit();
+  }
+};
+for (const button of document.querySelectorAll('nav button')) button.onclick = () => {
+  q.value = button.dataset.q; q.oninput(); q.focus();
+};
+function busy(active) {
+  submit.toggleAttribute('data-running', active);
+  submit.textContent = active ? '停止接收' : '送出問題 ↗';
+  q.readOnly = active;
+  for (const b of document.querySelectorAll('nav button')) b.disabled = active;
+}
+const labels = {answer:'已完成', insufficient:'部分資料未列明', clarify:'需要補充資訊',
+  partial:'僅顯示已核對的部分', blocked_output:'已停止輸出', redirect_scope:'服務範圍說明'};
+form.onsubmit = async e => {
+  e.preventDefault();
+  if (controller) {
+    if (display?.received) display.flush();
+    else controller.abort();
+    return;
+  }
+  if (!q.value.trim()) { q.focus(); return; }
+  const start = performance.now();
+  controller = new AbortController();
+  busy(true);
+  $('response').hidden = false;
+  $('state').textContent = '正在查核…'; $('state').removeAttribute('data-alert');
+  $('segments').replaceChildren(); $('timings').hidden = true;
+  output.replaceChildren(); $('ref').textContent = ''; $('timing').textContent = '';
+  // Keep the response in view on short screens without scrolling on every update.
+  $('response').scrollIntoView({block:'nearest'});
+  let reader, first = null, count = 0, pending = '', done = false, received = null;
+  output.setAttribute('aria-busy','true');
+  function timing(finished = false) {
+    if (!display || display.first === null) return;
+    const parts = ['首字顯示 ' + display.first + ' ms', count + ' 段'];
+    if (received !== null) parts.push('接收完成 ' + received + ' ms');
+    if (finished) parts.push('顯示完成 ' + display.last + ' ms');
+    $('timing').textContent = parts.join('　·　');
+  }
+  display = present(start, timing);
+  try {
+    const res = await fetch('/ask', {method:'POST', headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({question:q.value.trim()}), signal:controller.signal});
+    if (!res.ok || !res.body || !res.headers.get('Content-Type')?.startsWith('text/event-stream')) throw Error();
+    reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
+    while (!done) {
+      const chunk = await reader.read();
+      if (controller.signal.aborted || chunk.done) throw Error();
+      pending += chunk.value;
+      let end;
+      while ((end = pending.indexOf('\n\n')) !== -1) {
+        const frame = pending.slice(0, end); pending = pending.slice(end+2);
+        if (!frame.startsWith('data: ')) throw Error();
+        const event = JSON.parse(frame.slice(6));
+        const elapsed = Math.round(performance.now() - start);
+        if (event.type === 'delta' && typeof event.text === 'string' && event.text) {
+          count++;
+          const item = document.createElement('li');
+          const stamp = document.createElement('small');
+          const content = document.createElement('span');
+          stamp.textContent = '+' + elapsed + ' ms';
+          content.textContent = event.text.trimStart();
+          item.append(stamp, content);
+          $('segments').append(item);
+          if (first === null) {
+            first = elapsed;
+            $('state').textContent = '接收中…';
+          }
+          display.push(event.text);
+          timing();
+        } else if (event.type === 'done' && count) {
+          received = elapsed;
+          display.received = true;
+          timing();
+          if (display.pending) {
+            submit.textContent = '顯示全部';
+            $('state').textContent = '逐字顯示中…';
+            await display.finish();
+          }
+          $('state').textContent = labels[event.action] || '已依政策回覆';
+          $('state').toggleAttribute('data-alert', Boolean(event.partial));
+          timing(true);
+          $('timings').hidden = false;
+          if (event.request_id) $('ref').textContent = '記錄 ' + event.request_id.slice(0, 10);
+          done = true; break;
+        } else throw Error();
+      }
+    }
+  } catch {
+    display.flush();
+    $('state').textContent = controller.signal.aborted ? '已停止接收，回覆可能不完整' : '連線中斷，回覆未完成';
+    $('state').setAttribute('data-alert',''); controller.abort();
+  } finally {
+    reader?.releaseLock();
+    output.setAttribute('aria-busy','false');
+    display = undefined;
+    controller = undefined; busy(false);
+  }
+};
+</script>
+</html>

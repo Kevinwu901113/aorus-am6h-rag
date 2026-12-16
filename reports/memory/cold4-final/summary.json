@@ -1,0 +1,203 @@
+{
+  "device": {
+    "name": "NVIDIA GeForce RTX 4080",
+    "driver": "621.01",
+    "interval_ms": 25
+  },
+  "decimal_limit_mib": 3814.697265625,
+  "allocated_mib": 7552,
+  "idle_free_mib": {
+    "min": 11084.3828125,
+    "median": 11084.3828125,
+    "max": 11084.8828125
+  },
+  "preload_free_mib": {
+    "min": 3323.2109375,
+    "median": 3323.2109375,
+    "max": 3325.0859375
+  },
+  "engine_load_ms": 890.3885,
+  "active_samples": 425,
+  "gap_ms_median": 25.05885,
+  "gap_ms_max": 319.4202,
+  "reservation_counters_stable": true,
+  "active_free_mib": {
+    "min": 1725.859375,
+    "median": 1741.7890625,
+    "max": 3325.0859375
+  },
+  "load_missing_pid": 4,
+  "dedicated_peak_mib": 1583.52734375,
+  "shared_peak_mib": 94.0,
+  "gpu_used_peak_mib": 14650.140625,
+  "observed_free_plus_dedicated_mib": {
+    "min": 3309.38671875,
+    "median": 3323.31640625,
+    "max": 3323.44140625
+  },
+  "samples_at_or_above_limit": 0,
+  "live_samples_at_or_above_limit": 0,
+  "simultaneous_rss_peak_mib": 2645.33203,
+  "sse_requests": 24,
+  "sse_generations": 20,
+  "warmup_ms": 166.7632,
+  "recovery_ms": 121.9905,
+  "repeated_visible_identical": 11,
+  "stress": {
+    "prompt": 3829,
+    "completion": 160,
+    "finish": "length"
+  },
+  "recovered_mib": 7759.296875,
+  "end_free_mib": {
+    "min": 11068.453125,
+    "median": 11068.453125,
+    "max": 11068.453125
+  },
+  "phases": {
+    "idle": {
+      "n": 200,
+      "free_mib": {
+        "min": 11084.3828125,
+        "median": 11084.3828125,
+        "max": 11084.8828125
+      },
+      "service_peak_mib": null
+    },
+    "reserve": {
+      "n": 45,
+      "free_mib": {
+        "min": 3325.0859375,
+        "median": 7293.0859375,
+        "max": 11084.3828125
+      },
+      "service_peak_mib": null
+    },
+    "preload": {
+      "n": 44,
+      "free_mib": {
+        "min": 3323.2109375,
+        "median": 3323.2109375,
+        "max": 3325.0859375
+      },
+      "service_peak_mib": null
+    },
+    "index": {
+      "n": 59,
+      "free_mib": {
+        "min": 3323.2109375,
+        "median": 3323.2109375,
+        "max": 3323.2109375
+      },
+      "service_peak_mib": null
+    },
+    "load": {
+      "n": 36,
+      "free_mib": {
+        "min": 1751.9140625,
+        "median": 3115.9140625,
+        "max": 3323.2109375
+      },
+      "service_peak_mib": 1571.52734375
+    },
+    "ready": {
+      "n": 26,
+      "free_mib": {
+        "min": 1751.7890625,
+        "median": 1751.7890625,
+        "max": 1751.9140625
+      },
+      "service_peak_mib": 1571.52734375
+    },
+    "warm": {
+      "n": 7,
+      "free_mib": {
+        "min": 1741.7890625,
+        "median": 1741.7890625,
+        "max": 1751.7890625
+      },
+      "service_peak_mib": 1581.52734375
+    },
+    "round1": {
+      "n": 90,
+      "free_mib": {
+        "min": 1739.7890625,
+        "median": 1739.7890625,
+        "max": 1741.7890625
+      },
+      "service_peak_mib": 1583.52734375
+    },
+    "round2": {
+      "n": 88,
+      "free_mib": {
+        "min": 1733.1328125,
+        "median": 1739.7890625,
+        "max": 1739.7890625
+      },
+      "service_peak_mib": 1583.52734375
+    },
+    "stress": {
+      "n": 46,
+      "free_mib": {
+        "min": 1731.796875,
+        "median": 1731.796875,
+        "max": 1733.0078125
+      },
+      "service_peak_mib": 1583.52734375
+    },
+    "recover": {
+      "n": 7,
+      "free_mib": {
+        "min": 1731.796875,
+        "median": 1731.796875,
+        "max": 1731.796875
+      },
+      "service_peak_mib": 1583.52734375
+    },
+    "resident": {
+      "n": 22,
+      "free_mib": {
+        "min": 1725.859375,
+        "median": 1725.859375,
+        "max": 1731.796875
+      },
+      "service_peak_mib": 1583.52734375
+    },
+    "shutdown": {
+      "n": 6,
+      "free_mib": {
+        "min": 3309.15625,
+        "median": 3309.15625,
+        "max": 3309.15625
+      },
+      "service_peak_mib": null
+    },
+    "unloaded": {
+      "n": 25,
+      "free_mib": {
+        "min": 3309.15625,
+        "median": 3309.15625,
+        "max": 3309.15625
+      },
+      "service_peak_mib": null
+    },
+    "release": {
+      "n": 2,
+      "free_mib": {
+        "min": 10901.15625,
+        "median": 10984.8046875,
+        "max": 11068.453125
+      },
+      "service_peak_mib": null
+    },
+    "end": {
+      "n": 60,
+      "free_mib": {
+        "min": 11068.453125,
+        "median": 11068.453125,
+        "max": 11068.453125
+      },
+      "service_peak_mib": null
+    }
+  }
+}

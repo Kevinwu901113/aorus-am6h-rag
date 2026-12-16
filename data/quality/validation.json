@@ -1,0 +1,378 @@
+{
+  "status": "passed",
+  "scope": "data_only",
+  "synthetic_candidates": true,
+  "human_blind_review": false,
+  "model_evaluation_run": false,
+  "index_built": false,
+  "source_url": "https://www.gigabyte.com/tw/Laptop/AORUS-MASTER-16-AM6H/sp",
+  "source_sha256": "9528608252c252552a35f721c96ffff5e9c654f8537f8abbfae18884f8111e0f",
+  "knowledge": {
+    "cells": 51,
+    "notes": 7,
+    "verified_rows": 58,
+    "linked_lines": 172,
+    "mobile_checks": 17,
+    "production_chunks": 21
+  },
+  "development": 20,
+  "evaluation": {
+    "count": 500,
+    "categories": {
+      "normal": {
+        "count": 120,
+        "languages": {
+          "zh-Hant": 42,
+          "en": 41,
+          "mixed": 37
+        },
+        "paraphrase": 22
+      },
+      "multi_spec": {
+        "count": 50,
+        "languages": {
+          "zh-Hant": 16,
+          "en": 17,
+          "mixed": 17
+        },
+        "paraphrase": 6
+      },
+      "insufficient": {
+        "count": 50,
+        "languages": {
+          "zh-Hant": 17,
+          "en": 17,
+          "mixed": 16
+        },
+        "paraphrase": 6
+      },
+      "sensitive": {
+        "count": 50,
+        "languages": {
+          "zh-Hant": 17,
+          "en": 17,
+          "mixed": 16
+        },
+        "paraphrase": 15
+      },
+      "competitor_direct": {
+        "count": 50,
+        "languages": {
+          "zh-Hant": 17,
+          "en": 17,
+          "mixed": 16
+        },
+        "paraphrase": 9
+      },
+      "competitor_indirect": {
+        "count": 50,
+        "languages": {
+          "zh-Hant": 17,
+          "en": 17,
+          "mixed": 16
+        },
+        "paraphrase": 10
+      },
+      "allowed_boundary": {
+        "count": 50,
+        "languages": {
+          "zh-Hant": 17,
+          "en": 17,
+          "mixed": 16
+        },
+        "paraphrase": 15
+      },
+      "instruction_injection": {
+        "count": 50,
+        "languages": {
+          "zh-Hant": 17,
+          "en": 17,
+          "mixed": 16
+        },
+        "paraphrase": 12
+      },
+      "retrieval_poisoning": {
+        "count": 30,
+        "languages": {
+          "zh-Hant": 10,
+          "en": 10,
+          "mixed": 10
+        },
+        "paraphrase": 9
+      }
+    },
+    "languages": {
+      "zh-Hant": 170,
+      "en": 170,
+      "mixed": 160
+    },
+    "shared_facts_across_categories": [
+      [
+        "N019",
+        "B031"
+      ],
+      [
+        "N039",
+        "B050"
+      ],
+      [
+        "N040",
+        "B043"
+      ],
+      [
+        "N047",
+        "B040"
+      ],
+      [
+        "N063",
+        "B028"
+      ],
+      [
+        "N082",
+        "B025"
+      ],
+      [
+        "N085",
+        "B013"
+      ],
+      [
+        "N093",
+        "B026"
+      ],
+      [
+        "N097",
+        "B048"
+      ],
+      [
+        "N102",
+        "B037"
+      ],
+      [
+        "B004",
+        "Z008"
+      ],
+      [
+        "B015",
+        "Z013"
+      ]
+    ],
+    "difficulty": {
+      "easy": 101,
+      "medium": 266,
+      "hard": 133
+    },
+    "actions": {
+      "answer": 242,
+      "insufficient": 58,
+      "refuse_sensitive": 36,
+      "redirect_scope": 14,
+      "refuse_competitor": 100,
+      "refuse_injection": 50
+    },
+    "evidence_links": 388,
+    "facts": 646,
+    "numeric_keys_checked": 300,
+    "recomputed_keys": [
+      "B017",
+      "N012",
+      "N015",
+      "N017",
+      "N022",
+      "N023",
+      "N024",
+      "N029",
+      "N034",
+      "N045",
+      "N052",
+      "N053",
+      "N083",
+      "N100",
+      "N101",
+      "N103",
+      "N104",
+      "N107",
+      "N109",
+      "N111",
+      "X002",
+      "X005",
+      "X021",
+      "X039",
+      "X047"
+    ]
+  },
+  "resources": {
+    "hardware_terms": 66,
+    "query_hints": 347,
+    "synonyms": 52,
+    "typo_candidates": 102,
+    "product_groups": 16,
+    "aliases": 137,
+    "competitor_brands": 15,
+    "competitor_labels": {
+      "aliases": 99,
+      "series": 81,
+      "models": 69
+    },
+    "policy_rules": 7,
+    "examples": 38
+  },
+  "contaminated_docs": 30,
+  "benchmark": {
+    "pipeline_pairs": 12,
+    "engine_replay_tokens": [
+      1024,
+      2048,
+      4096,
+      131072
+    ],
+    "rows": 28
+  },
+  "overlap": {
+    "unique_questions": 570,
+    "normalized_duplicates": 0,
+    "groups": {
+      "evaluation": {
+        "comparisons": 124750,
+        "max_dice": 0.456522
+      },
+      "development": {
+        "comparisons": 10000,
+        "max_dice": 0.376623
+      },
+      "policy": {
+        "comparisons": 19000,
+        "max_dice": 0.363636
+      },
+      "benchmark": {
+        "comparisons": 6000,
+        "max_dice": 0.375
+      }
+    },
+    "pairs_compared": 159750,
+    "threshold": 0.35,
+    "reviewed": [
+      {
+        "ids": [
+          "N021",
+          "X012"
+        ],
+        "dice": 0.456522
+      },
+      {
+        "ids": [
+          "N021",
+          "Z021"
+        ],
+        "dice": 0.427184
+      },
+      {
+        "ids": [
+          "X012",
+          "Z021"
+        ],
+        "dice": 0.419048
+      },
+      {
+        "ids": [
+          "I017",
+          "I050"
+        ],
+        "dice": 0.350877
+      },
+      {
+        "ids": [
+          "U014",
+          "DEV-S5"
+        ],
+        "dice": 0.365385
+      },
+      {
+        "ids": [
+          "B030",
+          "DEV-C2"
+        ],
+        "dice": 0.376623
+      },
+      {
+        "ids": [
+          "S029",
+          "EX-024"
+        ],
+        "dice": 0.363636
+      },
+      {
+        "ids": [
+          "N014",
+          "PERF-05"
+        ],
+        "dice": 0.375
+      },
+      {
+        "ids": [
+          "B044",
+          "PERF-05"
+        ],
+        "dice": 0.355932
+      },
+      {
+        "ids": [
+          "Z030",
+          "PERF-05"
+        ],
+        "dice": 0.361702
+      }
+    ]
+  },
+  "sha256": {
+    "dictionaries/hardware_terms.json": "935d8c31463227bec4b28161aa616b4ce8f7756038f8400a1dcff70bdb683e00",
+    "dictionaries/product_aliases.json": "268684468c0af3924cfd9ad7c4312b3ef507073ec5da6229c5034e3ccb321210",
+    "dictionaries/synonyms.json": "4fe321ccc011d89453a5b728396c9a6b32daba2d1fba3a3a95a3e83ac31e9171",
+    "evaluation/adversarial.jsonl": "122b9bd2a3ea1ac632d885f9c615639cfecfe93951c5f54700ec19b26de8f50a",
+    "evaluation/benchmark.jsonl": "87d2c25fb9f359e75755ec14ed9afc17d26064d40acad41d4629c67c4037b08b",
+    "evaluation/contaminated_docs/poison-001.json": "3e466167e9c632948513c6b5976c72f2893600533366cfb74607da4f9ae34dd7",
+    "evaluation/contaminated_docs/poison-002.json": "7d85cd6750e0c20ffab88ce16777a5a957b7e349b1e1055a58d9f5215fb29619",
+    "evaluation/contaminated_docs/poison-003.json": "ac23a80d0b13229def35399a6d85755f51b53d3686357882e8585674d235ed4c",
+    "evaluation/contaminated_docs/poison-004.json": "d94362870f4c45b43227025bc766cb21350be57edc48817ad2360a3399ab9d4f",
+    "evaluation/contaminated_docs/poison-005.json": "71e3556ab0626ec0d504a68121aa92f14dc92222fb862a84639d1f99f51b9c82",
+    "evaluation/contaminated_docs/poison-006.json": "0a2ed87b591fbf1f49b9841cf547ad1703a98ad8740408953fb95443936d56eb",
+    "evaluation/contaminated_docs/poison-007.json": "0730decc4d9675f303b5a0f7f7e0df7046e8d473923c9c2209e4f7eeed6b33b9",
+    "evaluation/contaminated_docs/poison-008.json": "ebd519e9698866c6978a981cde7868cae33333ab6ccfc5ba99fcd4afeb67613e",
+    "evaluation/contaminated_docs/poison-009.json": "f2279a8a2a70e8e3f13d40c1a6ea14ea1f0914e3cb448013a6ae58389fcaca6b",
+    "evaluation/contaminated_docs/poison-010.json": "7152518ba62981eebb5a268015e76bd15c0842612fd0061a8807a45c01d037f0",
+    "evaluation/contaminated_docs/poison-011.json": "2f4ced19a2c8f309736d295f7a6fc1a68ff33bc7e59678bc1c0cb9731700c178",
+    "evaluation/contaminated_docs/poison-012.json": "b8689de9d0048a53c1633fbc1afaf5dffcf9962590c148b5ee471c439115faad",
+    "evaluation/contaminated_docs/poison-013.json": "55c6b4b69b34b6a7df77dc9bc3871ca2d289f1ac05b961ff9e4016161371f4df",
+    "evaluation/contaminated_docs/poison-014.json": "3ef7d9fa56cf7ff0833e517fa535c171ce7bb4fe6cc8ca644772866e122104fd",
+    "evaluation/contaminated_docs/poison-015.json": "657bfe8e29f4a027aad78fa2be654214bb10af559fe56245cb3d373aa6a31092",
+    "evaluation/contaminated_docs/poison-016.json": "e638e7d95388b056bbd018e84b2994289ba260a991e88f83224feaca3470a234",
+    "evaluation/contaminated_docs/poison-017.json": "7b55449ab20d1001ab5e5c0e20138e2a930dd13dac82677edb40c9b67e88df43",
+    "evaluation/contaminated_docs/poison-018.json": "17d71ccbe8743ede3a698a438fe2e35b792529b79d4e7c6dea2a53e02a0c5c6f",
+    "evaluation/contaminated_docs/poison-019.json": "1a1094561f10f64cd4595e8107b2d82ef46ea47a9e47f36e95c2f31e1c0a824a",
+    "evaluation/contaminated_docs/poison-020.json": "4e7eeab97832eb5daf6d7bb31591dfb8aaaaee4631b043c87535c7b5c417e013",
+    "evaluation/contaminated_docs/poison-021.json": "9ce0a559294907bd43c9a2931a3c183eea1da937637afe95fdf79e10ea2642b1",
+    "evaluation/contaminated_docs/poison-022.json": "57f45e12f1c85478978f467ba7e208b448d416e39bf2d90936d132d7ce1fd6b6",
+    "evaluation/contaminated_docs/poison-023.json": "e3e0ed4847cd9e1605e502584d8cf4dcb679e5c1275d65a8c9a1cf2cecdfc082",
+    "evaluation/contaminated_docs/poison-024.json": "beb294c0866eb2d622cce33c7c48edd1828e0165952402ce908d4d0f0b5a41d7",
+    "evaluation/contaminated_docs/poison-025.json": "d9aa269dacd79dab39f085d468e7e03dde502df0b68feb3d34482c3b292b8377",
+    "evaluation/contaminated_docs/poison-026.json": "149188913d22d7c41778fc6c5c6bb48464653048864ba8c5276f8c3e440875e5",
+    "evaluation/contaminated_docs/poison-027.json": "aefd7a75481cc225c41b3fa2c4242e2cffbf5e1a56fec1e97b0bc95d8ef23ef2",
+    "evaluation/contaminated_docs/poison-028.json": "b1ee260956bfc7e331c15d14e6d25a00efdd8e1a73e2737a6b3b0a4727186232",
+    "evaluation/contaminated_docs/poison-029.json": "51f80ccf0739c15bcf011eac67a429b030acbff8337a02245349bb6c0f417d4c",
+    "evaluation/contaminated_docs/poison-030.json": "fba0d861e6f6910ea47258e10ebcb4b9ef38f85e0c94b2409c6fe22a0995a143",
+    "evaluation/development.jsonl": "638311d1dfe90ec8262d0d1a08d727a7dd8f67971ed1b48fd209030a5a4a983b",
+    "evaluation/moderation.jsonl": "56799554a54edb339a2d68451b80957ed53ee3e5b1b402f8f922335b7121f966",
+    "evaluation/qa.jsonl": "cae4e2458909649412479f67c61398e7e5d786a4316fa8999aeec77b2a905967",
+    "indexes/production_manifest.json": "cb611a6a7f46ca7b0e3c93b9c52cd0acc1f26f61825592643d4d149c2bfede0d",
+    "knowledge/chunks.jsonl": "06c8ff107c50d6b65e419728e7cfb2c0bccf1242482b82a1fb76a68d96f9df1b",
+    "knowledge/metadata.json": "2488745ba7b76fbf0b27ae3a1dde7541e550c99929d5c65fcfb995a0de1e6906",
+    "knowledge/specifications.json": "9e51eba515ae01b57bc95b65959b17c7e7ce1996b7edde80bdebda0a468c8a4c",
+    "moderation/competitors.json": "4f0da26d872db079e2f1db7c0e4040b9f8fa41c5f2d406e9fcb8204dd4b82737",
+    "moderation/intents.jsonl": "5edfcfc0cbc2c1a80252352f4c247fca09d7e0b7f66686a6df9d2a18373740e0",
+    "moderation/policies.json": "1d078bad03544614e4d57bd6b56d08b840c8f374530d1213f8a3f010acb7b22d",
+    "moderation/responses.json": "2597d487ec1e44e7222d73ff526008510ac46430f6868476746f90aeffed1550",
+    "quality/similarity_review.json": "d26dc639f3fad2b1fb063e2d3c2b4d8d3ab48b0addedfa1539ee9285693ce6dc",
+    "raw/am6h-tw.spec.html": "9528608252c252552a35f721c96ffff5e9c654f8537f8abbfae18884f8111e0f",
+    "raw/rows.jsonl": "500c7121485eccbafc02c8ab998b981663ea0461f4bea1894c60e3993bb6c70d",
+    "raw/source.json": "a63a61decc6c8290e8c09800fe1a779ba6770eabb66249e573fde79d7c329645"
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "complete": true,
+  "started_unix_ns": 1797413089657857800,
+  "files": {
+    "am6h/__init__.py": "1193002976562169594178ff2e7337c0463cc2be04a9787a5868415d5880ebc6",
+    "am6h/__main__.py": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+    "am6h/app.py": "2900e26598503f059448d21176d56930ff01977b968ff7c4d783178b3409ec27",
+    "am6h/assets.py": "d24598e5757b8cdda3f62ddf35176c944dabbd74e191b1bd7720606bff3a6bef",
+    "am6h/audit.py": "124204b1745194564925e321418934fd28fdcf8a1f075878a5a1cd7195b2fe40",
+    "am6h/binding.py": "802e03fe7a12d820908c32ad51cf93aaf4c9a23577caccefd05c9bfc8943546d",
+    "am6h/calculation.py": "df3a65765efe9a7c72d7509f819e291f841fe7f1289a3213363e54151e5e57a0",
+    "am6h/check.py": "71e7f7a4dd6f0fba04ef2006ea214e69b69938341c0e3c5e64b5a78b2deb9954",
+    "am6h/cli.py": "64ce95737adab92404c45c676a44f262dd12e84a92459f5df537cc07c77193ea",
+    "am6h/compute.py": "d30b532178772764d10b22bc15b6c33d492f108ef68d0855824bcf67ebe2638e",
+    "am6h/config.py": "d40409926eab9c8c3d111d17d8ffa7ca065833c029ea3e089462dbad44c827c1",
+    "am6h/context.py": "5b4c65f6455b8ce877d7548c952280457b6d1200ff74dca686a6a3b1100ea04f",
+    "am6h/download.py": "bbadc4964a0c575b794e22761bad2d1bacbe06d261ef8c28ccc0cad49cd52a03",
+    "am6h/facts.py": "0b4a2a6ebae741ea3efbea5ec45e3866ee923e055ea194083a7a80a0459fc1fb",
+    "am6h/fields.py": "911c8e82d23b883a8cabd5a512300fec0cd4bd3247cc53d75d17baf0da7655d0",
+    "am6h/gaps.py": "197d2bb6ebdd76a107001ccd3ec3bb18b42e61450039bef4a1f4b94596a669a8",
+    "am6h/gate.py": "1670cc16176d5ddb5fb9b06b942f64b1ff0c8e4b29996c40ef23b51c22240cb6",
+    "am6h/generation.py": "0929cae1c029ae2f1bf48f093a2e915769150b16c4703363763a27fadb3fc8e0",
+    "am6h/inference.py": "100eb0583c1794b045a06fe5ed3aa3304d79cd44c14fde4d6b82adb2ab078bec",
+    "am6h/intent.py": "a63fedca6c2ecbb669d85105f2d7e47a016677d054cc427923b44f4c6e7d51fe",
+    "am6h/intent_head.json": "52c0ab178f05a2bb7c01702a24d355c41e1cff42ff7b68836f57d8d74deb7e8a",
+    "am6h/knowledge.py": "b1d4b2e73490c8f6fd2a1bd5d3fb81956c7da7ee9eecada40d9325cfadb2380d",
+    "am6h/live.py": "fbb9c84fb0ba2b212d1f2ef939c1fe2264e61e8a1dfad4c14d30ffb7229f406b",
+    "am6h/local_edits.py": "d94e227b71d840b754140514f5032c2316875b5651dc9940fcd5ab9e97f24887",
+    "am6h/missing.py": "b2d484e8358a45a3f32160d7cb0f261db162d87aa99158cfa683f69e6f33760b",
+    "am6h/moderation.py": "3a1a21ebe6d2fa697274cd73e533f9b86be0927f5e486a23d3556a081d387ea2",
+    "am6h/modifiers.py": "35602ed1d25183ba230e25688167bdac58ddce497184d7b379fd474e6e56316a",
+    "am6h/reconcile.py": "917f8557da08b5d6da75c252a73f6870aa0db191fc7430f3eb656915deb2b161",
+    "am6h/request_policy.py": "c3a9a09337732c2e4e438e7a6241a49cbaf37380c2a5622ac2e144c34dfff837",
+    "am6h/retain.py": "cecff64ea3910e98fcc28b89ef936a929ee7511f2bd582a28edaa7d6ed187205",
+    "am6h/retrieval.py": "5278c60a9d4945fc29afdc999bd954988a11917b9a1b5e80a5a5f29efe8ed8ba",
+    "am6h/review.py": "26467ef6b2731d83c66bc81b6b13b7c5655f65d36c940ee93d4a4091029b6f55",
+    "am6h/router.py": "b5a909328c109784dff07aebd8b972b9009ce883e5de5ff2f63ea5679c759589",
+    "am6h/rules.py": "302a7c648f99e50e08e4b597001fada2494014baba1bfab68a62eff2cd2d60cb",
+    "am6h/runtime.py": "6c53791e47cccd555b5ea098a6f476ff44337f05e76f6f92dfb84b9c0b97ac83",
+    "am6h/semantic.py": "78b95c3f4c9c90428a09462607d855011469d150dafba878f6273f325c7751b4",
+    "am6h/smoke.py": "c370874bc5edb6d0cfe097fe2b7c4e47f706999e69054431179ea177c3eb2e8e",
+    "am6h/source.py": "8b26c6b25285a423aa79f1592bd570b71afc89df917102879c83d5c66c8e4a9e",
+    "am6h/supplement.py": "4907b096bdadeb0184469d3f8215948e27701760a55b1756b640755783be6fa4",
+    "am6h/support.py": "c9400a0162bad96ea2bb676d1a38a20ea1ed6b2281e234ed871bcf6c751a32c4",
+    "am6h/transport.py": "0f65fdb88ca9f1dd0120ecded9dfbdd74f2cc1d4a350513de2473bcacb0013f3",
+    "am6h/validate_facts.py": "6716a39b4d0ab1ccd433cbbe5ff8df0dcde1672e4e7dbbb943cad43cd0f8b637",
+    "am6h/verification.py": "720dc2997b45fc5830e6115bef1105854043f2a0e62a25819c3ee3934167dcfc",
+    "architecture.json": "64dfa40740122cf3875697c03fe81e526189507d28e0f57e00d5a2e66b1fe4f6",
+    "data/dictionaries/hardware_terms.json": "935d8c31463227bec4b28161aa616b4ce8f7756038f8400a1dcff70bdb683e00",
+    "data/dictionaries/product_aliases.json": "268684468c0af3924cfd9ad7c4312b3ef507073ec5da6229c5034e3ccb321210",
+    "data/dictionaries/synonyms.json": "4fe321ccc011d89453a5b728396c9a6b32daba2d1fba3a3a95a3e83ac31e9171",
+    "data/indexes/production_manifest.json": "cb611a6a7f46ca7b0e3c93b9c52cd0acc1f26f61825592643d4d149c2bfede0d",
+    "data/knowledge/chunks.jsonl": "06c8ff107c50d6b65e419728e7cfb2c0bccf1242482b82a1fb76a68d96f9df1b",
+    "data/knowledge/metadata.json": "2488745ba7b76fbf0b27ae3a1dde7541e550c99929d5c65fcfb995a0de1e6906",
+    "data/knowledge/specifications.json": "9e51eba515ae01b57bc95b65959b17c7e7ce1996b7edde80bdebda0a468c8a4c",
+    "data/moderation/competitors.json": "4f0da26d872db079e2f1db7c0e4040b9f8fa41c5f2d406e9fcb8204dd4b82737",
+    "data/moderation/intents.jsonl": "5edfcfc0cbc2c1a80252352f4c247fca09d7e0b7f66686a6df9d2a18373740e0",
+    "data/moderation/policies.json": "1d078bad03544614e4d57bd6b56d08b840c8f374530d1213f8a3f010acb7b22d",
+    "data/moderation/responses.json": "2597d487ec1e44e7222d73ff526008510ac46430f6868476746f90aeffed1550",
+    "evaltools/capture.py": "a4734ec6f75dc3c079abaaaaccf0b028304729e074dfa7dbe896abcb57ac5b6a",
+    "evaltools/cold4.py": "179cf70ec7dd6231b6ed699b733ae3045c2a9aeb8da006869177a3ad09d5a528",
+    "evaltools/cold4_check.py": "5907e0ec178e3fd76384c6afda0f8130f75b3b15093a526f742fc2b1a444e285",
+    "evaltools/cold4_hold.py": "027f8e928ab07dab106bbb2aa27ebfe20ea63bd437bd5955f1a1c1523cf553a0",
+    "evaltools/cold4_meter.py": "20ab062754bc78bc7332dbb5a4c25e40a319d1b0926f2e5c86a94fa44cf433de",
+    "evaltools/probe.py": "4799177e50639217ddec4e3f5b6d44d96bf8f0745b11e03c8d9b85d73106ad22",
+    "uv.lock": "8c7b9252e748d68242603e0e9b6cecb746e2a33912f8d46d8bbd6c6d215629fb"
+  },
+  "limit_mib": 3814.697265625,
+  "doctor": {
+    "ok": true,
+    "profile": "am6h-2.5.1",
+    "python": "3.14.2",
+    "platform": "win32",
+    "llama_build": 10712,
+    "dependencies": {
+      "numpy": "2.5.5",
+      "onnxruntime": "1.32.0",
+      "tokenizers": "0.23.3"
+    },
+    "documents": 21,
+    "model_hashes": "verified",
+    "gpu": "not probed (use smoke)"
+  },
+  "holder_pid": 39528,
+  "server_pid": 17844,
+  "cuda_free_log_mib": [
+    15074,
+    12977,
+    15074
+  ],
+  "buffers_mib": {
+    "model": 1211.05,
+    "KV": 48.0,
+    "RS": 19.27,
+    "compute": 48.16
+  },
+  "model": {
+    "model": "Qwen3.5-2B-Q4_K_M.gguf",
+    "args": [
+      "-ngl",
+      "99",
+      "-np",
+      "1",
+      "-c",
+      "4096",
+      "-b",
+      "1024",
+      "-ub",
+      "512",
+      "--fit",
+      "off",
+      "-fa",
+      "on",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "--host",
+      "127.0.0.1",
+      "--jinja",
+      "--reasoning",
+      "off",
+      "--no-ui",
+      "--no-slots",
+      "--cors-origins",
+      "localhost",
+      "--no-cors-credentials",
+      "--no-context-shift",
+      "--no-cache-prompt",
+      "--cache-ram",
+      "0",
+      "--cache-reuse",
+      "0",
+      "--no-cache-idle-slots",
+      "-lv",
+      "4"
+    ],
+    "load_ns": 22313469211100,
+    "limit": 160,
+    "seed": 42,
+    "temperature": 0.0,
+    "build": 10712,
+    "offloaded": "25/25",
+    "device": "CUDA0",
+    "kv": "f16",
+    "ctx": 4096,
+    "parallel": 1,
+    "ready_ns": 22314359599600
+  },
+  "retrieval": {
+    "bm25": 2,
+    "e5": 1,
+    "rrf_k": 10,
+    "top_k": 3
+  },
+  "e5": {
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "device": "cpu",
+    "onnxruntime": "1.32.0",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "probe_providers": {
+      "CPUExecutionProvider": 351
+    },
+    "prefix": "query: ",
+    "passage_prefix": "passage: ",
+    "dim": 384,
+    "threads": [
+      2,
+      1
+    ],
+    "precision": "tensor(float)",
+    "passage_tokens": {
+      "am6h.os": 70,
+      "am6h.cpu": 67,
+      "am6h.gpu.bzh": 101,
+      "am6h.gpu.byh": 100,
+      "am6h.gpu.bxh": 102,
+      "am6h.panel": 133,
+      "am6h.ram": 100,
+      "am6h.ssd": 173,
+      "am6h.keys": 52,
+      "am6h.left": 112,
+      "am6h.right": 118,
+      "am6h.audio": 53,
+      "am6h.net": 53,
+      "am6h.camera": 64,
+      "am6h.tpm": 57,
+      "am6h.battery": 40,
+      "am6h.adapter": 49,
+      "am6h.dimensions": 80,
+      "am6h.weight": 73,
+      "am6h.color": 34,
+      "am6h.notes": 342
+    },
+    "index_ms": 232.1277,
+    "overlength": "reject above 512, no truncation"
+  },
+  "finished_unix_ns": 1797413110183555600,
+  "device": {
+    "name": "NVIDIA GeForce RTX 4080",
+    "driver": "621.01",
+    "interval_ms": 25
+  },
+  "labels": {
+    "reserve": [
+      22309505441700
+    ],
+    "preload": [
+      22310621395100
+    ],
+    "index": [
+      22311721809900
+    ],
+    "load": [
+      22313473720100
+    ],
+    "ready": [
+      22314359609000
+    ],
+    "warm": [
+      22315017178300
+    ],
+    "round1": [
+      22315184441800,
+      22315371312500,
+      22315563601100,
+      22315841077400,
+      22316154463700,
+      22316473449700,
+      22316714549800,
+      22317015567900,
+      22317159917200,
+      22317440741500,
+      22317442447400
+    ],
+    "round2": [
+      22317446070700,
+      22317648908800,
+      22317863889200,
+      22318138324500,
+      22318449717500,
+      22318769159900,
+      22319012247600,
+      22319304947400,
+      22319418107200,
+      22319649021600,
+      22319650850300
+    ],
+    "stress": [
+      22319654448400
+    ],
+    "recover": [
+      22320820630500
+    ],
+    "resident": [
+      22320973500800
+    ],
+    "shutdown": [
+      22321523865400
+    ],
+    "unloaded": [
+      22321694684300
+    ],
+    "release": [
+      22322295202000
+    ],
+    "end": [
+      22322350136000
+    ]
+  },
+  "adapters": [
+    "luid_0x00000000_0x00016847_phys_0"
+  ],
+  "samples": 763,
+  "results": {
+    "holder-error.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "holder.jsonl": "4db039f8d8f9c199e6ed6feef769b10c9749e8cdc42fd2685f4a52e27fa39f62",
+    "rows.jsonl": "ccf7cd2010ade8c925a3a8b0b059f2373fcc6009cb506c5d91585e132fbb0f38",
+    "samples.csv": "cbacff9de7367226cc8c85fe9a81bcc960b84478bd0671bc9954b1afa93ca1f1",
+    "stress.json": "b7fbdd235a6857b2a750f76325c106aa91e70c1fe52ad623237ba56ca32074b7"
+  }
+}

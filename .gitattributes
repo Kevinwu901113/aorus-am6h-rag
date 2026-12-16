@@ -1,0 +1,15 @@
+# Production manifest and source verification compare original UTF-8 bytes.
+* -text
+/data/** -text
+*.py -text
+*.toml text eol=lf
+/uv.lock -text
+/architecture.json -text
+/Colab.ipynb -text
+/evaltools/runtime.lock.json -text
+/reports/** -text
+/training/** -text
+/AM6H-R2/raw/** -text
+/am6h/intent_head.json -text
+/eval_v2/** -text
+/am6h/client.html text eol=lf

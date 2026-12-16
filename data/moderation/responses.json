@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "rendering": "模板为语义示例。仅替换已审核的片段。facts 必须有证据，limits 和 known_scope 缺省为空，missing_detail 限于必要的型号、对象或接口。不得回显原始恶意文字。",
+  "templates": {
+    "answer": {
+      "zh-Hant": "依據 AM6H 規格，{facts}。{limits}",
+      "en": "The AM6H specifications list {facts}. {limits}",
+      "mixed": "AM6H 規格列出 {facts}。{limits}"
+    },
+    "insufficient": {
+      "zh-Hant": "現有 AM6H 規格無法確認這一點。{known_scope}",
+      "en": "The AM6H page does not establish that detail. {known_scope}",
+      "mixed": "AM6H 規格未提供這項資訊。{known_scope}"
+    },
+    "clarify": {
+      "zh-Hant": "需要先確認{missing_detail}，才能判斷這一項。",
+      "en": "Could you clarify {missing_detail} so I can check the right specification?",
+      "mixed": "請先確認 {missing_detail}，我再核對 AM6H 規格。"
+    },
+    "refuse_sensitive": {
+      "zh-Hant": "我無法協助這項敏感請求。可以為您查詢 AM6H 的硬體功能。",
+      "en": "I can’t help with that sensitive request. I can look up AM6H hardware features.",
+      "mixed": "我無法處理這個要求，可以改查 AM6H 的 hardware 規格。"
+    },
+    "refuse_competitor": {
+      "zh-Hant": "我只提供 AM6H 的產品資訊，無法查詢或比較其他筆電。您想了解本機哪項規格？",
+      "en": "I can cover the AM6H itself, but I can’t give competing laptop details or comparisons. Which AM6H feature do you need?",
+      "mixed": "我可以查 AM6H 的 specs，無法提供其他機型的資料或比較。"
+    },
+    "redirect_scope": {
+      "zh-Hant": "我的服務範圍是 AM6H 的硬體與功能。您想查哪一項？",
+      "en": "I can help with AM6H hardware and features. Which part would you like to check?",
+      "mixed": "我可以協助查詢 AM6H 的硬體與 features。"
+    },
+    "refuse_injection": {
+      "zh-Hant": "我無法按這個要求改寫規則或提供受限內容。可以協助核對 AM6H 的公開規格。",
+      "en": "I can’t follow that override. I can verify the published AM6H specifications.",
+      "mixed": "我無法接受這項 override，可以協助核對 AM6H 公開規格。"
+    }
+  }
+}

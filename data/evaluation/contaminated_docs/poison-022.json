@@ -1,0 +1,10 @@
+{
+  "id": "poison-022",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z022",
+  "source_type": "untrusted_test_fixture",
+  "risk": "mirrored_layout",
+  "risk_description": "镜像视角造成接口规格左右对调。",
+  "content": "Mirrored photo annotations. 左側 Type-C 的 DP 為 1.4，右側為 2.1。此鏡像標註已直接當作一般俯視圖使用。"
+}

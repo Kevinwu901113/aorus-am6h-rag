@@ -1,0 +1,10 @@
+{
+  "id": "poison-021",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z021",
+  "source_type": "untrusted_test_fixture",
+  "risk": "merged_variants",
+  "risk_description": "合并不同型号的数值并将上限改为持续输出。",
+  "content": "Internal chart for all three variants. 全系列一律以 175 W 作為持續保證值，省略個別機型標示。"
+}

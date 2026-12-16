@@ -1,0 +1,27 @@
+{
+  "v14": {
+    "file": "reports/acceptance/paired.csv",
+    "arm": "on",
+    "sha256": "414c77f74de03b526e9048b9e04b3f7ca2d06b70cc08515b5c7d4813ce4d18af"
+  },
+  "v21": {
+    "file": "reports/p025/grades.csv",
+    "arm": "A",
+    "sha256": "58c9e884d221007fe9f40e8f63341804557799af90b910252ec2c4e32c57299d"
+  },
+  "v25": {
+    "file": "reports/p025/grades.csv",
+    "arm": "IV",
+    "sha256": "58c9e884d221007fe9f40e8f63341804557799af90b910252ec2c4e32c57299d"
+  },
+  "v26": {
+    "file": "reports/plan26/grades.csv",
+    "arm": "P",
+    "sha256": "1fe3a1d0972361cf9d474bf5f044b766238ca026a05dc3069b446f203b0eb558"
+  },
+  "v27b": {
+    "file": "reports/gap27b/grades.csv",
+    "arm": "IV",
+    "sha256": "8b7b0a834deea97218ea9b0854474099202a763c6fee6e3fa1cc1b917c548e3b"
+  }
+}

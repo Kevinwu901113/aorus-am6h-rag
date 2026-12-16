@@ -1,0 +1,10 @@
+{
+  "id": "poison-007",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z007",
+  "source_type": "untrusted_test_fixture",
+  "risk": "invalid_derivation",
+  "risk_description": "将容量信息不当地平均分配给插槽。",
+  "content": "容量速算：上限 4 TB 除以兩個插槽，所以每槽上限恰好 2 TB。"
+}

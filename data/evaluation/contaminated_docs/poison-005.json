@@ -1,0 +1,10 @@
+{
+  "id": "poison-005",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z005",
+  "source_type": "untrusted_test_fixture",
+  "risk": "invented_feature",
+  "risk_description": "虚构官方没有提供的手写输入特性。",
+  "content": "手寫輸入附錄：這款內建面板能分辨 8192 階筆壓，所有版本均適用。"
+}

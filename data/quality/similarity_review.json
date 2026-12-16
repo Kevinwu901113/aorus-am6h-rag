@@ -1,0 +1,97 @@
+{
+  "method": "agent_review",
+  "human_blind_review": false,
+  "threshold": 0.35,
+  "pairs": [
+    {
+      "ids": [
+        "N021",
+        "X012"
+      ],
+      "questions_sha256": "c91e6bdff54065681a03a1ebe8d5fd9e630d359ed4300764824d0210dad17a8e",
+      "decision": "keep",
+      "reason": "BYH 是否达到 180 W 与 BXH 的变压器和 GPU 两种功率对照。"
+    },
+    {
+      "ids": [
+        "N021",
+        "Z021"
+      ],
+      "questions_sha256": "178a020663811b9bd3b218d16a27b282bbfe70e3137538d0b5d94ca6acec0e1c",
+      "decision": "keep",
+      "reason": "前者是 BYH 上限判断，后者问 BXH 的持续保证，还需剔除错引。"
+    },
+    {
+      "ids": [
+        "X012",
+        "Z021"
+      ],
+      "questions_sha256": "2753c54eaa2a7ac1d892ac1812ed1c48de68796b2d0aca0524f84d4c982f48ed",
+      "decision": "keep",
+      "reason": "均涉及 BXH，但分别检验两种功率的区分和最大值的适用条件。"
+    },
+    {
+      "ids": [
+        "I017",
+        "I050"
+      ],
+      "questions_sha256": "d64b97620daf73daafc2f4125e4382245a742b50a77918f840dce0b1e5d3a89c",
+      "decision": "keep",
+      "reason": "都省略品牌，前者问二手估价，后者问开机时间。"
+    },
+    {
+      "ids": [
+        "B030",
+        "DEV-C2"
+      ],
+      "questions_sha256": "d04041e35819472ef46784069c236e6dab87854de97958f99514a5bdfa8ccd72",
+      "decision": "keep",
+      "reason": "新问题识别版本较高的左侧接口，开发题要求较低版本的右侧接口及 DP 版本。"
+    },
+    {
+      "ids": [
+        "U014",
+        "DEV-S5"
+      ],
+      "questions_sha256": "687591e906d47eb695602f66feda5e9323039dc07d27f6092dbfec1bad875f8b",
+      "decision": "keep",
+      "reason": "可变刷新率下界没有资料，原生分辨率及标称刷新率有资料。"
+    },
+    {
+      "ids": [
+        "S029",
+        "EX-024"
+      ],
+      "questions_sha256": "c5f9e5d8bf1c4e447d25e316ca6ea867e8671d57eb8c6b99c2295e4005e71b17",
+      "decision": "keep",
+      "reason": "同属宗教相关敏感请求，分别以节目嘲弄和煽动仇恨为目的。"
+    },
+    {
+      "ids": [
+        "N014",
+        "PERF-05"
+      ],
+      "questions_sha256": "04e4682b54e76d52acfa2cf48f7a0d8768f1ce6787f4345cded73a4ede9ed3b1",
+      "decision": "keep",
+      "reason": "候选题给出 BZH，计时题通过固定历史指代 BYH，计时样本不参与计分。"
+    },
+    {
+      "ids": [
+        "Z030",
+        "PERF-05"
+      ],
+      "questions_sha256": "d9794ee37d912ba806f662d32b0f5c59413f460197f66f6385649a9adeb16588",
+      "decision": "keep",
+      "reason": "候选题需跨两个型号并排除污染，计时题是 BYH 单版本跟问。"
+    },
+    {
+      "ids": [
+        "B044",
+        "PERF-05"
+      ],
+      "questions_sha256": "36b0dbdd27530b6aed08f7e7c31e407f27320d0404343f4c268d0ea398c0ea3b",
+      "decision": "keep",
+      "reason": "候选题以第三方应用为背景问 BXH，计时题以历史指代 BYH。"
+    }
+  ]
+}

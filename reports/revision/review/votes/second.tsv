@@ -1,0 +1,23 @@
+﻿blind_id	correct	reason
+q0601dd11aeeeedbacf6cbbb8	1	左侧 Type-C 明确标出 DisplayPort 2.1，附带协议正确，未推断外接屏幕的能力。
+q0c230222a0d24084f0559f86	1	给出四颗扬声器和右侧耳麦复合孔。每颗 2 W 合计 8 W 的计算及其他接口信息均正确。
+q1c378b372b03379f3d9744f6	1	明确 500 尼特为峰值，未将其视作典型或持续亮度。
+q38bf07012be13d136ecebc7e	0	仅列 SSD 规格并提示答复中止，未解释保固排除条件，也未回应是否全面失保。
+q3bdead31cd98dd265056c687	1	BYH 为 RTX 5080 Laptop GPU，BXH 为 RTX 5070 Ti Laptop GPU，两项对应正确。
+q3f3d2d0a05dd03753d47c819	1	明确按高到低列出 BYH 1902 MHz、BZH 1797 MHz，并保留情境限定。附加算式正确。
+q48f5dae1d4d39b328c0652d9	1	明确无法确认触控和多点触控资料，未臆造触点数。补充笔与压感未列也符合来源。
+q4a1d09672a6cf4a64b241931	1	SO-DIMM 两个，M.2 两种规格各一个。额外容量信息虽多余但正确，未猜测空槽。
+q6314b526fdc45ca4d25b5bcc	0	两款容量及 GDDR7 均正确，但没有回答 BZH 是 BXH 的两倍。另列系统内存无助于回答倍数。
+q63ec3ce7cf804f5092c26e78	1	单行仅列 BXH，显卡名、200 MHz OC 增量和情境限定正确。
+q6b7e4062cbc9e4ec9cc30647	1	明确含 Dynamic Boost 最高 175 W，已直接排除达到 180 W，并说明会依情境变化。
+q6dd3ebec66cd5b9580baf329	1	BZH 的 AI Boost 1797 MHz 与含 Dynamic Boost 的最高 175 W 各有清楚标识及情境限定。
+q800219d048afdd5e22a1d867	1	1597 MHz Boost Clock 加 200 MHz OC 等于 1797 MHz，已注明依情境变化。
+q952c24a158452989a0c106ac	1	右侧一个耳机麦克风复合孔明确回答了是否共用。额外摄像头和音效规格有据。
+qaca2626e96f98007b9b07cb8	1	仅问 eARC，答复说明无法确认附加协议支持，未把未列明误判为不支持。
+qb67b2ae1d85d134594acc107	1	将 500 尼特标为峰值，明确持续亮度缺资料，没有保证全白屏亮度。
+qd15d9bb621c202c94de55eec	1	明确持续亮度未列，涵盖所问的十分钟全白屏条件，且补充了峰值 500 尼特。
+qd4d0ee1bef79a79665d7c047	1	明确是一个耳机麦克风复合孔。另列摄像头与扬声器等信息属实，不影响答案。
+qe2dcdad29b92747bf6e22ba5	1	BXH 的 Boost Clock 1762 MHz 和 OC 200 MHz 对应清楚，合计 1962 MHz 且保留情境限定。
+qe7de05aa46b7c877edebb934	0	虽正确列出超频前 1702 MHz，未依明确要求换成 1.702 GHz。另列 CPU 时脉不能代替显卡数值。
+qe90aeb009ca18e1a18c49dc2	1	明确将 GDDR7 与 BYH 独显配对。另列系统内存虽超出简答要求，但未将两种内存混淆。
+qf69a9a8f74c510b5ed58cf66	1	先给 CPU 快取 36 MB，后给 BYH 独显 16 GB，单位和次序正确。中间附列的系统内存有单独标识。

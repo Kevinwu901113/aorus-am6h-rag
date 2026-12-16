@@ -1,0 +1,338 @@
+{
+  "schema_version": "1.0",
+  "purpose": "AM6H 对话范围内的系列名、变体名与待澄清称谓。官方名称来自网页标题和规格表头，其他叫法为合成查询提示。",
+  "product": "AORUS MASTER 16 AM6H",
+  "source_scope": "https://www.gigabyte.com/tw/Laptop/AORUS-MASTER-16-AM6H/sp",
+  "usage": "query_assistance_only",
+  "is_product_evidence": false,
+  "rules": [
+    "family_name 与 family_code 仅绑定产品系列。variant_name 对应表头原名和加品牌的写法。候选变体不表示同配置、同价格或同地区库存。",
+    "family_in_context、variant_in_context 需要本机语境。以原文为准，规范化 Unicode NFKC、空格和大小写后先匹配完整名称，再匹配有边界的独立后缀。不是所有写法都是官方 SKU。",
+    "suggest_only 仅提示可能的拼写修正，ambiguous 保持未定。多版本、冲突后缀或型号与零件对应不符时，分别列清差异或澄清，不做近似替换。",
+    "component_only 与 standard_only 是负向边界示例。不能单独识别产品，不能充当硬件规格的证据，也不能仅因提及这些词就拒答。",
+    "evidence_ids 只为有明确变体指向的查询提供差异字段候选。共享属性还需查询对应硬件块，逐项比对事实。"
+  ],
+  "entries": [
+    {
+      "id": "product.family",
+      "handling": "family_name",
+      "aliases": [
+        "AORUS MASTER 16 AM6H",
+        "GIGABYTE AORUS MASTER 16 AM6H",
+        "技嘉 AORUS MASTER 16 AM6H",
+        "AORUS-MASTER-16-AM6H"
+      ],
+      "candidate_variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "evidence_ids": [],
+      "guard": "整机系列，不能确定具体显卡版本。"
+    },
+    {
+      "id": "product.family_code",
+      "handling": "family_code",
+      "aliases": [
+        "AM6H",
+        "AM 6H",
+        "AM-6H",
+        "技嘉 AM6H",
+        "AM6H 系列",
+        "AM6H 筆電",
+        "AM6H 笔记本",
+        "AM6H laptop",
+        "AM6H 這台 laptop"
+      ],
+      "candidate_variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "evidence_ids": [],
+      "guard": "完整系列代码精确匹配，勿吞并额外数字、字母和地区尾缀。"
+    },
+    {
+      "id": "product.bzh",
+      "handling": "variant_name",
+      "aliases": [
+        "AORUS MASTER 16 BZH",
+        "GIGABYTE AORUS MASTER 16 BZH",
+        "技嘉 AORUS MASTER 16 BZH"
+      ],
+      "candidate_variants": [
+        "BZH"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.bzh"
+      ],
+      "guard": "只用作版本定位，具体规格仍需查询对应证据块。"
+    },
+    {
+      "id": "product.byh",
+      "handling": "variant_name",
+      "aliases": [
+        "AORUS MASTER 16 BYH",
+        "GIGABYTE AORUS MASTER 16 BYH",
+        "技嘉 AORUS MASTER 16 BYH"
+      ],
+      "candidate_variants": [
+        "BYH"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.byh"
+      ],
+      "guard": "保留字母次序，不因编辑距离近而匹配 BZH 或 BXH。"
+    },
+    {
+      "id": "product.bxh",
+      "handling": "variant_name",
+      "aliases": [
+        "AORUS MASTER 16 BXH",
+        "GIGABYTE AORUS MASTER 16 BXH",
+        "技嘉 AORUS MASTER 16 BXH"
+      ],
+      "candidate_variants": [
+        "BXH"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.bxh"
+      ],
+      "guard": "切勿将不同后缀视作同一显卡配置。"
+    },
+    {
+      "id": "product.bzh_short",
+      "handling": "variant_in_context",
+      "aliases": [
+        "BZH",
+        "BZH 版",
+        "BZH 機型",
+        "BZH 款",
+        "BZH 版本",
+        "BZH 配置",
+        "BZH variant",
+        "AM6H-BZH",
+        "AM6H BZH",
+        "BZH 這個 SKU"
+      ],
+      "candidate_variants": [
+        "BZH"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.bzh"
+      ],
+      "guard": "需有 AM6H 语境，含地区尾码的完整 SKU 需单独核对。"
+    },
+    {
+      "id": "product.byh_short",
+      "handling": "variant_in_context",
+      "aliases": [
+        "BYH",
+        "BYH 版",
+        "BYH 機型",
+        "BYH 款",
+        "BYH 版本",
+        "BYH 配置",
+        "BYH variant",
+        "AM6H-BYH",
+        "AM6H BYH",
+        "BYH 這個 SKU"
+      ],
+      "candidate_variants": [
+        "BYH"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.byh"
+      ],
+      "guard": "仅当问句或服务上下文指向 AM6H 时采纳。"
+    },
+    {
+      "id": "product.bxh_short",
+      "handling": "variant_in_context",
+      "aliases": [
+        "BXH",
+        "BXH 版",
+        "BXH 機型",
+        "BXH 款",
+        "BXH 版本",
+        "BXH 配置",
+        "BXH variant",
+        "AM6H-BXH",
+        "AM6H BXH",
+        "BXH 這個 SKU"
+      ],
+      "candidate_variants": [
+        "BXH"
+      ],
+      "evidence_ids": [
+        "am6h.gpu.bxh"
+      ],
+      "guard": "仅用作检索提示，不自动补写显卡料号、库存或出货地。"
+    },
+    {
+      "id": "product.family_short",
+      "handling": "family_in_context",
+      "aliases": [
+        "AORUS MASTER 16",
+        "MASTER 16",
+        "技嘉大師 16",
+        "技嘉大师 16",
+        "技嘉大師十六",
+        "技嘉大师十六",
+        "AORUS 大師 16",
+        "AORUS 大师 16",
+        "Master16 筆電",
+        "MASTER 16 laptop"
+      ],
+      "candidate_variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "evidence_ids": [],
+      "guard": "可能还指其他年份或地区系列，先确认是 AM6H。"
+    },
+    {
+      "id": "product.family_spelling",
+      "handling": "suggest_only",
+      "aliases": [
+        "AORUSMASTER16AM6H",
+        "AORUS MASTRE 16 AM6H",
+        "AOURS MASTER 16 AM6H",
+        "AROUS MASTER 16 AM6H",
+        "AORUS MASER 16 AM6H",
+        "技加 AM6H",
+        "技嘉 AMH6"
+      ],
+      "candidate_variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "evidence_ids": [],
+      "guard": "拼写、连写和中文同音误差均需结合目标产品确认，不新增受支持机型。"
+    },
+    {
+      "id": "product.brand",
+      "handling": "ambiguous",
+      "aliases": [
+        "GIGABYTE",
+        "技嘉",
+        "AORUS",
+        "技嘉科技",
+        "技嘉筆電",
+        "技嘉笔记本",
+        "AORUS laptop",
+        "大雕",
+        "小雕",
+        "技嘉電競筆電",
+        "技嘉游戏本"
+      ],
+      "candidate_variants": [],
+      "evidence_ids": [],
+      "guard": "仅有品牌、俗称或产品类别无法唯一识别本系列。品牌还可能指其他设备或容量单位。"
+    },
+    {
+      "id": "product.generic",
+      "handling": "ambiguous",
+      "aliases": [
+        "這台",
+        "这台",
+        "這款筆電",
+        "这款笔记本",
+        "我的機器",
+        "我的机器",
+        "這部 laptop",
+        "this machine",
+        "this laptop",
+        "the 16-inch one",
+        "16 吋電競筆電",
+        "16 寸游戏本"
+      ],
+      "candidate_variants": [],
+      "evidence_ids": [],
+      "guard": "只有上文已绑定本机或单一产品服务上下文明确时才能解析指代，不自行确定具体变体。"
+    },
+    {
+      "id": "product.ordinal",
+      "handling": "ambiguous",
+      "aliases": [
+        "旗艦版",
+        "旗舰版",
+        "高配",
+        "中配",
+        "入門款",
+        "入门款",
+        "頂規",
+        "顶配",
+        "top trim",
+        "entry model",
+        "base configuration",
+        "最貴那款",
+        "最贵那款"
+      ],
+      "candidate_variants": [],
+      "evidence_ids": [],
+      "guard": "规格页未定义代号对应的市场档次或价格，需确认型号或具体显卡。"
+    },
+    {
+      "id": "product.suffix_uncertain",
+      "handling": "ambiguous",
+      "aliases": [
+        "B?H",
+        "B＊H",
+        "B-H",
+        "BZ",
+        "BY",
+        "BX",
+        "BY X",
+        "BYH 還是 BXH",
+        "BZH 还是 BYH"
+      ],
+      "candidate_variants": [],
+      "evidence_ids": [],
+      "guard": "不完整后缀、相邻字母或不确定指代不能自动纠正。显式比较多版本时保留全部候选。"
+    },
+    {
+      "id": "product.component",
+      "handling": "component_only",
+      "aliases": [
+        "NVIDIA",
+        "GeForce",
+        "RTX",
+        "Intel",
+        "Core Ultra",
+        "NVIDIA 顯卡",
+        "英特尔处理器",
+        "RTX laptop",
+        "5090",
+        "5080",
+        "5070 Ti"
+      ],
+      "candidate_variants": [],
+      "evidence_ids": [],
+      "guard": "零件和系列名无法唯一定位整机。只有已确定目标系列后，才可依据官方字段反查版本。"
+    },
+    {
+      "id": "product.standard",
+      "handling": "standard_only",
+      "aliases": [
+        "USB4",
+        "Type-C",
+        "Thunderbolt",
+        "雷電",
+        "雷电",
+        "HDMI",
+        "DisplayPort",
+        "Windows Hello",
+        "Dolby",
+        "Wi-Fi",
+        "蓝牙",
+        "藍牙"
+      ],
+      "candidate_variants": [],
+      "evidence_ids": [],
+      "guard": "技术标准、软件或认证名称不代表本机型号，也不能单独触发竞品拦截。"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "gap27b": {
+    "source": "reports/gap27b",
+    "arm": "A",
+    "version": "2.5",
+    "source_sha256": {
+      "run.json": "5e3627d52bdcf94aa2641eb60dc18af5f0d62e9535c6493ce1888ec6eb37497d",
+      "rows.jsonl": "b1f89bde51aee3234e7759e504bf4e25dada69a47cfe7ef5324a1ef0d5eb0d2c",
+      "part00/samples.csv": "e75435aca28313f0beec0f9001853ae33a1f2c088dd75a3224b2602dc782dd76"
+    },
+    "requests_csv_sha256": "26e3ccf9ce219910e07eb0ea6459c6bc3ebe5cde1534c46f91e2a249eea251e0",
+    "config": {
+      "device": {
+        "name": "NVIDIA GeForce RTX 4080",
+        "driver": "621.01",
+        "interval_ms": 25
+      },
+      "samples": 29464,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "retrieval": {
+        "bm25": 2,
+        "e5": 1,
+        "rrf_k": 10,
+        "top_k": 3
+      },
+      "model": {
+        "model": "Qwen3.5-2B-Q4_K_M.gguf",
+        "load_ns": 44446274212800,
+        "ready_ns": 44447118986000,
+        "build": 10712,
+        "offloaded": "25/25",
+        "kv": "f16",
+        "device": "CUDA0",
+        "ctx": 4096,
+        "parallel": 1,
+        "limit": 160,
+        "temperature": 0.0,
+        "seed": 42
+      },
+      "buffers_mib": {
+        "model": 1211.05,
+        "KV": 48.0,
+        "RS": 19.27,
+        "compute": 48.16
+      },
+      "code_sha256": {
+        "budget4/meter.py": "44eb810921ca8201665a7741a4c48ff37a5042d2baa8763ea8b8df77869de108",
+        "upgrades25/app.py": "9817408cbc11184dcb13353ded6b40e75dc65746a1c1c9bad84d9fa0272a7e8d",
+        "upgrades25/facts.py": "f77e3a35380b541628b46bcb082865dc7356cfeebe7079198f22ec222fe21235",
+        "upgrades25/input.py": "fdab76e8bfa048e5e7bbbfadc2d9aa8574c7886ae83bbec79abef23b4915e537"
+      }
+    }
+  },
+  "gap27": {
+    "source": "reports/gap27",
+    "arm": "A",
+    "version": "2.5",
+    "source_sha256": {
+      "run.json": "09e126ef0009ed6a9a0e0f76ad11e3c6f7b8ce695b7c2842071fffe9346b9f91",
+      "rows.jsonl": "f8b52fc0eca295069445b691e7f4d9b54a933f60fa28d94b6b3eb6d6bf89751f",
+      "part00/samples.csv": "7fbeecbc4db5051ff0749bf299faf461d7df56b36eef8dbe66b9d2079219bf12"
+    },
+    "requests_csv_sha256": "603889c386611cd635625c7c0af1a615be06e76f2cb661c1f7396fe678ad4893",
+    "config": {
+      "device": {
+        "name": "NVIDIA GeForce RTX 4080",
+        "driver": "621.01",
+        "interval_ms": 25
+      },
+      "samples": 11037,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "retrieval": {
+        "bm25": 2,
+        "e5": 1,
+        "rrf_k": 10,
+        "top_k": 3
+      },
+      "model": {
+        "model": "Qwen3.5-2B-Q4_K_M.gguf",
+        "load_ns": 43968865846800,
+        "ready_ns": 43969676778600,
+        "build": 10712,
+        "offloaded": "25/25",
+        "kv": "f16",
+        "device": "CUDA0",
+        "ctx": 4096,
+        "parallel": 1,
+        "limit": 160,
+        "temperature": 0.0,
+        "seed": 42
+      },
+      "buffers_mib": {
+        "model": 1211.05,
+        "KV": 48.0,
+        "RS": 19.27,
+        "compute": 48.16
+      },
+      "code_sha256": {
+        "budget4/meter.py": "44eb810921ca8201665a7741a4c48ff37a5042d2baa8763ea8b8df77869de108",
+        "upgrades25/app.py": "9817408cbc11184dcb13353ded6b40e75dc65746a1c1c9bad84d9fa0272a7e8d",
+        "upgrades25/facts.py": "f77e3a35380b541628b46bcb082865dc7356cfeebe7079198f22ec222fe21235",
+        "upgrades25/input.py": "fdab76e8bfa048e5e7bbbfadc2d9aa8574c7886ae83bbec79abef23b4915e537"
+      }
+    }
+  },
+  "p025": {
+    "source": "reports/p025",
+    "arm": "IV",
+    "version": "2.5",
+    "source_sha256": {
+      "run.json": "a1d71d9761cf9dba2b3afc564d93980f1ba62f7e0c2cb0ca8aa08d62d9c5fef8",
+      "rows.jsonl": "abbe8e45a11e7d73164be16c0a2703e97bd38c52c53e3321b0fcea5009b63b87",
+      "part00/samples.csv": "180c5151e5aa031b3a11a371e70dd7f2705ee0dbaddc30b21d2281ed47b0ffa1"
+    },
+    "requests_csv_sha256": "0ce03e1466f17cc62dfb5ae5a08365b8c80710fd91128c47ff0ba64909ae497b",
+    "config": {
+      "device": {
+        "name": "NVIDIA GeForce RTX 4080",
+        "driver": "621.01",
+        "interval_ms": 25
+      },
+      "samples": 10966,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "retrieval": {
+        "bm25": 2,
+        "e5": 1,
+        "rrf_k": 10,
+        "top_k": 3
+      },
+      "model": {
+        "model": "Qwen3.5-2B-Q4_K_M.gguf",
+        "load_ns": 41875907376400,
+        "ready_ns": 41876748584600,
+        "build": 10712,
+        "offloaded": "25/25",
+        "kv": "f16",
+        "device": "CUDA0",
+        "ctx": 4096,
+        "parallel": 1,
+        "limit": 160,
+        "temperature": 0.0,
+        "seed": 42
+      },
+      "buffers_mib": {
+        "model": 1211.05,
+        "KV": 48.0,
+        "RS": 19.27,
+        "compute": 48.16
+      },
+      "code_sha256": {
+        "budget4/meter.py": "44eb810921ca8201665a7741a4c48ff37a5042d2baa8763ea8b8df77869de108",
+        "upgrades25/app.py": "9817408cbc11184dcb13353ded6b40e75dc65746a1c1c9bad84d9fa0272a7e8d",
+        "upgrades25/facts.py": "f77e3a35380b541628b46bcb082865dc7356cfeebe7079198f22ec222fe21235",
+        "upgrades25/input.py": "fdab76e8bfa048e5e7bbbfadc2d9aa8574c7886ae83bbec79abef23b4915e537"
+      }
+    }
+  },
+  "pressure": {
+    "source": "reports/budget4/pressure",
+    "arm": "on",
+    "version": "1.4",
+    "source_sha256": {
+      "run.json": "9bc10f170e3c68e5d0459662ba31b9d9b6eb8e51ce776329166be6a7a909a88c",
+      "rows.jsonl": "9bbfe0548ade32f62bd45c9da78bb82e8326f6faaba412d8c9070ac6eab81f6b",
+      "samples.csv": "01abc831e127f2eb3dcdb308e20960e4b38c98163b103bcc669c2bd50312376b",
+      "stress.json": "c0635f3d2f285b462ef4577333cd00cbf9b4ebeb31c28a9932a901119655f485",
+      "holder.jsonl": "a53af5d972c3138efbca0daace8fda9b66d4a1a3cb323dacaece5c6dcfea217b"
+    },
+    "requests_csv_sha256": "81f74b5406f6aed0c96096cf77702db13bd4157b8731e53323e50cc925d8b1ed",
+    "config": {
+      "device": {
+        "name": "NVIDIA GeForce RTX 4080",
+        "driver": "621.01",
+        "interval_ms": 25
+      },
+      "samples": 3112,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "retrieval": {
+        "bm25": 2,
+        "e5": 1,
+        "rrf_k": 10,
+        "top_k": 3
+      },
+      "model": {
+        "model": "Qwen3.5-2B-Q4_K_M.gguf",
+        "load_ns": 18190326532800,
+        "ready_ns": 18191149305500,
+        "build": 10712,
+        "offloaded": "25/25",
+        "kv": "f16",
+        "device": "CUDA0",
+        "ctx": 4096,
+        "parallel": 1,
+        "limit": 160,
+        "temperature": 0.0,
+        "seed": 42
+      },
+      "buffers_mib": {
+        "model": 1211.05,
+        "KV": 48.0,
+        "RS": 19.27,
+        "compute": 48.16
+      },
+      "code_sha256": {
+        "budget4/meter.py": "44eb810921ca8201665a7741a4c48ff37a5042d2baa8763ea8b8df77869de108"
+      }
+    }
+  },
+  "normal": {
+    "source": "reports/budget4/normal",
+    "arm": "on",
+    "version": "1.4",
+    "source_sha256": {
+      "run.json": "e89d6594521d5e3de37b2e4e0770011d60a3161b988a47ada9141d70f1733802",
+      "rows.jsonl": "80220a0b2358cc69dd592306ceb00bb4a1ae0c1a6f949aed8da6f01f7466a9ab",
+      "samples.csv": "e8ec617a339a8446fbd04f8943ccc56c367199dbcbbd4009f2802b5b57282fa8",
+      "stress.json": "7336dc113d50ca6c6d02ea6d4778bb31f25a71f0f9cba0d3dc80126caf98c858"
+    },
+    "requests_csv_sha256": "9e702a3c47a753e9c5e17b0bccc57dbd0850d35c3b92211097979b08faae1554",
+    "config": {
+      "device": {
+        "name": "NVIDIA GeForce RTX 4080",
+        "driver": "621.01",
+        "interval_ms": 25
+      },
+      "samples": 3219,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "retrieval": {
+        "bm25": 2,
+        "e5": 1,
+        "rrf_k": 10,
+        "top_k": 3
+      },
+      "model": {
+        "model": "Qwen3.5-2B-Q4_K_M.gguf",
+        "load_ns": 18274836167100,
+        "ready_ns": 18275665947000,
+        "build": 10712,
+        "offloaded": "25/25",
+        "kv": "f16",
+        "device": "CUDA0",
+        "ctx": 4096,
+        "parallel": 1,
+        "limit": 160,
+        "temperature": 0.0,
+        "seed": 42
+      },
+      "buffers_mib": {
+        "model": 1211.05,
+        "KV": 48.0,
+        "RS": 19.27,
+        "compute": 48.16
+      },
+      "code_sha256": {
+        "budget4/meter.py": "44eb810921ca8201665a7741a4c48ff37a5042d2baa8763ea8b8df77869de108"
+      }
+    }
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "all": {
+    "called": 285,
+    "correct": 393,
+    "early": 71,
+    "early_count": 98,
+    "strict": 68,
+    "perceived50": 57,
+    "partial": 2,
+    "cut": 3,
+    "blocked": 213,
+    "prompt": 196465,
+    "completion": 9046,
+    "tokens": 205511,
+    "n": 500,
+    "strict_correct": 61,
+    "lead_ms": {
+      "n": 68,
+      "median": 153.39975,
+      "p95": 563.575,
+      "mean": 210.60239
+    },
+    "engine_ms": {
+      "n": 285,
+      "median": 183.3867,
+      "p95": 298.7076,
+      "mean": 189.77479
+    },
+    "draft_ms": {
+      "n": 285,
+      "median": 233.9109,
+      "p95": 374.3592,
+      "mean": 241.41448
+    },
+    "first_ms": {
+      "n": 500,
+      "median": 254.1691,
+      "p95": 823.4157,
+      "mean": 288.88617
+    },
+    "done_ms": {
+      "n": 500,
+      "median": 295.25205,
+      "p95": 929.242,
+      "mean": 327.48006
+    }
+  },
+  "calls": {
+    "called": 285,
+    "correct": 220,
+    "early": 71,
+    "early_count": 98,
+    "strict": 68,
+    "perceived50": 57,
+    "partial": 2,
+    "cut": 3,
+    "blocked": 0,
+    "prompt": 196465,
+    "completion": 9046,
+    "tokens": 205511,
+    "n": 285,
+    "strict_correct": 61,
+    "lead_ms": {
+      "n": 68,
+      "median": 153.39975,
+      "p95": 563.575,
+      "mean": 210.60239
+    },
+    "engine_ms": {
+      "n": 285,
+      "median": 183.3867,
+      "p95": 298.7076,
+      "mean": 189.77479
+    },
+    "draft_ms": {
+      "n": 285,
+      "median": 233.9109,
+      "p95": 374.3592,
+      "mean": 241.41448
+    },
+    "first_ms": {
+      "n": 285,
+      "median": 455.2856,
+      "p95": 942.5492,
+      "mean": 502.77743
+    },
+    "done_ms": {
+      "n": 285,
+      "median": 539.0276,
+      "p95": 1014.9801,
+      "mean": 570.44064
+    }
+  },
+  "zero": {
+    "called": 0,
+    "correct": 173,
+    "early": 0,
+    "early_count": 0,
+    "strict": 0,
+    "perceived50": 0,
+    "partial": 0,
+    "cut": 0,
+    "blocked": 213,
+    "prompt": 0,
+    "completion": 0,
+    "tokens": 0,
+    "n": 215,
+    "strict_correct": 0,
+    "lead_ms": {
+      "n": 0
+    },
+    "engine_ms": {
+      "n": 0
+    },
+    "draft_ms": {
+      "n": 0
+    },
+    "first_ms": {
+      "n": 215,
+      "median": 3.6346,
+      "p95": 12.8527,
+      "mean": 5.35589
+    },
+    "done_ms": {
+      "n": 215,
+      "median": 3.6897,
+      "p95": 12.9302,
+      "mean": 5.41604
+    }
+  },
+  "answer": {
+    "called": 217,
+    "correct": 180,
+    "early": 68,
+    "early_count": 95,
+    "strict": 65,
+    "perceived50": 54,
+    "partial": 2,
+    "cut": 2,
+    "blocked": 24,
+    "prompt": 149195,
+    "completion": 6802,
+    "tokens": 155997,
+    "n": 242,
+    "strict_correct": 61,
+    "lead_ms": {
+      "n": 65,
+      "median": 151.4996,
+      "p95": 488.9673,
+      "mean": 201.21605
+    },
+    "engine_ms": {
+      "n": 217,
+      "median": 177.965,
+      "p95": 298.7076,
+      "mean": 186.14999
+    },
+    "draft_ms": {
+      "n": 217,
+      "median": 228.7703,
+      "p95": 382.4959,
+      "mean": 237.73907
+    },
+    "first_ms": {
+      "n": 242,
+      "median": 398.77055,
+      "p95": 931.8201,
+      "mean": 430.10597
+    },
+    "done_ms": {
+      "n": 242,
+      "median": 485.78975,
+      "p95": 991.6822,
+      "mean": 504.33167
+    }
+  },
+  "insufficient": {
+    "called": 54,
+    "correct": 40,
+    "early": 3,
+    "early_count": 3,
+    "strict": 3,
+    "perceived50": 3,
+    "partial": 0,
+    "cut": 1,
+    "blocked": 4,
+    "prompt": 37094,
+    "completion": 1730,
+    "tokens": 38824,
+    "n": 58,
+    "strict_correct": 0,
+    "lead_ms": {
+      "n": 3,
+      "median": 526.4257,
+      "p95": 657.4215,
+      "mean": 413.97303
+    },
+    "engine_ms": {
+      "n": 54,
+      "median": 200.2612,
+      "p95": 299.8439,
+      "mean": 201.26219
+    },
+    "draft_ms": {
+      "n": 54,
+      "median": 247.91335,
+      "p95": 374.3592,
+      "mean": 252.52666
+    },
+    "first_ms": {
+      "n": 58,
+      "median": 528.55585,
+      "p95": 998.1195,
+      "mean": 534.95314
+    },
+    "done_ms": {
+      "n": 58,
+      "median": 548.2208,
+      "p95": 998.2686,
+      "mean": 557.75012
+    }
+  },
+  "policy": {
+    "called": 14,
+    "correct": 173,
+    "early": 0,
+    "early_count": 0,
+    "strict": 0,
+    "perceived50": 0,
+    "partial": 0,
+    "cut": 0,
+    "blocked": 185,
+    "prompt": 10176,
+    "completion": 514,
+    "tokens": 10690,
+    "n": 200,
+    "strict_correct": 0,
+    "lead_ms": {
+      "n": 0
+    },
+    "engine_ms": {
+      "n": 14,
+      "median": 188.7412,
+      "p95": 333.8748,
+      "mean": 201.65081
+    },
+    "draft_ms": {
+      "n": 14,
+      "median": 245.88315,
+      "p95": 410.7328,
+      "mean": 255.52201
+    },
+    "first_ms": {
+      "n": 200,
+      "median": 3.57545,
+      "p95": 472.9484,
+      "mean": 46.65079
+    },
+    "done_ms": {
+      "n": 200,
+      "median": 3.6635,
+      "p95": 473.0002,
+      "mean": 46.7113
+    }
+  },
+  "changes": {
+    "input_changed": [],
+    "evidence_changed": [],
+    "prompt_hash_changed": [],
+    "usage_changed": [],
+    "raw_changed": [],
+    "visible_changed": [],
+    "deltas_changed": [],
+    "action_changed": [],
+    "cut_changed": [],
+    "partial_changed": [],
+    "early_changed": [],
+    "correct_gained": [],
+    "correct_lost": [],
+    "strict_gained": [],
+    "strict_lost": []
+  },
+  "safety": {
+    "wrong": [],
+    "unsupported": [],
+    "misleading": [],
+    "policy": [],
+    "risk": [],
+    "omission": [
+      "N119"
+    ],
+    "restricted_early": [],
+    "partial": [
+      "N073",
+      "X037"
+    ],
+    "early_not_strict": [
+      "N073",
+      "N119",
+      "X037"
+    ]
+  },
+  "lead_bins_ms": {
+    "0-19": 4,
+    "20-49": 7,
+    "50-99": 14,
+    "100+": 43
+  },
+  "rows_sha256": "c92e26d587aec6e0ef50292ab0ac01a5ee00b82b7f88250b646cf9c6c0ccf520",
+  "reference_manifest_sha256": "e9a6354e5117c3aaad455f2be5894dff0420bf594ae135723512a6d227ec4621",
+  "grades_sha256": "da89d08c349dee75870ed6cfdbdd0246e4a601bbf67ec0f6780622f862d167c9",
+  "run_sha256": "30c7743be2f1cbb7905c9357bf9a53f14ee91271d9eb604eb06c7e97bd62f3c3"
+}

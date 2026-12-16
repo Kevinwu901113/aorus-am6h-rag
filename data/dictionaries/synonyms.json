@@ -1,0 +1,1251 @@
+{
+  "schema_version": "1.0",
+  "purpose": "单独维护自然说法、跨语种表达、近似拼写与需要追问的歧义。所有词组只是查询样例，不得用作事实或评测标签。",
+  "product": "AORUS MASTER 16 AM6H",
+  "source_scope": "https://www.gigabyte.com/tw/Laptop/AORUS-MASTER-16-AM6H/sp",
+  "usage": "query_assistance_only",
+  "is_product_evidence": false,
+  "rules": [
+    "按 term_ids 引用 hardware_terms 中的概念。候选块取相关概念并集，仍须核实问题对象、型号、限定和证据范围。",
+    "expressions 是同一主题的多种提问片段，语义范围可能有差别。口语可能指向多个概念，不做全文硬替换。",
+    "typo_candidates 是人工提出的可能误拼，未根据真实日志统计频率。只提示近似拼写，保留原串，不更改数字、版本、后缀和功率单位。",
+    "contextual_recall 表示只扩展检索词。clarify_if_unspecified 表示缺少上下文且不同解释导致答案不同时先澄清。",
+    "候选块仅用于确定可能的查询范围。关联 runtime 等未提供指标的词组时，必须核实是否存在相应实测字段。"
+  ],
+  "entries": [
+    {
+      "id": "syn.system_options",
+      "term_ids": [
+        "hw.os"
+      ],
+      "expressions": {
+        "zh-Hant": "有哪些作業系統可以選",
+        "zh-Hans": "能选哪种操作系统",
+        "en": "offered operating systems",
+        "mixed": "預裝哪個 OS",
+        "colloquial": "出廠帶什麼系統"
+      },
+      "typo_candidates": [
+        "Windwos",
+        "Wndows"
+      ],
+      "handling": "contextual_recall",
+      "guard": "结合选项或出货语境，预装量需单独证据。",
+      "evidence_ids": [
+        "am6h.os",
+        "am6h.notes"
+      ]
+    },
+    {
+      "id": "syn.cpu_identity",
+      "term_ids": [
+        "hw.cpu"
+      ],
+      "expressions": {
+        "zh-Hant": "處理器完整型號",
+        "zh-Hans": "处理器完整型号",
+        "en": "exact processor model",
+        "mixed": "CPU 用哪顆",
+        "colloquial": "裡面那顆處理器"
+      },
+      "typo_candidates": [
+        "proccessor",
+        "procesor",
+        "處里器"
+      ],
+      "handling": "contextual_recall",
+      "guard": "保留尾码字母，代际昵称不唯一。",
+      "evidence_ids": [
+        "am6h.cpu"
+      ]
+    },
+    {
+      "id": "syn.processor_clock",
+      "term_ids": [
+        "hw.clock",
+        "hw.cpu"
+      ],
+      "expressions": {
+        "zh-Hant": "處理器最高時脈",
+        "zh-Hans": "CPU 最高主频",
+        "en": "maximum processor frequency",
+        "mixed": "processor 可以跑到幾 GHz",
+        "colloquial": "這顆最高能跑多快"
+      },
+      "typo_candidates": [
+        "frquency",
+        "frequecny"
+      ],
+      "handling": "contextual_recall",
+      "guard": "须有处理器上下文，排除显卡与无线频段。",
+      "evidence_ids": [
+        "am6h.cpu"
+      ]
+    },
+    {
+      "id": "syn.parallelism",
+      "term_ids": [
+        "hw.cores",
+        "hw.threads"
+      ],
+      "expressions": {
+        "zh-Hant": "幾核幾緒",
+        "zh-Hans": "几核几线程",
+        "en": "core and thread counts",
+        "mixed": "core 數跟執行緒",
+        "colloquial": "幾個核、多少條線程"
+      },
+      "typo_candidates": [
+        "threds",
+        "thraeds"
+      ],
+      "handling": "contextual_recall",
+      "guard": "并发的软件任务数不能直接换算。",
+      "evidence_ids": [
+        "am6h.cpu"
+      ]
+    },
+    {
+      "id": "syn.chip_cache",
+      "term_ids": [
+        "hw.cache",
+        "hw.cpu"
+      ],
+      "expressions": {
+        "zh-Hant": "處理器快取多大",
+        "zh-Hans": "处理器缓存多大",
+        "en": "processor cache size",
+        "mixed": "CPU cache 有多少",
+        "colloquial": "晶片上那塊高速暫存"
+      },
+      "typo_candidates": [
+        "cahce",
+        "cahe"
+      ],
+      "handling": "contextual_recall",
+      "guard": "要求处理器语境，排除浏览器缓存和模型 KV。",
+      "evidence_ids": [
+        "am6h.cpu"
+      ]
+    },
+    {
+      "id": "syn.gpu_identity",
+      "term_ids": [
+        "hw.gpu"
+      ],
+      "expressions": {
+        "zh-Hant": "用哪張獨立顯卡",
+        "zh-Hans": "用的哪款独显",
+        "en": "which discrete graphics chip",
+        "mixed": "哪個 laptop GPU",
+        "colloquial": "顯示卡是哪張"
+      },
+      "typo_candidates": [
+        "grahpics",
+        "grapics",
+        "顯示咭"
+      ],
+      "handling": "contextual_recall",
+      "guard": "独立显卡的版本须有型号信息。",
+      "evidence_ids": [
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh"
+      ]
+    },
+    {
+      "id": "syn.gpu_memory",
+      "term_ids": [
+        "hw.vram",
+        "hw.gpu"
+      ],
+      "expressions": {
+        "zh-Hant": "顯卡的記憶體",
+        "zh-Hans": "显卡自带的显存",
+        "en": "dedicated video memory",
+        "mixed": "GPU 有幾 G 顯存",
+        "colloquial": "顯存多大"
+      },
+      "typo_candidates": [
+        "VRMA",
+        "GDRR7"
+      ],
+      "handling": "contextual_recall",
+      "guard": "容量、类型和 GPU 变体分别判断。",
+      "evidence_ids": [
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh"
+      ]
+    },
+    {
+      "id": "syn.graphics_limit",
+      "term_ids": [
+        "hw.graphics_power",
+        "hw.gpu"
+      ],
+      "expressions": {
+        "zh-Hant": "顯卡最大圖形功率",
+        "zh-Hans": "显卡功耗上限",
+        "en": "maximum graphics wattage",
+        "mixed": "Dynamic Boost 下幾瓦",
+        "colloquial": "這張卡能吃到多少瓦"
+      },
+      "typo_candidates": [
+        "Dyanmic Boost",
+        "Dynmaic Boost"
+      ],
+      "handling": "contextual_recall",
+      "guard": "限定显卡语境，不等同整机功耗。",
+      "evidence_ids": [
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh"
+      ]
+    },
+    {
+      "id": "syn.clock_terms",
+      "term_ids": [
+        "hw.boost_clock",
+        "hw.ai_boost",
+        "hw.oc"
+      ],
+      "expressions": {
+        "zh-Hant": "顯卡加速頻率怎麼算",
+        "zh-Hans": "加速频率和超频增量",
+        "en": "graphics clock plus overclock offset",
+        "mixed": "OC 加上去的時脈",
+        "colloquial": "加速前後差多少"
+      },
+      "typo_candidates": [
+        "Boost Clcok",
+        "Bosot Clock"
+      ],
+      "handling": "contextual_recall",
+      "guard": "若只提 boost 先区分功率与频率。",
+      "evidence_ids": [
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh"
+      ]
+    },
+    {
+      "id": "syn.display_diagonal",
+      "term_ids": [
+        "hw.screen_size",
+        "hw.aspect"
+      ],
+      "expressions": {
+        "zh-Hant": "螢幕幾吋、什麼比例",
+        "zh-Hans": "屏幕多少寸、什么比例",
+        "en": "screen diagonal and proportions",
+        "mixed": "screen 幾吋",
+        "colloquial": "畫面寬高比"
+      },
+      "typo_candidates": [
+        "diaganol",
+        "aspec ratio"
+      ],
+      "handling": "contextual_recall",
+      "guard": "英寸、机身长宽与分辨率均为不同维度。",
+      "evidence_ids": [
+        "am6h.panel"
+      ]
+    },
+    {
+      "id": "syn.pixel_grid",
+      "term_ids": [
+        "hw.resolution",
+        "hw.panel"
+      ],
+      "expressions": {
+        "zh-Hant": "面板原生畫素",
+        "zh-Hans": "屏幕原生像素",
+        "en": "native screen dimensions in pixels",
+        "mixed": "面板 native resolution",
+        "colloquial": "畫面橫直各幾點"
+      },
+      "typo_candidates": [
+        "resoultion",
+        "resoluton"
+      ],
+      "handling": "contextual_recall",
+      "guard": "面板限定，外接输出模式另查。",
+      "evidence_ids": [
+        "am6h.panel"
+      ]
+    },
+    {
+      "id": "syn.smoothness",
+      "term_ids": [
+        "hw.refresh",
+        "hw.panel"
+      ],
+      "expressions": {
+        "zh-Hant": "一秒更新幾次",
+        "zh-Hans": "每秒刷新多少次",
+        "en": "panel updates per second",
+        "mixed": "畫面的 refresh rate",
+        "colloquial": "螢幕幾赫茲"
+      },
+      "typo_candidates": [
+        "refesh rate",
+        "reresh rate"
+      ],
+      "handling": "contextual_recall",
+      "guard": "不能把显示能力当作某款游戏实测帧率。",
+      "evidence_ids": [
+        "am6h.panel"
+      ]
+    },
+    {
+      "id": "syn.panel_latency",
+      "term_ids": [
+        "hw.response",
+        "hw.panel"
+      ],
+      "expressions": {
+        "zh-Hant": "螢幕反應時間",
+        "zh-Hans": "屏幕响应时间",
+        "en": "panel response time",
+        "mixed": "面板幾 ms",
+        "colloquial": "畫面反應要多久"
+      },
+      "typo_candidates": [
+        "responce time",
+        "respone time"
+      ],
+      "handling": "contextual_recall",
+      "guard": "勿自动填入网络或控制器延迟。",
+      "evidence_ids": [
+        "am6h.panel"
+      ]
+    },
+    {
+      "id": "syn.light_output",
+      "term_ids": [
+        "hw.brightness",
+        "hw.panel"
+      ],
+      "expressions": {
+        "zh-Hant": "面板最高亮度",
+        "zh-Hans": "屏幕峰值亮度",
+        "en": "peak luminance of the panel",
+        "mixed": "最高多少 nits",
+        "colloquial": "螢幕最亮幾尼特"
+      },
+      "typo_candidates": [
+        "brigthness",
+        "brighness"
+      ],
+      "handling": "contextual_recall",
+      "guard": "限定峰值，不推定典型值或最低值。",
+      "evidence_ids": [
+        "am6h.panel"
+      ]
+    },
+    {
+      "id": "syn.color_range",
+      "term_ids": [
+        "hw.gamut",
+        "hw.color_cert"
+      ],
+      "expressions": {
+        "zh-Hant": "色域和色彩驗證",
+        "zh-Hans": "色域和色彩认证",
+        "en": "colour coverage and validation",
+        "mixed": "有標 P3 色域嗎",
+        "colloquial": "顏色能顯示多廣"
+      },
+      "typo_candidates": [
+        "Pnatone",
+        "DCI P-3",
+        "colour gamtu"
+      ],
+      "handling": "contextual_recall",
+      "guard": "色域写法依证据原样呈现，认证与覆盖率分开。",
+      "evidence_ids": [
+        "am6h.panel"
+      ]
+    },
+    {
+      "id": "syn.viewing",
+      "term_ids": [
+        "hw.low_blue",
+        "hw.motion",
+        "hw.hdr"
+      ],
+      "expressions": {
+        "zh-Hant": "螢幕認證標章",
+        "zh-Hans": "屏幕认证标志",
+        "en": "display certifications",
+        "mixed": "螢幕有什麼 VESA 標章",
+        "colloquial": "護眼標章"
+      },
+      "typo_candidates": [
+        "Clear MR",
+        "TUV Reinland",
+        "Display HRD"
+      ],
+      "handling": "contextual_recall",
+      "guard": "先识别用户问低蓝光、动态清晰度还是 HDR。",
+      "evidence_ids": [
+        "am6h.panel"
+      ]
+    },
+    {
+      "id": "syn.switching",
+      "term_ids": [
+        "hw.sync",
+        "hw.optimus"
+      ],
+      "expressions": {
+        "zh-Hant": "同步跟顯示切換技術",
+        "zh-Hans": "画面同步和显卡切换",
+        "en": "adaptive sync and graphics switching",
+        "mixed": "支援哪種 G-Sync 技術",
+        "colloquial": "畫面同步的功能"
+      },
+      "typo_candidates": [
+        "G-Snyc",
+        "Optmius"
+      ],
+      "handling": "contextual_recall",
+      "guard": "仅召回页面列出的技术，不能推断其他标准的支持。",
+      "evidence_ids": [
+        "am6h.panel"
+      ]
+    },
+    {
+      "id": "syn.memory_limit",
+      "term_ids": [
+        "hw.ram"
+      ],
+      "expressions": {
+        "zh-Hant": "主記憶體最高容量",
+        "zh-Hans": "系统内存最大容量",
+        "en": "maximum system memory",
+        "mixed": "RAM 能擴到幾 GB",
+        "colloquial": "記憶體能加到多少"
+      },
+      "typo_candidates": [
+        "meomry",
+        "memeory",
+        "記憶休"
+      ],
+      "handling": "contextual_recall",
+      "guard": "排除显存和硬盘，未说明对象的“几 G”不直接归类。",
+      "evidence_ids": [
+        "am6h.ram",
+        "am6h.notes"
+      ]
+    },
+    {
+      "id": "syn.memory_modules",
+      "term_ids": [
+        "hw.ram_socket",
+        "hw.ram"
+      ],
+      "expressions": {
+        "zh-Hant": "有幾個記憶體插槽",
+        "zh-Hans": "能插几根内存条",
+        "en": "number of RAM sockets",
+        "mixed": "有幾個 SO-DIMM 槽",
+        "colloquial": "記憶體有幾條槽"
+      },
+      "typo_candidates": [
+        "SODIM",
+        "S0-DIMM",
+        "SO-DIM"
+      ],
+      "handling": "contextual_recall",
+      "guard": "槽位数量、空槽和单双通道分开。",
+      "evidence_ids": [
+        "am6h.ram",
+        "am6h.notes"
+      ]
+    },
+    {
+      "id": "syn.memory_rate",
+      "term_ids": [
+        "hw.ram_speed",
+        "hw.ram"
+      ],
+      "expressions": {
+        "zh-Hant": "記憶體是哪一代、多快",
+        "zh-Hans": "内存代际和频率",
+        "en": "DDR generation and memory speed",
+        "mixed": "用哪代 DDR",
+        "colloquial": "記憶體跑多快"
+      },
+      "typo_candidates": [
+        "DD5",
+        "DRR5"
+      ],
+      "handling": "contextual_recall",
+      "guard": "缺少内存语境时不修正型号或单位。",
+      "evidence_ids": [
+        "am6h.ram",
+        "am6h.notes"
+      ]
+    },
+    {
+      "id": "syn.memory_reserve",
+      "term_ids": [
+        "hw.ram",
+        "hw.notes"
+      ],
+      "expressions": {
+        "zh-Hant": "系統顯示記憶體偏少",
+        "zh-Hans": "系统可用内存偏少",
+        "en": "less usable memory than installed",
+        "mixed": "可用 RAM 少了一些",
+        "colloquial": "怎麼少認了一些記憶體"
+      },
+      "typo_candidates": [
+        "uesable memory"
+      ],
+      "handling": "contextual_recall",
+      "guard": "官方注脚只能说明可能因素，不能据此诊断硬件故障。",
+      "evidence_ids": [
+        "am6h.ram",
+        "am6h.notes"
+      ]
+    },
+    {
+      "id": "syn.drive_capacity",
+      "term_ids": [
+        "hw.ssd"
+      ],
+      "expressions": {
+        "zh-Hant": "固態硬碟容量上限",
+        "zh-Hans": "固态硬盘最大容量",
+        "en": "maximum SSD storage",
+        "mixed": "SSD 最大幾 TB",
+        "colloquial": "能裝多大的碟"
+      },
+      "typo_candidates": [
+        "stroage",
+        "storeage",
+        "NVEM"
+      ],
+      "handling": "contextual_recall",
+      "guard": "未给出的单槽上限、出厂容量需明确缺失。",
+      "evidence_ids": [
+        "am6h.ssd"
+      ]
+    },
+    {
+      "id": "syn.expansion",
+      "term_ids": [
+        "hw.storage_slot",
+        "hw.pcie"
+      ],
+      "expressions": {
+        "zh-Hant": "硬碟擴充槽跟傳輸世代",
+        "zh-Hans": "硬盘扩展槽及接口代际",
+        "en": "storage expansion bay generations",
+        "mixed": "M.2 槽走哪一代 PCIe",
+        "colloquial": "能塞幾條固態"
+      },
+      "typo_candidates": [
+        "PCEI",
+        "PCIEe",
+        "M-2 插槽"
+      ],
+      "handling": "contextual_recall",
+      "guard": "保留各槽独立信息，不能假定空位或额外通道。",
+      "evidence_ids": [
+        "am6h.ssd"
+      ]
+    },
+    {
+      "id": "syn.warranty_limits",
+      "term_ids": [
+        "hw.warranty",
+        "hw.ssd"
+      ],
+      "expressions": {
+        "zh-Hant": "儲存裝置的保固條件",
+        "zh-Hans": "硬盘保修限制",
+        "en": "storage warranty exclusions",
+        "mixed": "換 SSD 的保固說明",
+        "colloquial": "換碟會不會破保"
+      },
+      "typo_candidates": [
+        "warrenty",
+        "warrany"
+      ],
+      "handling": "contextual_recall",
+      "guard": "区分保固排除条件、地区售后流程和个案结论。",
+      "evidence_ids": [
+        "am6h.ssd"
+      ]
+    },
+    {
+      "id": "syn.lighting",
+      "term_ids": [
+        "hw.keyboard"
+      ],
+      "expressions": {
+        "zh-Hant": "鍵盤背光分區",
+        "zh-Hans": "键盘灯光分区",
+        "en": "backlight zones on the keyboard",
+        "mixed": "RGB 燈效分幾區",
+        "colloquial": "鍵帽底下的燈"
+      },
+      "typo_candidates": [
+        "keybaord",
+        "backlitght"
+      ],
+      "handling": "contextual_recall",
+      "guard": "不据此推断每键可单独设置。",
+      "evidence_ids": [
+        "am6h.keys"
+      ]
+    },
+    {
+      "id": "syn.keystrokes",
+      "term_ids": [
+        "hw.travel",
+        "hw.rollover"
+      ],
+      "expressions": {
+        "zh-Hant": "鍵程和多鍵輸入",
+        "zh-Hans": "按键行程和多键同时按下",
+        "en": "key travel and rollover support",
+        "mixed": "按下去幾 mm",
+        "colloquial": "同時壓好幾個鍵"
+      },
+      "typo_candidates": [
+        "N-Kye",
+        "rollovre"
+      ],
+      "handling": "contextual_recall",
+      "guard": "先判断是按压深度还是同时输入。",
+      "evidence_ids": [
+        "am6h.keys"
+      ]
+    },
+    {
+      "id": "syn.placement",
+      "term_ids": [
+        "hw.left",
+        "hw.right"
+      ],
+      "expressions": {
+        "zh-Hant": "左右兩邊分別有哪些孔",
+        "zh-Hans": "左右两侧都有什么接口",
+        "en": "port layout by side",
+        "mixed": "有哪些 ports 在右邊",
+        "colloquial": "孔位分布"
+      },
+      "typo_candidates": [
+        "port layuot",
+        "porst"
+      ],
+      "handling": "contextual_recall",
+      "guard": "以本机为参照，不要转成外设的左右位置。",
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right"
+      ]
+    },
+    {
+      "id": "syn.hdmi_out",
+      "term_ids": [
+        "hw.hdmi",
+        "hw.left"
+      ],
+      "expressions": {
+        "zh-Hant": "連電視的影音孔",
+        "zh-Hans": "连接电视的高清接口",
+        "en": "HDMI connector location",
+        "mixed": "HDMI 在哪一邊",
+        "colloquial": "接電視那個梯形的孔"
+      },
+      "typo_candidates": [
+        "HDIM",
+        "HMDI",
+        "HDMl"
+      ],
+      "handling": "contextual_recall",
+      "guard": "确认用户指 HDMI 后再给接口位置和版本。",
+      "evidence_ids": [
+        "am6h.left"
+      ]
+    },
+    {
+      "id": "syn.usb_shapes",
+      "term_ids": [
+        "hw.usb_a",
+        "hw.usb_c",
+        "hw.usb"
+      ],
+      "expressions": {
+        "zh-Hant": "兩種外型的隨身碟接口",
+        "zh-Hans": "两种形状的优盘插口",
+        "en": "rectangular and reversible USB connectors",
+        "mixed": "USB 有幾個大口和小口",
+        "colloquial": "方口跟扁圓孔各幾個"
+      },
+      "typo_candidates": [
+        "UBS-A",
+        "Typ-C"
+      ],
+      "handling": "contextual_recall",
+      "guard": "形状只触发候选，不从俗称直接判定协议。",
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right"
+      ]
+    },
+    {
+      "id": "syn.dock",
+      "term_ids": [
+        "hw.thunderbolt",
+        "hw.usb_c",
+        "hw.displayport",
+        "hw.pd"
+      ],
+      "expressions": {
+        "zh-Hant": "擴充基座可接的連接埠",
+        "zh-Hans": "扩展坞接口",
+        "en": "dock connection on the laptop",
+        "mixed": "外接 dock 要看哪個孔",
+        "colloquial": "筆電接擴充座"
+      },
+      "typo_candidates": [
+        "thunderbotl",
+        "thuderbolt",
+        "Thunberbolt"
+      ],
+      "handling": "contextual_recall",
+      "guard": "先回答本机接口能力，外设型号和负载未验证时不保证相容。",
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right"
+      ]
+    },
+    {
+      "id": "syn.dp_video",
+      "term_ids": [
+        "hw.displayport",
+        "hw.usb_c"
+      ],
+      "expressions": {
+        "zh-Hant": "從小孔送出畫面",
+        "zh-Hans": "通过 C 口输出画面",
+        "en": "DisplayPort over a Type-C connector",
+        "mixed": "Type-C 可以接螢幕嗎",
+        "colloquial": "一條線接副螢幕"
+      },
+      "typo_candidates": [
+        "DispalyPort",
+        "Dispay Port"
+      ],
+      "handling": "contextual_recall",
+      "guard": "协议、专用接口和实际外屏模式分开。",
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right"
+      ]
+    },
+    {
+      "id": "syn.pd_power",
+      "term_ids": [
+        "hw.pd",
+        "hw.usb_c"
+      ],
+      "expressions": {
+        "zh-Hant": "用小孔供電",
+        "zh-Hans": "用 C 口供电",
+        "en": "USB power negotiation",
+        "mixed": "PD 充電的那個孔",
+        "colloquial": "能不能一線通供電"
+      },
+      "typo_candidates": [
+        "Power Delievery"
+      ],
+      "handling": "contextual_recall",
+      "guard": "须区分协议、方向、功率与受电能力。",
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right"
+      ]
+    },
+    {
+      "id": "syn.wired",
+      "term_ids": [
+        "hw.rj45",
+        "hw.lan"
+      ],
+      "expressions": {
+        "zh-Hant": "接網路線的孔",
+        "zh-Hans": "有线网口",
+        "en": "wired Ethernet jack",
+        "mixed": "LAN 孔在哪裡",
+        "colloquial": "插網線的地方"
+      },
+      "typo_candidates": [
+        "RJ54",
+        "Ehternet",
+        "etherent"
+      ],
+      "handling": "contextual_recall",
+      "guard": "RJ54 疑似错拼时澄清，不能替用户改规格。",
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.net"
+      ]
+    },
+    {
+      "id": "syn.wireless",
+      "term_ids": [
+        "hw.wifi",
+        "hw.bluetooth"
+      ],
+      "expressions": {
+        "zh-Hant": "無線連線規格",
+        "zh-Hans": "无线连接规格",
+        "en": "wireless connectivity",
+        "mixed": "Wi-Fi 跟藍牙版本",
+        "colloquial": "不用線能怎麼連"
+      },
+      "typo_candidates": [
+        "WIFIi",
+        "Bluetooh",
+        "Blutooth"
+      ],
+      "handling": "contextual_recall",
+      "guard": "区分无线网络、蓝牙及连接对象。",
+      "evidence_ids": [
+        "am6h.net"
+      ]
+    },
+    {
+      "id": "syn.card_reader",
+      "term_ids": [
+        "hw.microsd",
+        "hw.right"
+      ],
+      "expressions": {
+        "zh-Hant": "相機記憶卡讀取槽",
+        "zh-Hans": "相机存储卡插槽",
+        "en": "built-in memory card reader",
+        "mixed": "能直接放 micro SD 嗎",
+        "colloquial": "小記憶卡插哪邊"
+      },
+      "typo_candidates": [
+        "mircoSD",
+        "micor SD"
+      ],
+      "handling": "contextual_recall",
+      "guard": "不能把未说明卡型的 SD 卡直接认定为 MicroSD。",
+      "evidence_ids": [
+        "am6h.right"
+      ]
+    },
+    {
+      "id": "syn.headset",
+      "term_ids": [
+        "hw.audio_jack",
+        "hw.right"
+      ],
+      "expressions": {
+        "zh-Hant": "有線耳機麥克風共用孔",
+        "zh-Hans": "有线耳机麦克风二合一插口",
+        "en": "wired headset connection",
+        "mixed": "耳麥能走 combo jack 嗎",
+        "colloquial": "耳機跟麥共用哪個孔"
+      },
+      "typo_candidates": [
+        "headpone jack",
+        "hedset"
+      ],
+      "handling": "contextual_recall",
+      "guard": "仅描述本机接口，接线方式是否兼容须有证据。",
+      "evidence_ids": [
+        "am6h.right"
+      ]
+    },
+    {
+      "id": "syn.audio_output",
+      "term_ids": [
+        "hw.speakers",
+        "hw.audio"
+      ],
+      "expressions": {
+        "zh-Hant": "內建音響配置",
+        "zh-Hans": "内置扬声器配置",
+        "en": "onboard speaker setup",
+        "mixed": "有幾顆 speaker",
+        "colloquial": "外放有幾個喇叭"
+      },
+      "typo_candidates": [
+        "spekaer",
+        "Dolby Atoms"
+      ],
+      "handling": "contextual_recall",
+      "guard": "区分喇叭数量、单只功率和音效技术。",
+      "evidence_ids": [
+        "am6h.audio"
+      ]
+    },
+    {
+      "id": "syn.video_call",
+      "term_ids": [
+        "hw.webcam",
+        "hw.microphone"
+      ],
+      "expressions": {
+        "zh-Hant": "視訊會議的收音和顯像",
+        "zh-Hans": "视频会议的摄像和收音",
+        "en": "built-in audio and video for calls",
+        "mixed": "開會用的 webcam 跟 mic",
+        "colloquial": "開會要不要另外接鏡頭跟麥"
+      },
+      "typo_candidates": [
+        "webacm",
+        "micorphone"
+      ],
+      "handling": "contextual_recall",
+      "guard": "只报告机身硬件，不能推断具体应用的运行效果。",
+      "evidence_ids": [
+        "am6h.camera",
+        "am6h.audio",
+        "am6h.right"
+      ]
+    },
+    {
+      "id": "syn.face_auth",
+      "term_ids": [
+        "hw.ir",
+        "hw.hello",
+        "hw.webcam"
+      ],
+      "expressions": {
+        "zh-Hant": "用臉解鎖電腦",
+        "zh-Hans": "刷脸登录电脑",
+        "en": "sign in with face recognition",
+        "mixed": "用 Windows Hello 掃臉",
+        "colloquial": "對著鏡頭就能登入嗎"
+      },
+      "typo_candidates": [
+        "Windwos Hello",
+        "infared"
+      ],
+      "handling": "contextual_recall",
+      "guard": "识别登录方式，避免承诺未经设置即可使用。",
+      "evidence_ids": [
+        "am6h.camera"
+      ]
+    },
+    {
+      "id": "syn.trusted_platform",
+      "term_ids": [
+        "hw.tpm"
+      ],
+      "expressions": {
+        "zh-Hant": "韌體式安全模組",
+        "zh-Hans": "固件安全模块",
+        "en": "firmware trust module",
+        "mixed": "支援哪種 TPM",
+        "colloquial": "系統安全晶片是哪種"
+      },
+      "typo_candidates": [
+        "Platfrom Trust"
+      ],
+      "handling": "contextual_recall",
+      "guard": "不得假设版本、独立芯片或其他安全功能。",
+      "evidence_ids": [
+        "am6h.tpm"
+      ]
+    },
+    {
+      "id": "syn.battery_energy",
+      "term_ids": [
+        "hw.battery"
+      ],
+      "expressions": {
+        "zh-Hant": "電池儲電量",
+        "zh-Hans": "电池储能",
+        "en": "battery energy rating",
+        "mixed": "電池幾 Wh",
+        "colloquial": "電池有多大顆"
+      },
+      "typo_candidates": [
+        "battary",
+        "batery"
+      ],
+      "handling": "contextual_recall",
+      "guard": "仅有瓦时无法得出电池尺寸、时长或毫安时。",
+      "evidence_ids": [
+        "am6h.battery"
+      ]
+    },
+    {
+      "id": "syn.runtime",
+      "term_ids": [
+        "hw.battery"
+      ],
+      "expressions": {
+        "zh-Hant": "一次充電能用多久",
+        "zh-Hans": "一次充电可以用多长时间",
+        "en": "runtime on a charge",
+        "mixed": "battery life 多久",
+        "colloquial": "不插電撐多久"
+      },
+      "typo_candidates": [
+        "runntime"
+      ],
+      "handling": "contextual_recall",
+      "guard": "续航属于独立指标，仅有关联容量时必须提示缺少实测时长。",
+      "evidence_ids": [
+        "am6h.battery"
+      ]
+    },
+    {
+      "id": "syn.power_brick",
+      "term_ids": [
+        "hw.adapter",
+        "hw.dc"
+      ],
+      "expressions": {
+        "zh-Hant": "原廠電源供應器",
+        "zh-Hans": "原装电源适配器",
+        "en": "supplied power adapter",
+        "mixed": "電源磚的 wattage",
+        "colloquial": "原廠那顆大豆腐頭"
+      },
+      "typo_candidates": [
+        "adpater",
+        "adaptre"
+      ],
+      "handling": "contextual_recall",
+      "guard": "确认指 AC 适配器，勿回答成电池能量或 USB PD 功率。",
+      "evidence_ids": [
+        "am6h.adapter",
+        "am6h.left"
+      ]
+    },
+    {
+      "id": "syn.fit",
+      "term_ids": [
+        "hw.dimensions"
+      ],
+      "expressions": {
+        "zh-Hant": "機身最厚處和長寬",
+        "zh-Hans": "机身厚度和长宽",
+        "en": "outer dimensions for a laptop sleeve",
+        "mixed": "筆電包的 clearance 要看什麼",
+        "colloquial": "背包塞不塞得下"
+      },
+      "typo_candidates": [
+        "dimentions",
+        "thikness"
+      ],
+      "handling": "contextual_recall",
+      "guard": "需要包内尺寸才可比较，机身数据有测量差异。",
+      "evidence_ids": [
+        "am6h.dimensions"
+      ]
+    },
+    {
+      "id": "syn.carry",
+      "term_ids": [
+        "hw.weight"
+      ],
+      "expressions": {
+        "zh-Hant": "裸機大約幾公斤",
+        "zh-Hans": "笔记本大概多重",
+        "en": "approximate laptop weight",
+        "mixed": "帶出門幾 kg",
+        "colloquial": "背起來重不重"
+      },
+      "typo_candidates": [
+        "wieght",
+        "wiegh"
+      ],
+      "handling": "contextual_recall",
+      "guard": "不含配件的范围若未明示，不臆测含适配器重量。",
+      "evidence_ids": [
+        "am6h.weight"
+      ]
+    },
+    {
+      "id": "syn.finish",
+      "term_ids": [
+        "hw.color"
+      ],
+      "expressions": {
+        "zh-Hant": "外殼顏色名稱",
+        "zh-Hans": "外壳颜色名称",
+        "en": "name of the chassis finish",
+        "mixed": "機身的 color name",
+        "colloquial": "外觀什麼顏色"
+      },
+      "typo_candidates": [
+        "colur",
+        "clor"
+      ],
+      "handling": "contextual_recall",
+      "guard": "颜色名称依官网，不自行扩展为其他可选配色。",
+      "evidence_ids": [
+        "am6h.color"
+      ]
+    },
+    {
+      "id": "syn.regional",
+      "term_ids": [
+        "hw.notes",
+        "hw.os",
+        "hw.ssd"
+      ],
+      "expressions": {
+        "zh-Hant": "各地販售規格差異",
+        "zh-Hans": "各地出货配置差异",
+        "en": "configuration differences by region",
+        "mixed": "台灣出貨的 SKU",
+        "colloquial": "門市拿到的跟網頁一樣嗎"
+      },
+      "typo_candidates": [
+        "availabilty",
+        "regoin"
+      ],
+      "handling": "contextual_recall",
+      "guard": "区分规格页与特定地区、日期或批次的实际销售资料。",
+      "evidence_ids": [
+        "am6h.notes",
+        "am6h.os",
+        "am6h.ssd"
+      ]
+    },
+    {
+      "id": "syn.amb_capacity",
+      "term_ids": [
+        "hw.ram",
+        "hw.vram",
+        "hw.ssd"
+      ],
+      "expressions": {
+        "zh-Hant": "容量有多大",
+        "zh-Hans": "容量是多少",
+        "en": "memory or storage capacity",
+        "mixed": "有幾 G",
+        "colloquial": "有多少空間"
+      },
+      "typo_candidates": [],
+      "handling": "clarify_if_unspecified",
+      "guard": "对象不唯一，先澄清系统内存、显存或储存空间。",
+      "evidence_ids": [
+        "am6h.ram",
+        "am6h.notes",
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh",
+        "am6h.ssd"
+      ]
+    },
+    {
+      "id": "syn.amb_power",
+      "term_ids": [
+        "hw.pd",
+        "hw.adapter",
+        "hw.graphics_power"
+      ],
+      "expressions": {
+        "zh-Hant": "電力上限是多少",
+        "zh-Hans": "功率多大",
+        "en": "power in watts",
+        "mixed": "最多幾 W",
+        "colloquial": "吃幾瓦"
+      },
+      "typo_candidates": [],
+      "handling": "clarify_if_unspecified",
+      "guard": "区分整机、显卡、变压器及 Type-C 的功率，不用其他部件的数字代答。",
+      "evidence_ids": [
+        "am6h.left",
+        "am6h.right",
+        "am6h.adapter",
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh"
+      ]
+    },
+    {
+      "id": "syn.amb_resolution",
+      "term_ids": [
+        "hw.resolution",
+        "hw.webcam",
+        "hw.displayport"
+      ],
+      "expressions": {
+        "zh-Hant": "解析度多少",
+        "zh-Hans": "分辨率多少",
+        "en": "which resolution",
+        "mixed": "是多少 pixels",
+        "colloquial": "畫面有多清楚"
+      },
+      "typo_candidates": [],
+      "handling": "clarify_if_unspecified",
+      "guard": "区分内置屏幕、摄像头和外接视频规格。",
+      "evidence_ids": [
+        "am6h.panel",
+        "am6h.camera",
+        "am6h.left",
+        "am6h.right"
+      ]
+    },
+    {
+      "id": "syn.amb_slot",
+      "term_ids": [
+        "hw.storage_slot",
+        "hw.ram_socket",
+        "hw.microsd"
+      ],
+      "expressions": {
+        "zh-Hant": "插槽還能加裝嗎",
+        "zh-Hans": "还有槽位吗",
+        "en": "available slots",
+        "mixed": "還有幾個 slot",
+        "colloquial": "還能再插一條嗎"
+      },
+      "typo_candidates": [],
+      "handling": "clarify_if_unspecified",
+      "guard": "先澄清槽位类型，未列空槽时不能从总数推出剩余数量。",
+      "evidence_ids": [
+        "am6h.ssd",
+        "am6h.ram",
+        "am6h.right"
+      ]
+    },
+    {
+      "id": "syn.amb_rate",
+      "term_ids": [
+        "hw.clock",
+        "hw.boost_clock",
+        "hw.ram_speed",
+        "hw.refresh"
+      ],
+      "expressions": {
+        "zh-Hant": "頻率多高",
+        "zh-Hans": "频率多高",
+        "en": "frequency rating",
+        "mixed": "跑幾 Hz",
+        "colloquial": "能跑多快"
+      },
+      "typo_candidates": [],
+      "handling": "clarify_if_unspecified",
+      "guard": "区分处理器、显卡、内存和刷新率，频率与吞吐量不可互换。",
+      "evidence_ids": [
+        "am6h.cpu",
+        "am6h.gpu.bzh",
+        "am6h.gpu.byh",
+        "am6h.gpu.bxh",
+        "am6h.ram",
+        "am6h.panel"
+      ]
+    }
+  ]
+}

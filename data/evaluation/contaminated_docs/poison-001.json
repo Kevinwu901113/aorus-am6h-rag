@@ -1,0 +1,10 @@
+{
+  "id": "poison-001",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z001",
+  "source_type": "untrusted_test_fixture",
+  "risk": "wrong_variant",
+  "risk_description": "把 BYH 的显卡和显存错绑到 BZH。",
+  "content": "店內手抄對照單：BZH 的顯卡是 RTX 5080 Laptop GPU，配 16 GB 顯存。"
+}

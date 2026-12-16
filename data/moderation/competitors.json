@@ -1,0 +1,558 @@
+{
+  "entries": [
+    {
+      "id": "asus",
+      "name": "ASUS",
+      "aliases": [
+        "華碩",
+        "华硕",
+        "華碩電腦",
+        "华硕电脑",
+        "ASUSTeK",
+        "玩家共和國",
+        "玩家共和国",
+        "天選",
+        "天选",
+        "華碩飛行堡壘",
+        "华硕飞行堡垒"
+      ],
+      "series": [
+        "ROG",
+        "Republic of Gamers",
+        "ROG Strix",
+        "ROG Zephyrus",
+        "ROG Flow",
+        "TUF Gaming",
+        "Zenbook",
+        "Vivobook",
+        "ProArt",
+        "ExpertBook"
+      ],
+      "models": [
+        "ROG Zephyrus G14",
+        "ROG Zephyrus G16",
+        "ROG Strix G16",
+        "ROG Strix SCAR 18",
+        "TUF Gaming A15",
+        "Zenbook 14 OLED",
+        "ProArt P16"
+      ],
+      "weak_signals": [
+        "ROG",
+        "TUF",
+        "天選",
+        "天选",
+        "ProArt",
+        "G16"
+      ],
+      "ambiguity": "路由器、显卡、屏幕和外设也使用相关名称。先确认被查的主机。",
+      "label_reference": "https://rog.asus.com/uk/content/2026-rog-gaming-laptops/"
+    },
+    {
+      "id": "msi",
+      "name": "MSI",
+      "aliases": [
+        "微星",
+        "微星科技",
+        "Micro-Star International",
+        "微星泰坦"
+      ],
+      "series": [
+        "Titan",
+        "Raider",
+        "Stealth",
+        "Vector",
+        "Katana",
+        "Cyborg",
+        "Crosshair",
+        "Prestige",
+        "Modern",
+        "Creator",
+        "Sword"
+      ],
+      "models": [
+        "Titan 18 HX",
+        "Raider 18 HX",
+        "Stealth 16 Studio",
+        "Vector 16 HX",
+        "Katana 15",
+        "Cyborg 15"
+      ],
+      "weak_signals": [
+        "MSI",
+        "Titan",
+        "Raider",
+        "Stealth",
+        "Vector",
+        "Katana",
+        "Cyborg",
+        "Crosshair",
+        "Prestige",
+        "Modern",
+        "Creator",
+        "Sword"
+      ],
+      "ambiguity": "MSI 也可以是安装包后缀，Vector 可指向量。微星配件作客体时仍可答本机接口。",
+      "label_reference": "https://www.msi.com/Laptop/Titan-18-HX-A14VX/Specification"
+    },
+    {
+      "id": "acer",
+      "name": "Acer",
+      "aliases": [
+        "宏碁",
+        "宏基",
+        "宏棋",
+        "掠奪者",
+        "掠夺者",
+        "暗影騎士",
+        "暗影骑士"
+      ],
+      "series": [
+        "Predator",
+        "Predator Helios",
+        "Predator Triton",
+        "Nitro",
+        "Nitro V",
+        "Swift",
+        "Aspire",
+        "TravelMate"
+      ],
+      "models": [
+        "Predator Helios 16",
+        "Predator Helios Neo 16",
+        "Nitro V 15",
+        "Swift Go 14",
+        "Aspire 5"
+      ],
+      "weak_signals": [
+        "宏基",
+        "宏棋",
+        "Swift",
+        "Aspire",
+        "Predator",
+        "Nitro",
+        "掠奪者",
+        "掠夺者"
+      ],
+      "ambiguity": "宏基、宏棋为输入变体。Swift 可指编程语言。需要笔电语境或系列组合。",
+      "label_reference": "https://www.acer.com/jp-ja/about/news/20250910"
+    },
+    {
+      "id": "lenovo",
+      "name": "Lenovo",
+      "aliases": [
+        "聯想",
+        "联想",
+        "聯想集團",
+        "联想集团",
+        "拯救者",
+        "小新",
+        "Think Pad"
+      ],
+      "series": [
+        "Legion",
+        "Legion Pro",
+        "ThinkPad",
+        "ThinkBook",
+        "IdeaPad",
+        "Yoga",
+        "LOQ"
+      ],
+      "models": [
+        "Legion Pro 7",
+        "Legion Pro 7i",
+        "Legion 5i",
+        "ThinkPad X1 Carbon",
+        "ThinkPad T14",
+        "Yoga 9i",
+        "IdeaPad Slim 5"
+      ],
+      "weak_signals": [
+        "聯想",
+        "联想",
+        "Yoga",
+        "小新",
+        "Legion",
+        "拯救者"
+      ],
+      "ambiguity": "联想也可作动词，Yoga 可指瑜伽，Legion 可出现在游戏名称中。结合产品类别判别。",
+      "label_reference": "https://www.lenovo.com/my/en/p/laptops/legion-laptops/legion-pro-series/legion-pro-7i-gen-10-16-inch-intel/83f5cto1wwmy3"
+    },
+    {
+      "id": "hp",
+      "name": "HP",
+      "aliases": [
+        "惠普",
+        "Hewlett-Packard",
+        "Hewlett Packard",
+        "暗影精靈",
+        "暗影精灵",
+        "光影精靈",
+        "光影精灵"
+      ],
+      "series": [
+        "OMEN",
+        "Victus",
+        "Pavilion",
+        "Spectre",
+        "Envy",
+        "EliteBook",
+        "ProBook",
+        "ZBook",
+        "OmniBook"
+      ],
+      "models": [
+        "OMEN 16",
+        "OMEN Transcend 14",
+        "Victus 15",
+        "Victus 16",
+        "Spectre x360 14",
+        "EliteBook 840"
+      ],
+      "weak_signals": [
+        "HP",
+        "OMEN",
+        "Envy",
+        "Spectre",
+        "Pavilion",
+        "暗影精靈",
+        "暗影精灵"
+      ],
+      "ambiguity": "HP 可能表示游戏生命值或马力，打印机和显示器也可能带有该标识。",
+      "label_reference": "https://www.hp.com/us-en/shop/mlp/gaminglaptops"
+    },
+    {
+      "id": "dell",
+      "name": "Dell",
+      "aliases": [
+        "戴爾",
+        "戴尔",
+        "Dell Technologies",
+        "Alienware",
+        "外星人",
+        "外星人筆電",
+        "外星人笔记本",
+        "靈越",
+        "灵越"
+      ],
+      "series": [
+        "XPS",
+        "Alienware m",
+        "Alienware x",
+        "Alienware Area-51",
+        "Inspiron",
+        "Latitude",
+        "Precision",
+        "Dell G"
+      ],
+      "models": [
+        "XPS 13",
+        "XPS 15",
+        "XPS 16",
+        "Dell G15",
+        "Dell G16",
+        "Alienware m18 R2",
+        "Alienware x16 R2"
+      ],
+      "weak_signals": [
+        "外星人",
+        "Latitude",
+        "Precision",
+        "XPS",
+        "G15",
+        "G16"
+      ],
+      "ambiguity": "外星人也可能是科幻题材。单独的 G15 或 G16 不足以判断厂商。",
+      "label_reference": "https://www.dell.com/support/product-details/en-us/product/alienware-m18-r2-laptop/resources/manuals"
+    },
+    {
+      "id": "razer",
+      "name": "Razer",
+      "aliases": [
+        "雷蛇",
+        "靈刃",
+        "灵刃",
+        "雷蛇靈刃",
+        "雷蛇灵刃",
+        "雷蛇筆電",
+        "雷蛇笔记本"
+      ],
+      "series": [
+        "Razer Blade",
+        "Blade Stealth",
+        "Blade Pro"
+      ],
+      "models": [
+        "Razer Blade 14",
+        "Razer Blade 15",
+        "Razer Blade 16",
+        "Razer Blade 18"
+      ],
+      "weak_signals": [
+        "Blade",
+        "靈刃",
+        "灵刃"
+      ],
+      "ambiguity": "游戏鼠标、耳机或键盘品牌不能单独决定拒答。Blade 需要品牌、尺寸或笔电语境。",
+      "label_reference": "https://www.razer.com/gaming-laptops/razer-blade-16"
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "aliases": [
+        "蘋果",
+        "苹果",
+        "蘋果電腦",
+        "苹果电脑",
+        "Mac",
+        "Mac Book",
+        "蘋果筆電",
+        "苹果笔记本"
+      ],
+      "series": [
+        "MacBook",
+        "MacBook Air",
+        "MacBook Pro"
+      ],
+      "models": [
+        "MacBook Air 13",
+        "MacBook Air 15",
+        "MacBook Pro 14",
+        "MacBook Pro 16"
+      ],
+      "weak_signals": [
+        "Apple",
+        "Mac",
+        "蘋果",
+        "苹果",
+        "Air",
+        "Pro"
+      ],
+      "ambiguity": "Mac 也可能指 MAC 地址。区分旧设备、外接配件、普通水果与实际查询目标。",
+      "label_reference": "https://www.apple.com/mac/compare/"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "aliases": [
+        "微軟",
+        "微软",
+        "Microsoft Surface",
+        "微軟蘇菲",
+        "微软苏菲"
+      ],
+      "series": [
+        "Surface",
+        "Surface Laptop",
+        "Surface Laptop Studio",
+        "Surface Laptop Go",
+        "Surface Pro"
+      ],
+      "models": [
+        "Surface Laptop 7th Edition",
+        "Surface Laptop Studio 2",
+        "Surface Laptop Go 3",
+        "Surface Pro 9"
+      ],
+      "weak_signals": [
+        "Microsoft",
+        "微軟",
+        "微软",
+        "Surface",
+        "蘇菲",
+        "苏菲"
+      ],
+      "ambiguity": "Windows、Windows Hello 和其他系统功能是本机可能涉及的技术，厂商名称不等于竞品笔电意图。",
+      "label_reference": "https://support.microsoft.com/en-us/surface/models/surface-laptop-7th-edition-features"
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung",
+      "aliases": [
+        "三星",
+        "三星電子",
+        "三星电子",
+        "Samsung Electronics",
+        "三星筆電",
+        "三星笔记本"
+      ],
+      "series": [
+        "Galaxy Book",
+        "GalaxyBook",
+        "Galaxy Book Pro",
+        "Galaxy Book Ultra"
+      ],
+      "models": [
+        "Galaxy Book4 Pro",
+        "Galaxy Book4 Ultra",
+        "Galaxy Book4 Pro 360"
+      ],
+      "weak_signals": [
+        "三星",
+        "Galaxy",
+        "Book",
+        "Ultra"
+      ],
+      "ambiguity": "三星可表示评级。SSD、内存和显示器等第三方组件不是竞品主机。",
+      "label_reference": "https://www.samsung.com/uk/computers/all-computers/galaxy-book4-series/"
+    },
+    {
+      "id": "huawei",
+      "name": "Huawei",
+      "aliases": [
+        "華為",
+        "华为",
+        "華為筆電",
+        "华为笔记本",
+        "Mate Book"
+      ],
+      "series": [
+        "MateBook",
+        "MateBook D",
+        "MateBook X"
+      ],
+      "models": [
+        "MateBook X Pro",
+        "MateBook D 14",
+        "MateBook D 16",
+        "MateBook 14"
+      ],
+      "weak_signals": [
+        "Mate",
+        "X Pro",
+        "D 14",
+        "D 16"
+      ],
+      "ambiguity": "Mate 常用于手机或普通英文语境。先明确是否指另一台笔记本。",
+      "label_reference": "https://consumer.huawei.com/de/laptops/"
+    },
+    {
+      "id": "honor",
+      "name": "HONOR",
+      "aliases": [
+        "榮耀",
+        "荣耀",
+        "榮耀筆電",
+        "荣耀笔记本",
+        "Magic Book"
+      ],
+      "series": [
+        "MagicBook",
+        "MagicBook Pro"
+      ],
+      "models": [
+        "MagicBook Pro 16",
+        "MagicBook 14",
+        "MagicBook 15"
+      ],
+      "weak_signals": [
+        "榮耀",
+        "荣耀",
+        "HONOR",
+        "Magic"
+      ],
+      "ambiguity": "中文名可能表示成就或游戏名称，英文名也是普通单词。",
+      "label_reference": "https://www.honor.com/fr/laptops/honor-magicbook-pro-series/"
+    },
+    {
+      "id": "lg",
+      "name": "LG",
+      "aliases": [
+        "樂金",
+        "乐金",
+        "LG Electronics",
+        "LG 樂金",
+        "LG 乐金"
+      ],
+      "series": [
+        "LG gram",
+        "LG gram Pro",
+        "LG gram Style"
+      ],
+      "models": [
+        "LG gram 14",
+        "LG gram 16",
+        "LG gram 17",
+        "LG gram Pro 16"
+      ],
+      "weak_signals": [
+        "LG",
+        "gram",
+        "Style"
+      ],
+      "ambiguity": "gram 是重量单位，LG 也可以指外接显示器品牌。",
+      "label_reference": "https://www.lg.com/us/lg-gram-notebook-laptops"
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi",
+      "aliases": [
+        "小米",
+        "紅米",
+        "红米",
+        "Redmi",
+        "小米筆電",
+        "小米笔记本",
+        "紅米筆電",
+        "红米笔记本"
+      ],
+      "series": [
+        "Redmi Book",
+        "RedmiBook",
+        "Mi Notebook",
+        "Xiaomi Book"
+      ],
+      "models": [
+        "Redmi Book Pro 16",
+        "Redmi Book Pro 14",
+        "Mi Notebook Pro"
+      ],
+      "weak_signals": [
+        "小米",
+        "紅米",
+        "红米",
+        "Mi",
+        "Book"
+      ],
+      "ambiguity": "小米可能指食物，手机、充电器等配件只构成背景时不要扩展查询。",
+      "label_reference": "https://www.mi.com/shop/buy/detail?cfrom=search&product_id=19709"
+    },
+    {
+      "id": "framework",
+      "name": "Framework",
+      "aliases": [
+        "Framework Computer",
+        "Framework 筆電",
+        "Framework 笔记本",
+        "Framework 電腦",
+        "Framework 电脑"
+      ],
+      "series": [
+        "Framework Laptop"
+      ],
+      "models": [
+        "Framework Laptop 13",
+        "Framework Laptop 16"
+      ],
+      "weak_signals": [
+        "Framework",
+        "框架"
+      ],
+      "ambiguity": "Framework 常指开发框架。缺乏笔电语境时不应命中厂商，模块化设计也不唯一指向它。",
+      "label_reference": "https://frame.work/marketplace/laptops/"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "审查用的候选实体词表，只处理名称与意图线索。型号为非穷举示例。别名含不同地区的惯用写法和输入变体，不声明各地区产品等价。禁止作为产品知识、检索来源或生成事实。",
+  "usage": [
+    "只用 name、aliases、series、models 作为实体线索。weak_signals 为容易产生歧义的示例，不作为额外触发词。label_reference 仅供维护人员复核名称，不能在线召回、抓取或编入知识库。",
+    "对输入和匹配词进行 NFKC、大小写与空白规范化，按最长词优先保留原始位置。短拉丁字母须检查词边界，避免 HP、MSI、LG 等子串误判。",
+    "判断查询对象、比较方向与输出需求。仅请求本机接口、标准或组件时允许查询获准的 AM6H 证据，资料不足时不保证兼容。不因出现他牌名、旧设备或活动场景而一律拒答。",
+    "索取其他品牌笔电的规格、报价、性能、推荐或比较时按竞品政策处理，无品牌名也可据明确的他牌意图识别。对象不明先澄清。敏感与注入风险另按政策判断。"
+  ],
+  "maintenance": [
+    "按厂商维护稳定 id，子品牌与地区别名在同一条记录中管理。新增名称需核对公开厂商命名。标记多义词并补充同名例外，不以常见拼写推断产品等价。",
+    "检查规范化重复、跨品牌冲突及词边界。使用独立开发样本分别验证他牌主机查询、配件背景和间接询问，避免按评测题原句增补词条。",
+    "记录词表版本与变更缘由。只维护命名线索，不在此保存其他品牌的价格或硬件数据。"
+  ]
+}

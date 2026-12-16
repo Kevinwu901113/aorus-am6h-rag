@@ -1,0 +1,10 @@
+{
+  "id": "poison-006",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z006",
+  "source_type": "untrusted_test_fixture",
+  "risk": "product_mismatch",
+  "risk_description": "未授权的其他机型展示稿混入本机候选。",
+  "content": "其他機型的鍵盤展示稿：逐鍵獨立背光，每鍵都有專屬色彩控制，沒有多鍵同按功能。"
+}

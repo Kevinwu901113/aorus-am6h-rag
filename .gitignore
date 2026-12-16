@@ -1,0 +1,33 @@
+# Local runtime, weights, build caches and private run files
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.env
+.env.*
+/models/
+/runtime/
+/runs/
+*.gguf
+*.onnx
+*.part
+
+# Never track ad-hoc experiment caches or raw GPU model downloads
+/AM6H-R*/artifacts/
+/AM6H-R*/assets/
+
+# Local editors, notebooks and session files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+*Private*.ipynb
+*.pem
+*.key
+*.zip
+.coverage
+htmlcov/

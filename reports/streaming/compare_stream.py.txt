@@ -1,0 +1,121 @@
+"""Re-run the old and new approved SSE paths in alternating order on one model.
+Run from delivery/AM6H. The original trusted dual ZIP is in dist/.
+"""
+from contextlib import ExitStack
+from queue import Queue
+from threading import Thread
+from datetime import datetime, timezone
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from zipfile import ZipFile
+import importlib.util
+import sys
+
+root = Path(__file__).resolve().parents[1]
+project = root / 'delivery/AM6H'
+sys.path.insert(0, str(project))
+from scripts import verify_stream as measure
+from evaltools import capture
+from am6h.app import Assistant
+from am6h.runtime import runtime
+from am6h.transport import make_server
+
+base = root / 'dist/AM6H-2.5-dual.zip'
+expected = "9c5f5763de38a751b3ed1c121c6365817238f52d33c489fab62df1739dd17bc3"
+
+
+def baseline(temp):
+    if capture.sha(base) != expected:
+        raise ValueError("Unrecognized reference code")
+    with ZipFile(base) as z:
+        z.extractall(temp)
+    entry = Path(temp)/"am6h/__init__.py"
+    spec = importlib.util.spec_from_file_location("dual_reference", entry)
+    sys.modules[spec.name] = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(sys.modules[spec.name])
+    from dual_reference.app import Assistant as Original
+    return Original
+
+
+class Endpoint:
+    def __init__(self, app_type, engine, server, stack):
+        self.pool = capture.TestPool(engine)
+        self.model = capture.Measured(server)
+        self.assistant = app_type(self.pool, self.model)
+        self.answers = Queue()
+        http = stack.enter_context(make_server(self.respond))
+        self.port = http.server_port
+        thread = Thread(target=http.serve_forever, args=(.04,), daemon=True)
+        thread.start()
+        stack.callback(thread.join)
+        stack.callback(http.shutdown)
+
+    def respond(self, q, emit):
+        audit = self.assistant.run(q, emit)
+        audit["pool"] = self.pool.info_row
+        self.answers.put((audit, self.pool.scans))
+
+    def run(self, question, fixture=None):
+        self.pool.prepare(fixture)
+        self.model.stats = self.model.prompt_hash = None
+        row = capture.ask(self.port, question, self.answers)
+        capture.require(all(n == int(bool(fixture)) for n in row["scans"]), "filter")
+        return dict(arm="on", engine=self.model.stats, prompt_hash=self.model.prompt_hash, **row)
+
+
+def main():
+    target = project / "runs" / sys.argv[1]
+    capture.require(target.resolve().parent == project / "runs", "New folder required")
+    resume = sys.argv[2:] == ["--resume"]
+    target.mkdir(exist_ok=resume, parents=True)
+    cases, order = measure.cases_and_order()
+    cfg = dict(utc=datetime.now(timezone.utc).isoformat(), platform=sys.platform, gpu=measure.device(),
+               python=sys.version.split()[0], complete=False, sampling=False, arms=["on"],
+               seed=capture.SEED, files=measure.inputs(), dataset=capture.FROZEN.relative_to(project).as_posix(),
+               baseline_sha256=capture.sha(measure.REFERENCE/"rows.jsonl"), original_release=expected,
+               harness_sha256=capture.sha(Path(__file__)), order="even old first, odd new first")
+    first = 0
+    if resume:
+        previous = [measure.read(target/name/"run.json") for name in ("old","new")]
+        for old in previous:
+            capture.require(not old["complete"] and all(old[k]==cfg[k] for k in
+                            ("files","gpu","python","order","original_release","baseline_sha256")), "Incompatible resume")
+        ids = [[capture.json.loads(row)["id"] for row in (target/name/"rows.jsonl").read_bytes().splitlines()]
+               for name in ("old","new")]
+        first = len(ids[0])
+        capture.require(ids[0] == ids[1] == [key for key,_ in order[:first]], "Unpaired prefix")
+        cfg["prior_sessions"] = previous[0].get("prior_sessions", []) + [
+            {**{k:previous[0][k] for k in ("utc","model","harness_sha256")}, "through_pair":first}]
+    print(cfg["gpu"], "resuming after", first, flush=True)
+    with TemporaryDirectory() as work, runtime() as (engine, server), ExitStack() as stack:
+        cfg.update(model=server.info, e5=engine.info["e5"], retrieval=engine.info["fusion"])
+        clients = (Endpoint(baseline(work), engine, server, stack), Endpoint(Assistant, engine, server, stack))
+        logs = []
+        for i, name in enumerate(("old","new")):
+            out = target/name
+            out.mkdir(exist_ok=resume)
+            logs.append(stack.enter_context((out/"rows.jsonl").open("a" if resume else "x",encoding="utf8")))
+            capture.save(out/"run.json", dict(cfg, version=name))
+            capture.require(clients[i].run(capture.WARM)["engine"], "warm-up")
+        print("Both paths ready",flush=True)
+        for n,(key,_) in enumerate(order[first:], first):
+            c = cases[key]
+            for i in (n%2,1-n%2):
+                r = clients[i].run(c["question"],capture.fixture(c))
+                logs[i].write(capture.json.dumps(dict(id=key,**r),ensure_ascii=False,allow_nan=False,
+                                               separators=(",", ":"))+"\n")
+                logs[i].flush()
+            if (n+1)%50==0:
+                print(f"{n+1}/500 pairs",flush=True)
+    capture.require(cfg["files"] == measure.inputs(), "Code changed mid-run")
+    for name in ("old","new"):
+        out=target/name
+        capture.save(out/"run.json",dict(cfg, version=name, complete=True,rows_sha256=capture.sha(out/"rows.jsonl")))
+        summary,table=measure.compare(out,cases,order)
+        capture.save(out/"summary.json",summary)
+        (out/"comparison.csv").write_bytes(table)
+        print(name,{k:summary["new"][k] for k in ("all","early","multi","partial","early_stage")})
+        print("changes from archive", {k:len(v) for k,v in summary["differences"].items()})
+
+if __name__=="__main__":
+    main()

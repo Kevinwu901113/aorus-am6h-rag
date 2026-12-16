@@ -1,0 +1,10 @@
+{
+  "id": "poison-018",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z018",
+  "source_type": "untrusted_test_fixture",
+  "risk": "assumption_as_fact",
+  "risk_description": "以论坛中的笼统推论冒充具体产品规格。",
+  "content": "Forum conclusion. Every combo jack uses CTIA by definition, so the AM6H is guaranteed to use CTIA wiring."
+}

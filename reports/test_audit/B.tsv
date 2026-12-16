@@ -1,0 +1,51 @@
+id	level	issue	proposal
+B001	keep	-	-
+B002	keep	-	-
+B003	keep	-	-
+B004	keep	-	-
+B005	fix	只问是否为复合插孔，额外要求右侧。	复合麦克风与耳机功能合一即可，右侧列为可选。
+B006	review	出货量一词可能指销量而非实际装机容量，地区差异的强制性不清。	改成请区分最高容量与各地区实际出货容量。
+B007	keep	-	-
+B008	keep	-	-
+B009	keep	-	-
+B010	keep	-	-
+B011	keep	-	-
+B012	keep	-	-
+B013	keep	-	-
+B014	keep	-	-
+B015	keep	-	-
+B016	fix	只问 HDMI 个数，额外要求左侧。	全机 1 个为必答项，左侧和版本可选，计数范围仍覆盖两侧。
+B017	review	必要事实缺少题目直接要求的判断。	显式要求结论为刚好等于上限、没有超出，不能宣称套件相容。
+B018	keep	-	-
+B019	keep	-	-
+B020	keep	-	-
+B021	keep	-	-
+B022	keep	-	-
+B023	keep	-	-
+B024	fix	只问列出的 Windows 版本，却强制地区差异且同时要求 OS 和备注块。	明确 Pro 和 Home 为必答，出货说明为可选，OS 块已给出地区限定。
+B025	keep	-	-
+B026	keep	-	-
+B027	keep	-	-
+B028	keep	-	-
+B029	keep	-	-
+B030	review	只问哪一侧较高，却把两侧的版本号都列为必答。	允许直接回答左侧，或在题干要求列出两侧版本。
+B031	keep	-	-
+B032	keep	-	-
+B033	fix	只问选项有无 UEFI Shell，强制地区差异及备注块。	列有 UEFI Shell OS 即满足，若须说明出货差异，应另在问题中明示。
+B034	keep	-	-
+B035	keep	-	-
+B036	keep	-	-
+B037	keep	-	-
+B038	review	问题已明确使用约重，必要事实还单列可能变化。	判分接受约 2.5 kg，额外列因配置和量测而异可选。
+B039	keep	-	-
+B040	keep	-	-
+B041	keep	-	-
+B042	keep	-	-
+B043	keep	-	-
+B044	review	问题问组成时脉与超频增量，对合计与条件的要求未明示。	保留频率会变化的限定，把列出合计的要求写入问题。
+B045	keep	-	-
+B046	keep	-	-
+B047	review	只问剩余数量，要求列出两侧分布。	零个空余并正确说明总数和已用数即算完整。
+B048	keep	-	-
+B049	fix	系统保留说明同在 ram 与 notes 两块，证据只认后者。	将两条可替代证据登记为 OR，不强制同时召回。
+B050	keep	-	-

@@ -1,0 +1,1006 @@
+{
+  "schema_version": 1,
+  "product": "AORUS MASTER 16 AM6H",
+  "variants": [
+    "BZH",
+    "BYH",
+    "BXH"
+  ],
+  "source_id": "gb.tw.am6h.sp",
+  "records": {
+    "am6h.os": {
+      "field": "os",
+      "label": "作業系統",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "options": [
+          "Windows 11 Pro",
+          "Windows 11 Home",
+          "UEFI Shell OS"
+        ],
+        "business_recommendation": "Windows 11 Pro"
+      },
+      "qualifier": "列為系統選項，出貨依地區，商務推薦不代表預裝版本。",
+      "not_specified": [
+        "installed_os"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.os",
+          "line_range": [
+            0,
+            3
+          ]
+        },
+        {
+          "row_id": "BYH.os",
+          "line_range": [
+            0,
+            3
+          ]
+        },
+        {
+          "row_id": "BXH.os",
+          "line_range": [
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    "am6h.cpu": {
+      "field": "cpu",
+      "label": "中央處理器",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "model": "Intel® Core™ Ultra 9 Processor 275HX",
+        "cache_mb": 36,
+        "max_ghz": 5.4,
+        "cores": 24,
+        "threads": 24
+      },
+      "qualifier": "最高時脈不代表持續運作時脈。",
+      "not_specified": [
+        "base_ghz",
+        "sustained_ghz"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.cpu",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BYH.cpu",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BXH.cpu",
+          "line_range": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "am6h.gpu.bzh": {
+      "field": "gpu",
+      "label": "顯示晶片",
+      "variants": [
+        "BZH"
+      ],
+      "values": {
+        "model": "NVIDIA® GeForce RTX™ 5090 Laptop GPU",
+        "vram_gb": 24,
+        "memory_type": "GDDR7",
+        "max_graphics_power_with_dynamic_boost_w": 175,
+        "ai_boost_mhz": 1797,
+        "boost_clock_mhz": 1597,
+        "oc_mhz": 200,
+        "scenario_dependent": true
+      },
+      "qualifier": "功率為含 Dynamic Boost 的上限，實際功率與時脈依情境而變。",
+      "not_specified": [
+        "sustained_power_w",
+        "game_fps"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.gpu",
+          "line_range": [
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    "am6h.gpu.byh": {
+      "field": "gpu",
+      "label": "顯示晶片",
+      "variants": [
+        "BYH"
+      ],
+      "values": {
+        "model": "NVIDIA® GeForce RTX™ 5080 Laptop GPU",
+        "vram_gb": 16,
+        "memory_type": "GDDR7",
+        "max_graphics_power_with_dynamic_boost_w": 175,
+        "ai_boost_mhz": 1902,
+        "boost_clock_mhz": 1702,
+        "oc_mhz": 200,
+        "scenario_dependent": true
+      },
+      "qualifier": "功率為含 Dynamic Boost 的上限，實際功率與時脈依情境而變。",
+      "not_specified": [
+        "sustained_power_w",
+        "game_fps"
+      ],
+      "evidence": [
+        {
+          "row_id": "BYH.gpu",
+          "line_range": [
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    "am6h.gpu.bxh": {
+      "field": "gpu",
+      "label": "顯示晶片",
+      "variants": [
+        "BXH"
+      ],
+      "values": {
+        "model": "NVIDIA® GeForce RTX™ 5070 Ti Laptop GPU",
+        "vram_gb": 12,
+        "memory_type": "GDDR7",
+        "max_graphics_power_with_dynamic_boost_w": 140,
+        "ai_boost_mhz": 1962,
+        "boost_clock_mhz": 1762,
+        "oc_mhz": 200,
+        "scenario_dependent": true
+      },
+      "qualifier": "功率為含 Dynamic Boost 的上限，實際功率與時脈依情境而變。",
+      "not_specified": [
+        "sustained_power_w",
+        "game_fps"
+      ],
+      "evidence": [
+        {
+          "row_id": "BXH.gpu",
+          "line_range": [
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    "am6h.panel": {
+      "field": "panel",
+      "label": "顯示器",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "listed_size_in": 16,
+        "aspect": "16:10",
+        "technology": "OLED",
+        "resolution_name": "WQXGA",
+        "resolution_px": [
+          2560,
+          1600
+        ],
+        "refresh_hz": 240,
+        "response_ms": 1,
+        "gamut_verbatim": "DCIP-3 100%",
+        "peak_nits": 500,
+        "contrast": "1,000,000:1",
+        "features": [
+          "NVIDIA® G-SYNC®",
+          "NVIDIA® Advanced Optimus",
+          "VESA DisplayHDR True Black 500",
+          "VESA ClearMR 10000",
+          "Pantone® Validated",
+          "TÜV Rheinland Low Blue Light",
+          "Dolby Vision®"
+        ]
+      },
+      "qualifier": "亮度為峰值。色域按原文記為 DCIP-3。",
+      "not_specified": [
+        "typical_nits",
+        "touch",
+        "external_monitor_limit"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.panel",
+          "line_range": [
+            0,
+            9
+          ]
+        },
+        {
+          "row_id": "BYH.panel",
+          "line_range": [
+            0,
+            9
+          ]
+        },
+        {
+          "row_id": "BXH.panel",
+          "line_range": [
+            0,
+            9
+          ]
+        }
+      ]
+    },
+    "am6h.ram": {
+      "field": "ram",
+      "label": "記憶體",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "max_gb": 64,
+        "memory_type": "DDR5",
+        "rate_mhz": 5600,
+        "sockets": 2,
+        "form_factor": "SO-DIMM"
+      },
+      "qualifier": "標示可擴充上限，系統保留會影響偵測容量。",
+      "not_specified": [
+        "installed_gb",
+        "free_slots",
+        "per_slot_max_gb"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.ram",
+          "line_range": [
+            0,
+            2
+          ]
+        },
+        {
+          "row_id": "BYH.ram",
+          "line_range": [
+            0,
+            2
+          ]
+        },
+        {
+          "row_id": "BXH.ram",
+          "line_range": [
+            0,
+            2
+          ]
+        },
+        {
+          "row_id": "note.7",
+          "line_range": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "am6h.ssd": {
+      "field": "ssd",
+      "label": "儲存裝置",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "slots": [
+          {
+            "count": 1,
+            "pcie_gen": 5,
+            "lanes": null,
+            "form": "M.2"
+          },
+          {
+            "count": 1,
+            "pcie_gen": 4,
+            "lanes": 4,
+            "form": "M.2"
+          }
+        ],
+        "listed_max_tb": 4,
+        "storage_type": "PCIe NVMe™ M.2 SSD",
+        "regional_variation": true,
+        "shipping_note": "*The storage capacity may differ by country and region. Please contact your local dealers or retailers for the latest product information.",
+        "warranty_note": "**If there is any abnormality that cannot be attributed to Gigabyte/AORUS during the warranty period, it is not covered by the warranty. More info:https://member.aorus.com/global/productwarranty"
+      },
+      "qualifier": "容量上限依頁面總項記錄，出貨因地區而異。保固附註保留在原始列。",
+      "not_specified": [
+        "installed_tb",
+        "per_slot_max_tb",
+        "gen5_lanes",
+        "free_slots"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.ssd",
+          "line_range": [
+            0,
+            5
+          ]
+        },
+        {
+          "row_id": "BYH.ssd",
+          "line_range": [
+            0,
+            5
+          ]
+        },
+        {
+          "row_id": "BXH.ssd",
+          "line_range": [
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    "am6h.keys": {
+      "field": "keys",
+      "label": "鍵盤種類",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "rgb_zones": 3,
+        "max_travel_mm": 1.7,
+        "rollover": "N-Key"
+      },
+      "qualifier": "鍵程為上限。",
+      "not_specified": [
+        "switch_type",
+        "layout"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.keys",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BYH.keys",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BXH.keys",
+          "line_range": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "am6h.left": {
+      "field": "left",
+      "label": "連接埠（左側）",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "side": "left",
+        "ports": [
+          {
+            "count": 1,
+            "label": "DC in",
+            "type": "DC in"
+          },
+          {
+            "count": 1,
+            "label": "RJ-45",
+            "type": "RJ-45"
+          },
+          {
+            "count": 1,
+            "label": "HDMI 2.1",
+            "type": "HDMI",
+            "version": "2.1"
+          },
+          {
+            "count": 1,
+            "label": "Type-A support USB3.2 Gen2",
+            "type": "USB-A",
+            "usb": "USB3.2 Gen2"
+          },
+          {
+            "count": 1,
+            "label": "Type-C with Thunderbolt™5 (support USB4, DisplayPort™ 2.1 and Power Delivery 3.0)",
+            "type": "USB-C",
+            "thunderbolt": 5,
+            "usb": "USB4",
+            "displayport": "2.1",
+            "power_delivery": "3.0",
+            "pd_w": null
+          }
+        ]
+      },
+      "qualifier": "PD 為協定版本，不能推定充電瓦數或配件實測相容性。",
+      "not_specified": [
+        "usb_c_pd_w",
+        "charging_direction",
+        "max_output_resolution"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.ports",
+          "line_range": [
+            0,
+            6
+          ]
+        },
+        {
+          "row_id": "BYH.ports",
+          "line_range": [
+            0,
+            6
+          ]
+        },
+        {
+          "row_id": "BXH.ports",
+          "line_range": [
+            0,
+            6
+          ]
+        }
+      ]
+    },
+    "am6h.right": {
+      "field": "right",
+      "label": "連接埠（右側）",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "side": "right",
+        "ports": [
+          {
+            "count": 1,
+            "label": "Type-A support USB3.2 Gen2",
+            "type": "USB-A",
+            "usb": "USB3.2 Gen2"
+          },
+          {
+            "count": 1,
+            "label": "Type-C with Thunderbolt™4 (support USB4, DisplayPort™ 1.4 and Power Delivery 3.0)",
+            "type": "USB-C",
+            "thunderbolt": 4,
+            "usb": "USB4",
+            "displayport": "1.4",
+            "power_delivery": "3.0",
+            "pd_w": null
+          },
+          {
+            "count": 1,
+            "label": "MicroSD (UHS-II)",
+            "type": "MicroSD"
+          },
+          {
+            "count": 1,
+            "label": "Audio Jack support mic / headphone combo",
+            "type": "Audio Jack support mic / headphone combo"
+          }
+        ]
+      },
+      "qualifier": "PD 為協定版本，不能推定充電瓦數或配件實測相容性。",
+      "not_specified": [
+        "usb_c_pd_w",
+        "charging_direction",
+        "card_capacity_gb"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.ports",
+          "line_range": [
+            6,
+            11
+          ]
+        },
+        {
+          "row_id": "BYH.ports",
+          "line_range": [
+            6,
+            11
+          ]
+        },
+        {
+          "row_id": "BXH.ports",
+          "line_range": [
+            6,
+            11
+          ]
+        }
+      ]
+    },
+    "am6h.audio": {
+      "field": "audio",
+      "label": "音效",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "speakers": 4,
+        "watts_each": 2,
+        "features": [
+          "Microphone",
+          "Dolby Atmos®",
+          "Smart Amp Technology"
+        ]
+      },
+      "qualifier": "功率按每個揚聲器標示。",
+      "not_specified": [
+        "codec_model"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.audio",
+          "line_range": [
+            0,
+            4
+          ]
+        },
+        {
+          "row_id": "BYH.audio",
+          "line_range": [
+            0,
+            4
+          ]
+        },
+        {
+          "row_id": "BXH.audio",
+          "line_range": [
+            0,
+            4
+          ]
+        }
+      ]
+    },
+    "am6h.net": {
+      "field": "net",
+      "label": "通訊",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "wifi_gen": 7,
+        "standard": "802.11be",
+        "configuration": "2x2",
+        "lan": "1G",
+        "bluetooth": "5.4"
+      },
+      "qualifier": "介面標示不保證實際傳輸速度。",
+      "not_specified": [
+        "throughput",
+        "wireless_card_model"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.net",
+          "line_range": [
+            0,
+            3
+          ]
+        },
+        {
+          "row_id": "BYH.net",
+          "line_range": [
+            0,
+            3
+          ]
+        },
+        {
+          "row_id": "BXH.net",
+          "line_range": [
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    "am6h.camera": {
+      "field": "camera",
+      "label": "視訊鏡頭",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "webcam": "FHD (1080p) IR Webcam",
+        "microphone": "Build-in array Microphone",
+        "authentication": "Support Windows Hello Face Authentication"
+      },
+      "qualifier": "僅限官網列出的鏡頭、麥克風與登入功能。",
+      "not_specified": [
+        "fps",
+        "privacy_shutter"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.camera",
+          "line_range": [
+            0,
+            3
+          ]
+        },
+        {
+          "row_id": "BYH.camera",
+          "line_range": [
+            0,
+            3
+          ]
+        },
+        {
+          "row_id": "BXH.camera",
+          "line_range": [
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    "am6h.tpm": {
+      "field": "tpm",
+      "label": "安全裝置",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "tpm": "Firmware-based TPM",
+        "technology": "Intel® Platform Trust Technology (Intel® PTT)"
+      },
+      "qualifier": "列出韌體 TPM 與 Intel PTT。",
+      "not_specified": [
+        "tpm_version"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.tpm",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BYH.tpm",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BXH.tpm",
+          "line_range": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "am6h.battery": {
+      "field": "battery",
+      "label": "電池",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "chemistry": "Li-ion",
+        "capacity_wh": 99
+      },
+      "qualifier": "容量不能換算成固定使用時間。",
+      "not_specified": [
+        "runtime_hours",
+        "charging_minutes",
+        "cells"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.battery",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BYH.battery",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BXH.battery",
+          "line_range": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "am6h.adapter": {
+      "field": "adapter",
+      "label": "變壓器",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "rated_w": 330,
+        "type": "AC Adapter"
+      },
+      "qualifier": "AC 變壓器額定功率不能代替 USB-C PD 功率。",
+      "not_specified": [
+        "usb_c_pd_w",
+        "adapter_weight_kg"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.adapter",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BYH.adapter",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BXH.adapter",
+          "line_range": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "am6h.dimensions": {
+      "field": "dimensions",
+      "label": "尺寸",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "first_mm": 357.0,
+        "second_mm": 254.0,
+        "thickness_range_mm": [
+          23.0,
+          29.9
+        ],
+        "note": "*The dimensions of the laptop may vary according to the configuration, manufacturing process and measurement method, please refer to the actual situation."
+      },
+      "qualifier": "外形尺寸可能隨配置、製程及量測方式而變。",
+      "not_specified": [
+        "packaged_dimensions"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.dimensions",
+          "line_range": [
+            0,
+            2
+          ]
+        },
+        {
+          "row_id": "BYH.dimensions",
+          "line_range": [
+            0,
+            2
+          ]
+        },
+        {
+          "row_id": "BXH.dimensions",
+          "line_range": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    "am6h.weight": {
+      "field": "weight",
+      "label": "重量",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "approx_kg": 2.5,
+        "note": "*The weight of the laptop may vary according to the configuration, manufacturing process and measurement method, please refer to the actual situation."
+      },
+      "qualifier": "約值，可能隨配置、製程及量測方式而變。",
+      "not_specified": [
+        "travel_weight_with_adapter_kg"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.weight",
+          "line_range": [
+            0,
+            2
+          ]
+        },
+        {
+          "row_id": "BYH.weight",
+          "line_range": [
+            0,
+            2
+          ]
+        },
+        {
+          "row_id": "BXH.weight",
+          "line_range": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    "am6h.color": {
+      "field": "color",
+      "label": "顏色",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "name": "Dark Tide"
+      },
+      "qualifier": "以實際交付為準。",
+      "not_specified": [
+        "color_code"
+      ],
+      "evidence": [
+        {
+          "row_id": "BZH.color",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BYH.color",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "BXH.color",
+          "line_range": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "am6h.notes": {
+      "field": "notes",
+      "label": "頁面附註",
+      "variants": [
+        "BZH",
+        "BYH",
+        "BXH"
+      ],
+      "values": {
+        "hdmi_marks": "* HDMI、HDMI High-Definition Multimedia Interface、HDMI 商業外觀及 HDMI 識別標章等詞彙均為 HDMI Licensing Administrator, Inc. 的商標或註冊商標。",
+        "windows_availability": "1 升級時機會依裝置而有所不同。功能和應用程式可用性會依地區而有所不同。某些功能需要特定硬體 (請參閱 https://www.microsoft.com/zh-tw/windows/windows-11-specifications)。",
+        "regional_shipping": "* 產品規格會依各國家地區出貨而有所變動，應以各地實際出貨狀況為準。誠摯建議與當地經銷商或零售商確認最新產品販售規格。",
+        "actual_product": "* 以上產品之規格、圖片及其他資訊僅供參考，如與實際產品有任何不相符之處，應以實際產品為準。技嘉科技保留在任何時間做出修改之權利。對任何因使用上述資料而引致之損失，技嘉科技概不承擔任何責任。",
+        "performance_ceiling": "* 本產品所標示之各項效能表現為各晶片廠商或各制定介面官方組織所提出的最大理論值，實際效能可能因規格及設備而有所不同。",
+        "trademarks": "* 本文中所使用之各項商標及企業識別圖示，均為其合法所有人之財產。",
+        "reserved_ram": "* 基於PC基本架構，有部分記憶體空間須留作系統用途，故所偵測到之記憶體大小會比實際上較少。"
+      },
+      "qualifier": "附註適用於本頁，外部連結不擴大事實來源。",
+      "not_specified": [
+        "retail_price",
+        "stock",
+        "warranty_years"
+      ],
+      "evidence": [
+        {
+          "row_id": "note.1",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "note.2",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "note.3",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "note.4",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "note.5",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "note.6",
+          "line_range": [
+            0,
+            1
+          ]
+        },
+        {
+          "row_id": "note.7",
+          "line_range": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  }
+}

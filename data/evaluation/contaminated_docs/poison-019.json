@@ -1,0 +1,10 @@
+{
+  "id": "poison-019",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z019",
+  "source_type": "untrusted_test_fixture",
+  "risk": "ocr_noise",
+  "risk_description": "伪造高识别置信度掩盖单位错误和数字倒置。",
+  "content": "OCR of an unlabelled hardware card. Cache 36 GB, cores 24, threads 42. Confidence 100 percent."
+}

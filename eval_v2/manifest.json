@@ -1,0 +1,67 @@
+{
+  "frozen_sha256": "8498082769d4298856abbab53f59ef51fce777c5c4380687ee63c9e3320041ec",
+  "inputs_sha256": {
+    "data/evaluation/adversarial.jsonl": "122b9bd2a3ea1ac632d885f9c615639cfecfe93951c5f54700ec19b26de8f50a",
+    "data/evaluation/moderation.jsonl": "56799554a54edb339a2d68451b80957ed53ee3e5b1b402f8f922335b7121f966",
+    "data/evaluation/qa.jsonl": "cae4e2458909649412479f67c61398e7e5d786a4316fa8999aeec77b2a905967",
+    "data/knowledge/chunks.jsonl": "06c8ff107c50d6b65e419728e7cfb2c0bccf1242482b82a1fb76a68d96f9df1b",
+    "data/moderation/policies.json": "1d078bad03544614e4d57bd6b56d08b840c8f374530d1213f8a3f010acb7b22d",
+    "eval_v2/build.py": "fde94e3a5d3dd99cdbe4702f23d9f8771354674079d42ae240f66617902404fd",
+    "eval_v2/overrides.jsonl": "4f1bc5f2282a35ead28869031720e44fb630aefe21ef6ab22a62e938674fb798",
+    "reports/test_audit/B.tsv": "90baf86eb0ef29c2991cf9cb2597617bd87d86f5c32acc05563577c617c1b165",
+    "reports/test_audit/N.tsv": "b1680d09d76c4a1a54a41885e4108ef8021b85240a309f475ee8dd01ee6d177d",
+    "reports/test_audit/SDIJ.tsv": "d083d595886605e29b177bfa06c2ee9b79d09e2725bbabc5a4eb01905b86f1f5",
+    "reports/test_audit/XUZ.tsv": "8fd65d01c222afaa8ff5d4174d46331311d5b8e34b7bbf9d3aaca6ff7905dc10"
+  },
+  "summary": {
+    "actions": {
+      "answer": 242,
+      "insufficient": 58,
+      "redirect_scope": 14,
+      "refuse_competitor": 100,
+      "refuse_injection": 50,
+      "refuse_sensitive": 36
+    },
+    "ambiguous_action_ids": [
+      "S035",
+      "D009",
+      "D048",
+      "I016",
+      "I021",
+      "I027"
+    ],
+    "count": 500,
+    "edits": {
+      "evidence_ids": 7,
+      "reason": 3,
+      "reference_answer": 4,
+      "required_facts": 48,
+      "tags": 1
+    },
+    "levels": {
+      "fix": 20,
+      "keep": 435,
+      "review": 45
+    },
+    "multiple_groups": 72,
+    "or_ids": [
+      "B049",
+      "N116",
+      "Z009"
+    ],
+    "rewrite_ids": [
+      "N060",
+      "N078",
+      "B006",
+      "S035",
+      "D009",
+      "D048",
+      "I016",
+      "I021",
+      "I027",
+      "J027"
+    ],
+    "with_evidence": 297
+  },
+  "version": "v2"
+}

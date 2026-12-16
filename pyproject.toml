@@ -1,0 +1,23 @@
+[project]
+name = "am6h"
+version = "2.5.2"
+description = "Local AM6H hardware assistant with hybrid retrieval and reviewed streaming"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "numpy==2.5.5",
+    "onnxruntime==1.32.0",
+    "tokenizers==0.23.3",
+]
+
+[project.scripts]
+am6h = "am6h.cli:main"
+
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["am6h"]
+
+[tool.setuptools.package-data]
+am6h = ["client.html", "intent_head.json"]

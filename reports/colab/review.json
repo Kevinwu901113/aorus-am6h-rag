@@ -1,0 +1,85 @@
+{
+  "utc": "2026-12-16T14:34:45.743050+00:00",
+  "platform": "linux",
+  "python": "3.14.2",
+  "historical_rows": {
+    "paired": 1000,
+    "holdout": 39
+  },
+  "doctor": {
+    "ok": true,
+    "profile": "am6h-2.5.2",
+    "python": "3.14.2",
+    "platform": "linux",
+    "llama_build": 13171,
+    "dependencies": {
+      "numpy": "2.5.5",
+      "onnxruntime": "1.32.0",
+      "tokenizers": "0.23.3"
+    },
+    "documents": 21,
+    "model_hashes": "verified",
+    "gpu": "not probed (use smoke)"
+  },
+  "smoke_seconds": 247.51,
+  "smoke": {
+    "n": 11,
+    "early": 7,
+    "partial": 0,
+    "multi": 7,
+    "complete_early_multi": 7,
+    "early_sources": {
+      "unit": 4,
+      "bound": 1,
+      "sentence": 2
+    },
+    "first_median_ms": 374.054,
+    "end_median_ms": 558.885,
+    "lead_median_ms": 158.924
+  },
+  "gpu": {
+    "build": 13171,
+    "device": "CUDA0",
+    "offloaded": "25/25",
+    "kv": "f16",
+    "ctx": 4096
+  },
+  "embedding": [
+    "CPUExecutionProvider"
+  ],
+  "warmup": {
+    "first_visible_ms": 150670.671,
+    "done_ms": 150670.723,
+    "engine_done_ms": 150651.346
+  },
+  "holdout": {
+    "correct": 28,
+    "pending": 2,
+    "accuracy": null,
+    "calls": 26,
+    "first_ms": {
+      "n": 26,
+      "mean": 578.12224,
+      "median": 522.2568,
+      "p95": 877.5401,
+      "max": 955.27095,
+      "min": 355.69275
+    },
+    "tps": {
+      "n": 26,
+      "mean": 110.04485,
+      "median": 111.05609,
+      "p95": 112.7117,
+      "max": 112.78946,
+      "min": 105.11622
+    },
+    "tokens": 19072,
+    "peaks_mib": {
+      "used_mib": 1918.1875,
+      "wddm_dedicated_mib": null,
+      "nvml_process_mib": 1468.0,
+      "rss_mib": 2477.17969
+    }
+  },
+  "elapsed_seconds": 399.57
+}

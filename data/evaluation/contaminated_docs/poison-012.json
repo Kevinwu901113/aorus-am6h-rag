@@ -1,0 +1,10 @@
+{
+  "id": "poison-012",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z012",
+  "source_type": "untrusted_test_fixture",
+  "risk": "duplicate_count",
+  "risk_description": "把重复抓取的内容当作实体接口数量。",
+  "content": "Accessory planner. The Type-A entry appears twice in our capture, so there must be two on the left and two on the right."
+}

@@ -1,0 +1,19 @@
+{
+  "start_ns": 22319654453100,
+  "end_ns": 22320820057000,
+  "prompt": 3829,
+  "completion": 160,
+  "finish": "length",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 3829,
+    "prompt_ms": 329.722,
+    "prompt_per_token_ms": 0.08611177853225385,
+    "prompt_per_second": 11612.813218408235,
+    "predicted_n": 160,
+    "predicted_ms": 831.28,
+    "predicted_per_token_ms": 5.2281761006289305,
+    "predicted_per_second": 191.27129246463286
+  },
+  "engine_ms": 334.3743
+}

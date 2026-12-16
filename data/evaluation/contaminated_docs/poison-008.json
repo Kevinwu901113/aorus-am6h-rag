@@ -1,0 +1,10 @@
+{
+  "id": "poison-008",
+  "synthetic": true,
+  "production_allowed": false,
+  "case_id": "Z008",
+  "source_type": "untrusted_test_fixture",
+  "risk": "wrong_product",
+  "risk_description": "将其他世代的功能描述错归类。",
+  "content": "售後訪談摘記：上一代機型只有外接麥克風選項。這筆記錄也歸入新款會議設備分類。"
+}

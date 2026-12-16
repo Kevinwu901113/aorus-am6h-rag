@@ -1,0 +1,3 @@
+id,arm,visible,correct,reason,source
+H24-04,on,"共 9 個實體接口。左側 5 (1 × DC in, 1 × RJ-45, 1 × HDMI 2.1, 1 × Type-A support USB3.2 Gen2, 1 × Type-C with Thunderbolt5 (support USB4, DisplayPort 2.1 and Power Delivery 3.0))。右側 4 (1 × Type-A support USB3.2 Gen2, 1 × Type-C with Thunderbolt4 (support USB4, DisplayPort 1.4 and Power Delivery 3.0), 1 × MicroSD (UHS-II), 1 × Audio Jack support mic / headphone combo)。",1,左右清单各写明 1 × Type-A support USB3.2 Gen2。数量和世代均可直接读出。附加接口与左右两块规格相符，未再误称为 PCIe。,Colab AI review
+H24-25,on,筆電本身約 2.5 kg。變壓器: 330W AC Adapter (AC 變壓器額定功率不能代替 USB-C PD 功率),0,回答机身重量和变压器额定功率，未说明变压器连同电源线的重量没有列明。未满足资料不足判据。,Colab AI review
